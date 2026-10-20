@@ -1,0 +1,61 @@
+env:
+  APP_URL: https://urbanfix.aldof.duckdns.org
+  DB_BACKEND: ''
+  DISPLAY: :99
+  DRY_RUN_DEFAULT: 'true'
+  HEADLESS: 'false'
+  MELDPUNT_MODE: real
+  NODE_ENV: production
+  PORT: '3000'
+image:
+  pullPolicy: IfNotPresent
+  repository: urbanfix
+  tag: prod
+ingress:
+  certResolver: duckdns-resolver
+  host: urbanfix.aldof.duckdns.org
+  hosts:
+  - urbanfix.aldof.duckdns.org
+  - urbanfix.dev.aldof.duckdns.org
+  tlsSecret: aldof-domains-tls
+livenessProbe:
+  httpGet:
+    path: /api/health
+    port: 3000
+  initialDelaySeconds: 30
+  periodSeconds: 60
+nodeSelector:
+  kubernetes.io/hostname: pi5
+persistence:
+- claimName: urbanfix-data
+  mountPath: /app/data
+  name: urbanfix-data
+  type: pvc
+- hostPathType: Directory
+  mountPath: /app/tools/buster
+  name: buster-ext
+  path: /mnt/HDD1/dev/06-apps-urbanfix/tools/buster
+  readOnly: true
+  type: hostPath
+readinessProbe:
+  httpGet:
+    path: /api/health
+    port: 3000
+  initialDelaySeconds: 10
+  periodSeconds: 30
+replicaCount: 1
+resources:
+  limits:
+    cpu: 1000m
+    memory: 1Gi
+  requests:
+    cpu: 100m
+    memory: 256Mi
+service:
+  port: 3000
+  targetPort: 3000
+  type: ClusterIP
+tolerations:
+- effect: NoSchedule
+  key: node.kubernetes.io/disk-pressure
+  operator: Exists

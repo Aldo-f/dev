@@ -1,0 +1,17 @@
+# Production variant: urbanfix:prod image
+image:
+  repository: urbanfix
+  tag: prod
+  pullPolicy: IfNotPresent
+
+env:
+  NODE_ENV: production
+  APP_URL: https://urbanfix.aldof.duckdns.org
+  DB_BACKEND: ""
+  DISPLAY: ":99"
+  DRY_RUN_DEFAULT: "true"
+  HEADLESS: "false"
+  MELDPUNT_MODE: "real"
+  PORT: "3000"
+
+command: []
