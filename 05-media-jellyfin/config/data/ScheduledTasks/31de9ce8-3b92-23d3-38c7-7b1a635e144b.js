@@ -1,1 +1,0 @@
-{"StartTimeUtc":"2026-09-05T14:31:28.116288Z","EndTimeUtc":"2026-09-05T14:31:28.597247Z","Status":"Completed","Name":"Optimize database","Key":"OptimizeDatabaseTask","Id":"31de9ce83b9223d338c77b1a635e144b"}

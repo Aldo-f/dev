@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_nextcloud_3rdparty_sabre_vobject_lib_timezonedata_php_workaround_php", "label": "php-workaround.php", "file_type": "code", "source_file": "nextcloud/3rdparty/sabre/vobject/lib/timezonedata/php-workaround.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,0 +1,20 @@
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: openviking
+  namespace: default
+  labels:
+    app: openviking
+spec:
+  entryPoints:
+  - websecure
+  routes:
+  - match: Host(`openviking.dev.aldof.duckdns.org`)
+    kind: Rule
+    services:
+    - name: openviking
+      port: 1933
+    middlewares:
+    - name: ip-allowlist
+  tls:
+    secretName: tls-openviking-dev-aldof-duckdns-org

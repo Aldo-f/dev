@@ -1,0 +1,65 @@
+{
+  "communities": {
+    "0": [
+      "baseplugin",
+      "mkdocs_raw_markdown_plugin_rationale_14",
+      "mkdocs_raw_markdown_plugin_rationale_72",
+      "mkdocs_raw_markdown_plugin_rawmarkdownplugin",
+      "mkdocs_raw_markdown_plugin_rawmarkdownplugin_on_files",
+      "mkdocs_raw_markdown_plugin_rawmarkdownplugin_on_page_read_source"
+    ],
+    "1": [
+      "logging",
+      "mkdocs_config",
+      "mkdocs_plugins",
+      "mkdocs_raw_markdown_plugin",
+      "mkdocs_structure_files",
+      "os"
+    ],
+    "2": [
+      "mkdocs_raw_markdown_init",
+      "mkdocs_raw_markdown_init_rationale_1"
+    ],
+    "3": [
+      "pkg_mkdocs_raw_markdown"
+    ]
+  },
+  "cohesion": {
+    "0": 0.3333333333333333,
+    "1": 0.3333333333333333,
+    "2": 1.0,
+    "3": 1.0
+  },
+  "gods": [
+    {
+      "id": "mkdocs_raw_markdown_plugin_rawmarkdownplugin",
+      "label": "RawMarkdownPlugin",
+      "degree": 5
+    },
+    {
+      "id": "mkdocs_raw_markdown_plugin_rationale_14",
+      "label": "Add virtual .md files for each markdown page. CHANGED: - Use `list(files)` to\u2026",
+      "degree": 1
+    },
+    {
+      "id": "mkdocs_raw_markdown_plugin_rationale_72",
+      "label": "Serve raw markdown content for virtual .md files. CHANGED: - Use\u2026",
+      "degree": 1
+    },
+    {
+      "id": "mkdocs_raw_markdown_init_rationale_1",
+      "label": "MkDocs plugin to serve raw markdown files via .md suffix.",
+      "degree": 1
+    },
+    {
+      "id": "pkg_mkdocs_raw_markdown",
+      "label": "mkdocs-raw-markdown",
+      "degree": 0
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

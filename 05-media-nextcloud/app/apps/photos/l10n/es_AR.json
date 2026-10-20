@@ -17,10 +17,16 @@
     "Favorite" : "Favorito",
     "Open the full size \"{name}\" image" : "Abrir imagen a tamaño completo \"{nombre}\"",
     "Go back" : "Regresar",
+    "Remove from favorites" : "Eliminado de favoritos",
+    "Add to favorites" : "Añadir a favoritos",
+    "Delete" : "Delete",
+    "Cancel" : "Cancel",
+    "Filename" : "Nombre de archivo",
+    "Location" : "Ubicación",
+    "Add" : "Agregar",
     "_{years} year ago_::_{years} years ago_" : ["Hace {years} año","Hace {years} años","Hace {years} años"],
     "Home" : "Casa",
     "General" : "General",
-    "Remove from favorites" : "Eliminado de favoritos",
     "This folder does not exist" : "Esta carpeta no existe",
     "Loading folders…" : "Cargando carpetas…",
     "No photos in here" : "No hay fotos aquí",
@@ -31,7 +37,6 @@
     "Enable squared photos view" : "Habilitar vista de fotos cuadradas",
     "View" : "Ver",
     "Details" : "Detalles",
-    "Cancel" : "Cancel",
     "Confirm" : "Confirmar"
 },"pluralForm" :"nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;"
 }

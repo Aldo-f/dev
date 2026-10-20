@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_app_3rdparty_symfony_polyfill_intl_normalizer_resources_unidata_compatibilitydecomposition_php", "label": "compatibilityDecomposition.php", "file_type": "code", "source_file": "app/3rdparty/symfony/polyfill-intl-normalizer/Resources/unidata/compatibilityDecomposition.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

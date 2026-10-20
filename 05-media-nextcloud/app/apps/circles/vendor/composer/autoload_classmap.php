@@ -125,6 +125,7 @@ return array(
     'OCA\\Circles\\Exceptions\\CircleAlreadyExistsException' => $baseDir . '/lib/Exceptions/CircleAlreadyExistsException.php',
     'OCA\\Circles\\Exceptions\\CircleDoesNotExistException' => $baseDir . '/lib/Exceptions/CircleDoesNotExistException.php',
     'OCA\\Circles\\Exceptions\\CircleNameFirstCharException' => $baseDir . '/lib/Exceptions/CircleNameFirstCharException.php',
+    'OCA\\Circles\\Exceptions\\CircleNameTooLongException' => $baseDir . '/lib/Exceptions/CircleNameTooLongException.php',
     'OCA\\Circles\\Exceptions\\CircleNameTooShortException' => $baseDir . '/lib/Exceptions/CircleNameTooShortException.php',
     'OCA\\Circles\\Exceptions\\CircleNotFoundException' => $baseDir . '/lib/Exceptions/CircleNotFoundException.php',
     'OCA\\Circles\\Exceptions\\CircleTypeDisabledException' => $baseDir . '/lib/Exceptions/CircleTypeDisabledException.php',

@@ -10,13 +10,15 @@ OC.L10N.register(
     "Shared by" : "Compartite per",
     "Favorite" : "Favorite",
     "Go back" : "Retornar",
+    "Remove from favorites" : "Remove from favorites",
+    "Delete" : "Delete",
+    "Cancel" : "Cancel",
+    "Location" : "Loco",
     "Home" : "Initio",
     "General" : "General",
-    "Remove from favorites" : "Remove from favorites",
     "Group" : "Gruppo",
     "View" : "Vider",
     "Details" : "Detalios",
-    "Cancel" : "Cancel",
     "Confirm" : "Confirmar"
 },
 "nplurals=2; plural=(n != 1);");

@@ -3,7 +3,7 @@
         'name' => 'nextcloud/notifications',
         'pretty_version' => 'dev-stable34',
         'version' => 'dev-stable34',
-        'reference' => '2a62d472d31b97de522c897c979912cd49b820a9',
+        'reference' => '68bd4ea7773d24664425d525f3c87012e5313bfa',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -67,7 +67,7 @@
         'nextcloud/notifications' => array(
             'pretty_version' => 'dev-stable34',
             'version' => 'dev-stable34',
-            'reference' => '2a62d472d31b97de522c897c979912cd49b820a9',
+            'reference' => '68bd4ea7773d24664425d525f3c87012e5313bfa',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

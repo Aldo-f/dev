@@ -3,7 +3,7 @@
         'name' => 'christophwurst/suspicious_login',
         'pretty_version' => 'dev-stable34',
         'version' => 'dev-stable34',
-        'reference' => '7c983cc4e0cfea4c05cfc6604a569da47b4aed16',
+        'reference' => '6b349230280c13bd40f7c27a249c71a0107b42ee',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -94,7 +94,7 @@
         'christophwurst/suspicious_login' => array(
             'pretty_version' => 'dev-stable34',
             'version' => 'dev-stable34',
-            'reference' => '7c983cc4e0cfea4c05cfc6604a569da47b4aed16',
+            'reference' => '6b349230280c13bd40f7c27a249c71a0107b42ee',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

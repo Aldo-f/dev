@@ -7,10 +7,10 @@ spec:
   entryPoints:
   - websecure
   routes:
-  - kind: Rule
-    match: Host(`urbanfix.aldof.duckdns.org`)
+  - match: Host(`urbanfix.aldof.duckdns.org`)
+    kind: Rule
     services:
     - name: urbanfix
-      port: 3000
+      port: 8080
   tls:
-    certResolver: duckdns-resolver
+    secretName: urbanfix-tls-secret

@@ -1,0 +1,13 @@
+# /home/aldo/dev/08-infra-k3s/manifests/service-definitions/freellmapi/pvc.yaml
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: freellmapi-data
+  namespace: default
+spec:
+  accessModes:
+    - ReadWriteMany
+  storageClassName: nfs-client
+  resources:
+    requests:
+      storage: 2Gi

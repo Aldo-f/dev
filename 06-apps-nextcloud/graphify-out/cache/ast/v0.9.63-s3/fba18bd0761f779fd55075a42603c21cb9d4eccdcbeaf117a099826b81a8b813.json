@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_nextcloud_apps_bruteforcesettings_templates_ipwhitelist_php", "label": "ipwhitelist.php", "file_type": "code", "source_file": "nextcloud/apps/bruteforcesettings/templates/ipwhitelist.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -52,7 +52,7 @@ $CONFIG = array (
   ),
   'datadirectory' => '/var/www/html/data',
   'dbtype' => 'mysql',
-  'version' => '34.0.3.2',
+  'version' => '34.0.4.1',
   'overwrite.cli.url' => 'http://localhost',
   'dbname' => 'nextcloud',
   'dbhost' => 'db',
@@ -65,4 +65,5 @@ $CONFIG = array (
   'overwriteprotocol' => 'https',
   'default_phone_region' => 'BE',
   'maintenance' => false,
+  'loglevel' => 2,
 );

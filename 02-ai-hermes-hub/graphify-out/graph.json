@@ -1,0 +1,373 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "hub_health",
+      "label": "health()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "norm_label": "health()",
+      "source_file": "hub.py",
+      "source_location": "L39"
+    },
+    {
+      "id": "hub_root",
+      "label": "root()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "norm_label": "root()",
+      "source_file": "hub.py",
+      "source_location": "L23"
+    },
+    {
+      "id": "hub_subsystems",
+      "label": "subsystems()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 3,
+      "file_type": "code",
+      "norm_label": "subsystems()",
+      "source_file": "hub.py",
+      "source_location": "L28"
+    },
+    {
+      "id": "hub",
+      "label": "hub.py",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "norm_label": "hub.py",
+      "source_file": "hub.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "hub_rationale_1",
+      "label": "Hermes Hub \u2013 auto-discovered dashboard of *.hermes.dev.aldof.duckdns.org\u2026",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "rationale",
+      "norm_label": "hermes hub \u2013 auto-discovered dashboard of *.hermes.dev.aldof.duckdns.org...",
+      "source_file": "hub.py",
+      "source_location": "L1"
+    },
+    {
+      "id": "get",
+      "label": "get",
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "norm_label": "get",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "head",
+      "label": "head",
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "norm_label": "head",
+      "source_file": "",
+      "source_location": ""
+    },
+    {
+      "id": "entrypoint",
+      "label": "entrypoint.sh",
+      "_origin": "ast",
+      "community": 2,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "entrypoint.sh",
+      "source_file": "entrypoint.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "entrypoint_sh__entry",
+      "label": "entrypoint.sh script",
+      "_origin": "ast",
+      "community": 2,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "entrypoint.sh script",
+      "source_file": "entrypoint.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "hub_rationale_29",
+      "label": "Proxy the discovery endpoint from hermes-tq.",
+      "_origin": "ast",
+      "community": 3,
+      "file_type": "rationale",
+      "norm_label": "proxy the discovery endpoint from hermes-tq.",
+      "source_file": "hub.py",
+      "source_location": "L29"
+    },
+    {
+      "id": "fastapi",
+      "label": "fastapi",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "fastapi",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "fastapi_responses",
+      "label": "fastapi_responses",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "fastapi_responses",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "fastapi_staticfiles",
+      "label": "fastapi_staticfiles",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "fastapi_staticfiles",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "httpx",
+      "label": "httpx",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "httpx",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "os",
+      "label": "os",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "os",
+      "source_file": "",
+      "type": "external"
+    },
+    {
+      "id": "pathlib",
+      "label": "pathlib",
+      "_origin": "semantic",
+      "community": 0,
+      "external": true,
+      "file_type": "concept",
+      "norm_label": "pathlib",
+      "source_file": "",
+      "type": "external"
+    }
+  ],
+  "links": [
+    {
+      "source": "hub_health",
+      "target": "get",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "hub.py",
+      "source_location": "L38",
+      "weight": 1.0
+    },
+    {
+      "source": "hub_root",
+      "target": "get",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "hub.py",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "hub_root",
+      "target": "head",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "hub.py",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "hub_subsystems",
+      "target": "get",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "decorator",
+      "source_file": "hub.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "os",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "httpx",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "fastapi_responses",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "fastapi_staticfiles",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "pathlib",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "fastapi",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "hub.py",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
+      "source": "entrypoint",
+      "target": "entrypoint_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "entrypoint.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "hub_root",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hub.py",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "hub_subsystems",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hub.py",
+      "source_location": "L28",
+      "weight": 1.0
+    },
+    {
+      "source": "hub",
+      "target": "hub_health",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hub.py",
+      "source_location": "L39",
+      "weight": 1.0
+    },
+    {
+      "source": "hub_rationale_1",
+      "target": "hub",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hub.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "hub_rationale_29",
+      "target": "hub_subsystems",
+      "relation": "rationale_for",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "hub.py",
+      "source_location": "L29",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": []
+}

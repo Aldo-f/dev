@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_nextcloud_apps_files_versions_composer_composer_installed_php", "label": "installed.php", "file_type": "code", "source_file": "nextcloud/apps/files_versions/composer/composer/installed.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

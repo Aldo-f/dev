@@ -1,0 +1,75 @@
+---
+# Seafile stack
+#
+services:
+  db:
+    image: mariadb:10.11.6
+    container_name: seafile-db
+    restart: unless-stopped
+    environment:
+      - MYSQL_ROOT_PASSWORD=${MYSQL_ROOT_PASSWORD}
+      - MYSQL_DATABASE=${MYSQL_DATABASE}
+      - MYSQL_USER=${MYSQL_USER}
+      - MYSQL_PASSWORD=${MYSQL_PASSWORD}
+    volumes:
+      - ./db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    networks:
+      - traefik_net
+
+  memcached:
+    image: memcached:1.6-alpine
+    container_name: seafile-memcached
+    restart: unless-stopped
+    command: ["memcached", "-m", "64"]
+    networks:
+      - traefik_net
+
+  seafile:
+    image: seafileltd/seafile-mc:12.0.7
+    container_name: seafile
+    restart: unless-stopped
+    depends_on:
+      - db
+      - memcached
+    environment:
+      - DB_HOST=db
+      - DB_ROOT_PASSWD=${MYSQL_ROOT_PASSWORD}
+      - DB_NAME=${MYSQL_DATABASE}
+      - DB_USER=${MYSQL_USER}
+      - DB_PASSWD=${MYSQL_PASSWORD}
+      - MEMCACHED_HOST=memcached
+      - SEAFILE_SERVER_HOSTNAME=seafile.aldof.duckdns.org
+      - TIME_ZONE=Europe/Amsterdam
+      - SEAFILE_ADMIN_EMAIL=${SEAFILE_ADMIN_EMAIL}
+      - SEAFILE_ADMIN_PASSWORD=${SEAFILE_ADMIN_PASSWORD}
+      # Email relay (mailrelay service at 10.42.0.3:25) — configured for password reset notifications
+      - EMAIL_SERVER=10.42.0.3
+      - EMAIL_PORT=25
+      - EMAIL_FROM=aldo.fieuw+seafile@gmail.com
+      - EMAIL_USE_TLS=false
+    volumes:
+      - /mnt/HDD1/nextcloud/data:/shared
+      - ./seafile-data:/opt/seafile-data
+    networks:
+      - traefik_net
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.seafile.rule=Host(`seafile.aldof.duckdns.org`)"
+      - "traefik.http.routers.seafile.entrypoints=websecure"
+      - "traefik.http.routers.seafile.tls.certresolver=myresolver"
+      - "traefik.http.services.seafile.loadbalancer.server.port=80"
+      - "sablier.enable=true"
+      - "sablier.group=seafile"
+      - "sablier.strategy=blocking"
+      - "sablier.session.duration=30m"
+      - "sablier.session.inactivity=5m"
+
+networks:
+  traefik_net:
+    external: true

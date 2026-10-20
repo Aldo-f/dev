@@ -1,0 +1,71 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: seafile
+  labels:
+    app: seafile
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: seafile
+  template:
+    metadata:
+      labels:
+        app: seafile
+    spec:
+      containers:
+      - name: seafile
+        image: seafileltd/seafile-mc:12.0.7
+        ports:
+        - containerPort: 80
+          name: http
+        env:
+        - name: DB_HOST
+          value: seafile-db
+        - name: DB_ROOT_PASSWD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: mysql-root-password
+        - name: DB_NAME
+          value: seafile
+        - name: DB_USER
+          value: seafile
+        - name: DB_PASSWD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: mysql-password
+        - name: MEMCACHED_HOST
+          value: seafile-memcached
+        - name: SEAFILE_SERVER_HOSTNAME
+          value: seafile.aldof.duckdns.org
+        - name: TIME_ZONE
+          value: Europe/Amsterdam
+        - name: SEAFILE_ADMIN_EMAIL
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: admin-email
+        - name: SEAFILE_ADMIN_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: admin-password
+        - name: EMAIL_SERVER
+          value: 10.43.114.216
+        - name: EMAIL_PORT
+          value: "25"
+        - name: EMAIL_FROM
+          value: aldo.fieuw+seafile@gmail.com
+        - name: EMAIL_USE_TLS
+          value: "false"
+        volumeMounts:
+        - name: shared
+          mountPath: /shared
+      volumes:
+      - name: shared
+        hostPath:
+          path: /mnt/HDD1/nextcloud/data
+          type: Directory

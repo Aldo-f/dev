@@ -1,0 +1,204 @@
+{
+  "communities": {
+    "0": [
+      "html",
+      "init",
+      "init_rationale_1",
+      "plugin",
+      "plugin_build_table_html",
+      "plugin_generate_table_id",
+      "plugin_parse_pivot_table",
+      "plugin_pivottableplugin",
+      "plugin_pivottableplugin_on_config",
+      "plugin_pivottableplugin_on_page_markdown",
+      "plugin_pivottableplugin_on_page_markdown_replace_block",
+      "plugin_rationale_1",
+      "plugin_rationale_11",
+      "plugin_rationale_31",
+      "plugin_rationale_51",
+      "plugin_rationale_59",
+      "plugin_rationale_64",
+      "re"
+    ],
+    "1": [
+      "logging",
+      "mkdocs_config",
+      "mkdocs_plugins",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_init",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_init_rationale_1",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_py_baseplugin",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_rationale_14",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_rationale_72",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_rawmarkdownplugin",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_rawmarkdownplugin_on_files",
+      "mkdocs_raw_markdown_mkdocs_raw_markdown_plugin_rawmarkdownplugin_on_page_read_source",
+      "mkdocs_structure_files",
+      "os"
+    ],
+    "2": [
+      "mkdocs_pivot_table_plugin_pivottableplugin",
+      "mkdocs_pivot_table_plugin_pivottableplugin_on_config",
+      "mkdocs_pivot_table_plugin_pivottableplugin_on_page_markdown",
+      "mkdocs_pivot_table_plugin_pivottableplugin_on_post_page",
+      "mkdocs_pivot_table_plugin_pivottableplugin_process_markdown",
+      "mkdocs_pivot_table_plugin_py_baseplugin",
+      "mkdocs_pivot_table_plugin_rationale_116",
+      "mkdocs_pivot_table_plugin_rationale_141",
+      "mkdocs_pivot_table_plugin_rationale_93",
+      "tests_test_plugin_testpluginintegration",
+      "tests_test_plugin_testpluginintegration_test_on_config_returns_config",
+      "tests_test_plugin_testpluginintegration_test_on_page_markdown_passes_through",
+      "tests_test_plugin_testpluginintegration_test_plugin_class_exists",
+      "tests_test_plugin_testpluginintegration_test_process_markdown_with_pivot_block"
+    ],
+    "3": [
+      "mkdocs_config_config_options",
+      "mkdocs_pivot_table_init",
+      "mkdocs_pivot_table_init_rationale_1",
+      "mkdocs_pivot_table_plugin",
+      "mkdocs_pivot_table_plugin_parse_pivot_table",
+      "mkdocs_pivot_table_plugin_rationale_29",
+      "pathlib",
+      "tests_test_plugin_testparsepivottable",
+      "tests_test_plugin_testparsepivottable_test_parse_basic_table",
+      "tests_test_plugin_testparsepivottable_test_parse_empty",
+      "tests_test_plugin_testparsepivottable_test_parse_no_data",
+      "tests_test_plugin_testparsepivottable_test_parse_single_row",
+      "tests_test_plugin_testparsepivottable_test_parse_with_whitespace"
+    ],
+    "4": [
+      "mkdocs_pivot_table_assets_pivot",
+      "mkdocs_pivot_table_assets_pivot_creategearbutton",
+      "mkdocs_pivot_table_assets_pivot_createsettingspanel",
+      "mkdocs_pivot_table_assets_pivot_createsortsection",
+      "mkdocs_pivot_table_assets_pivot_createtogglesection",
+      "mkdocs_pivot_table_assets_pivot_getcolkey",
+      "mkdocs_pivot_table_assets_pivot_getrowkey",
+      "mkdocs_pivot_table_assets_pivot_getstate",
+      "mkdocs_pivot_table_assets_pivot_init",
+      "mkdocs_pivot_table_assets_pivot_initdragdrop",
+      "mkdocs_pivot_table_assets_pivot_render",
+      "mkdocs_pivot_table_assets_pivot_rendersettings",
+      "mkdocs_pivot_table_assets_pivot_savestate"
+    ],
+    "5": [
+      "mkdocs_pivot_table",
+      "mkdocs_pivot_table_plugin_generate_table_id",
+      "mkdocs_pivot_table_plugin_rationale_43",
+      "pytest",
+      "tests_test_plugin",
+      "tests_test_plugin_rationale_1",
+      "tests_test_plugin_testgeneratetableid",
+      "tests_test_plugin_testgeneratetableid_test_basic_id",
+      "tests_test_plugin_testgeneratetableid_test_global_default",
+      "tests_test_plugin_testgeneratetableid_test_nested_page",
+      "tests_test_plugin_testversion",
+      "tests_test_plugin_testversion_test_version_exists"
+    ],
+    "6": [
+      "mkdocs_pivot_table_plugin_build_table_html",
+      "mkdocs_pivot_table_plugin_escape_attr",
+      "mkdocs_pivot_table_plugin_rationale_49",
+      "mkdocs_pivot_table_plugin_rationale_67",
+      "tests_test_plugin_testbuildtablehtml",
+      "tests_test_plugin_testbuildtablehtml_test_basic_table",
+      "tests_test_plugin_testbuildtablehtml_test_escapes_html",
+      "tests_test_plugin_testbuildtablehtml_test_includes_toolbar",
+      "tests_test_plugin_testbuildtablehtml_test_multiple_rows"
+    ],
+    "7": [
+      "mkdocs_pivot_table_plugin_load_asset",
+      "mkdocs_pivot_table_plugin_pivottableplugin_on_post_build",
+      "mkdocs_pivot_table_plugin_rationale_148",
+      "mkdocs_pivot_table_plugin_rationale_59"
+    ],
+    "8": [
+      "pkg_mkdocs_pivot_table"
+    ],
+    "9": [
+      "pkg_mkdocs_raw_markdown"
+    ]
+  },
+  "cohesion": {
+    "0": 0.1568627450980392,
+    "1": 0.15384615384615385,
+    "2": 0.18681318681318682,
+    "3": 0.23076923076923078,
+    "4": 0.5,
+    "5": 0.21212121212121213,
+    "6": 0.3055555555555556,
+    "7": 0.5,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "mkdocs_pivot_table_plugin_pivottableplugin",
+      "label": "PivotTablePlugin",
+      "degree": 14
+    },
+    {
+      "id": "mkdocs_pivot_table_assets_pivot_render",
+      "label": "render()",
+      "degree": 11
+    },
+    {
+      "id": "mkdocs_pivot_table_plugin_parse_pivot_table",
+      "label": "_parse_pivot_table()",
+      "degree": 10
+    },
+    {
+      "id": "mkdocs_pivot_table_plugin_build_table_html",
+      "label": "_build_table_html()",
+      "degree": 10
+    },
+    {
+      "id": "mkdocs_pivot_table_assets_pivot_createsettingspanel",
+      "label": "createSettingsPanel()",
+      "degree": 8
+    },
+    {
+      "id": "mkdocs_pivot_table_plugin_generate_table_id",
+      "label": "_generate_table_id()",
+      "degree": 8
+    },
+    {
+      "id": "mkdocs_pivot_table_assets_pivot_createtogglesection",
+      "label": "createToggleSection()",
+      "degree": 7
+    },
+    {
+      "id": "mkdocs_pivot_table_assets_pivot_getstate",
+      "label": "getState()",
+      "degree": 7
+    },
+    {
+      "id": "tests_test_plugin_testpluginintegration",
+      "label": "TestPluginIntegration",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_plugin_testparsepivottable",
+      "label": "TestParsePivotTable",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "TestPluginIntegration",
+      "target": "PivotTablePlugin",
+      "source_files": [
+        "tests/test_plugin.py",
+        "mkdocs_pivot_table/plugin.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

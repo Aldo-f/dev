@@ -1,21 +1,28 @@
 services:
   vaultwarden:
-    image: vaultwarden/server:1.37.1
+    image: vaultwarden/server:latest
     container_name: vaultwarden
     restart: unless-stopped
     environment:
-      - DOMAIN=https://vault.aldof.duckdns.org
+      - DOMAIN=http://vault.aldof.duckdns.org
+      - TRUSTED_PROXIES=0.0.0.0/0,127.0.0.1/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::/0
       - WEBSOCKET_ENABLED=true
       - SIGNUPS_ALLOWED=true
     expose:
-      - "80"
-      - "3012"
+      - "4001"
     volumes:
       - vaultwarden_data:/data
     networks:
       - traefik_net
     labels:
-      - "traefik.enable=false"
+      - "traefik.enable=true"
+      # HTTP Router (Zorg dat Traefik HTTP verkeer oppikt en doorstuurt naar HTTPS)
+      - "traefik.http.routers.vaultwarden.rule=Host(`vault.aldof.duckdns.org`)"
+      - "traefik.http.routers.vaultwarden.entrypoints=websecure"
+      - "traefik.http.routers.vaultwarden.tls=true"
+      - "traefik.http.routers.vaultwarden.tls.certresolver=duckdns-resolver" # Pas dit aan naar jouw Let's Encrypt resolver naam
+      # Service definitie (Traefik moet weten naar welke interne poort hij moet sturen)
+      - "traefik.http.services.vaultwarden.loadbalancer.server.port=80"
 
 networks:
   traefik_net:

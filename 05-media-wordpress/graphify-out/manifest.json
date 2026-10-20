@@ -1,0 +1,1106 @@
+{
+  "setup.sh": {
+    "mtime": 1789667620.9606786,
+    "seen": 1789690042.7185042,
+    "ast_hash": "30af87ff90da3b7f059ca166269c2170",
+    "semantic_hash": "30af87ff90da3b7f059ca166269c2170"
+  },
+  "wp-content/index.php": {
+    "mtime": 1326042071.0,
+    "seen": 1789640595.1252987,
+    "ast_hash": "67442c5615eba73d105c0715c6620850",
+    "semantic_hash": "67442c5615eba73d105c0715c6620850"
+  },
+  "wp-content/plugins/akismet/_inc/akismet-admin.js": {
+    "mtime": 1694571963.0,
+    "seen": 1789640595.1253014,
+    "ast_hash": "c1b0c9f2684128f64bc9f26c6eb148ac",
+    "semantic_hash": "c1b0c9f2684128f64bc9f26c6eb148ac"
+  },
+  "wp-content/plugins/akismet/_inc/akismet-frontend.js": {
+    "mtime": 1704837122.0,
+    "seen": 1789640595.1253033,
+    "ast_hash": "91954b488a9bfcade528d6ff5c7ce83f",
+    "semantic_hash": "91954b488a9bfcade528d6ff5c7ce83f"
+  },
+  "wp-content/plugins/akismet/_inc/akismet.js": {
+    "mtime": 1694571963.0,
+    "seen": 1789640595.1253052,
+    "ast_hash": "88794c2a8e906275933ede7df2bf0185",
+    "semantic_hash": "88794c2a8e906275933ede7df2bf0185"
+  },
+  "wp-content/plugins/akismet/akismet.php": {
+    "mtime": 1710982554.0,
+    "seen": 1789640595.1253064,
+    "ast_hash": "d3589164aa9e5b0f32b61c34d0e238e0",
+    "semantic_hash": "d3589164aa9e5b0f32b61c34d0e238e0"
+  },
+  "wp-content/plugins/akismet/class.akismet-admin.php": {
+    "mtime": 1708044376.0,
+    "seen": 1789640595.1253085,
+    "ast_hash": "21b677b799fdf49ee6b01a79e185d2ad",
+    "semantic_hash": "21b677b799fdf49ee6b01a79e185d2ad"
+  },
+  "wp-content/plugins/akismet/class.akismet-cli.php": {
+    "mtime": 1704226329.0,
+    "seen": 1789640595.1253097,
+    "ast_hash": "a7c5c260bf703c90f0c5715407b1450b",
+    "semantic_hash": "a7c5c260bf703c90f0c5715407b1450b"
+  },
+  "wp-content/plugins/akismet/class.akismet-rest-api.php": {
+    "mtime": 1710366796.0,
+    "seen": 1789640595.125311,
+    "ast_hash": "8e19f3dbd11f9910fcca4605e25554dc",
+    "semantic_hash": "8e19f3dbd11f9910fcca4605e25554dc"
+  },
+  "wp-content/plugins/akismet/class.akismet-widget.php": {
+    "mtime": 1687202252.0,
+    "seen": 1789640595.1253126,
+    "ast_hash": "af481ed74c429c7f5f0071b56c52aa83",
+    "semantic_hash": "af481ed74c429c7f5f0071b56c52aa83"
+  },
+  "wp-content/plugins/akismet/class.akismet.php": {
+    "mtime": 1708044376.0,
+    "seen": 1789640595.125314,
+    "ast_hash": "e28bfc01bdcf9e1cbeab27bd03905105",
+    "semantic_hash": "e28bfc01bdcf9e1cbeab27bd03905105"
+  },
+  "wp-content/plugins/akismet/index.php": {
+    "mtime": 1394488837.0,
+    "seen": 1789640595.125316,
+    "ast_hash": "cf6895af2050eb5ae7c0badda2604566",
+    "semantic_hash": "cf6895af2050eb5ae7c0badda2604566"
+  },
+  "wp-content/plugins/akismet/views/activate.php": {
+    "mtime": 1571739442.0,
+    "seen": 1789640595.1253173,
+    "ast_hash": "e07b45544a9b5f719fbeb76e96bcc41b",
+    "semantic_hash": "e07b45544a9b5f719fbeb76e96bcc41b"
+  },
+  "wp-content/plugins/akismet/views/config.php": {
+    "mtime": 1707353447.0,
+    "seen": 1789640595.1253188,
+    "ast_hash": "ac9d9bf7dbe41f86d17542d1ae2a65ee",
+    "semantic_hash": "ac9d9bf7dbe41f86d17542d1ae2a65ee"
+  },
+  "wp-content/plugins/akismet/views/connect-jp.php": {
+    "mtime": 1691176570.0,
+    "seen": 1789640595.1253204,
+    "ast_hash": "8602c6dcf8b3f257b9add915e4aedf80",
+    "semantic_hash": "8602c6dcf8b3f257b9add915e4aedf80"
+  },
+  "wp-content/plugins/akismet/views/enter.php": {
+    "mtime": 1694571963.0,
+    "seen": 1789640595.1253216,
+    "ast_hash": "2c95d97da412fe017c87dd82e6d8836d",
+    "semantic_hash": "2c95d97da412fe017c87dd82e6d8836d"
+  },
+  "wp-content/plugins/akismet/views/get.php": {
+    "mtime": 1687202252.0,
+    "seen": 1789640595.1253233,
+    "ast_hash": "c6e34bda15f5683ff5f3b385749a0959",
+    "semantic_hash": "c6e34bda15f5683ff5f3b385749a0959"
+  },
+  "wp-content/plugins/akismet/views/logo.php": {
+    "mtime": 1687202252.0,
+    "seen": 1789640595.1253245,
+    "ast_hash": "49573ac512d79218817cff369cd39d17",
+    "semantic_hash": "49573ac512d79218817cff369cd39d17"
+  },
+  "wp-content/plugins/akismet/views/notice.php": {
+    "mtime": 1710467453.0,
+    "seen": 1789640595.1253262,
+    "ast_hash": "bd3988cf7bd97cfc1d02a3252af95fb6",
+    "semantic_hash": "bd3988cf7bd97cfc1d02a3252af95fb6"
+  },
+  "wp-content/plugins/akismet/views/predefined.php": {
+    "mtime": 1572537035.0,
+    "seen": 1789640595.1253273,
+    "ast_hash": "d2233e61176acfac6194a5bdcfd834ef",
+    "semantic_hash": "d2233e61176acfac6194a5bdcfd834ef"
+  },
+  "wp-content/plugins/akismet/views/setup.php": {
+    "mtime": 1582136935.0,
+    "seen": 1789640595.1253288,
+    "ast_hash": "6559e25d8e5aa12e5e1f3caeb126556e",
+    "semantic_hash": "6559e25d8e5aa12e5e1f3caeb126556e"
+  },
+  "wp-content/plugins/akismet/views/start.php": {
+    "mtime": 1687202252.0,
+    "seen": 1789640595.1253302,
+    "ast_hash": "7828e509e5a1e7a628eea7f5d63a848b",
+    "semantic_hash": "7828e509e5a1e7a628eea7f5d63a848b"
+  },
+  "wp-content/plugins/akismet/views/stats.php": {
+    "mtime": 1687202252.0,
+    "seen": 1789640595.1253319,
+    "ast_hash": "5e3d0c2dd4c76d95f65777ad7867504f",
+    "semantic_hash": "5e3d0c2dd4c76d95f65777ad7867504f"
+  },
+  "wp-content/plugins/akismet/views/title.php": {
+    "mtime": 1571683442.0,
+    "seen": 1789640595.1253333,
+    "ast_hash": "f758a4434e337c292dce324e61a9b1b2",
+    "semantic_hash": "f758a4434e337c292dce324e61a9b1b2"
+  },
+  "wp-content/plugins/akismet/wrapper.php": {
+    "mtime": 1554243970.0,
+    "seen": 1789640595.1253347,
+    "ast_hash": "10885d78a6229a59978bda1c8aef4b4a",
+    "semantic_hash": "10885d78a6229a59978bda1c8aef4b4a"
+  },
+  "wp-content/plugins/hello.php": {
+    "mtime": 1552929590.0,
+    "seen": 1789640595.1253364,
+    "ast_hash": "d945a3c574b70e3500c6dccc50eccc77",
+    "semantic_hash": "d945a3c574b70e3500c6dccc50eccc77"
+  },
+  "wp-content/plugins/index.php": {
+    "mtime": 1401983954.0,
+    "seen": 1789640595.125338,
+    "ast_hash": "67442c5615eba73d105c0715c6620850",
+    "semantic_hash": "67442c5615eba73d105c0715c6620850"
+  },
+  "wp-content/themes/index.php": {
+    "mtime": 1401983954.0,
+    "seen": 1789640595.1253395,
+    "ast_hash": "67442c5615eba73d105c0715c6620850",
+    "semantic_hash": "67442c5615eba73d105c0715c6620850"
+  },
+  "wp-content/themes/twentytwentyfour/functions.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253407,
+    "ast_hash": "315b3b39f1eac08393a34d060def4b41",
+    "semantic_hash": "315b3b39f1eac08393a34d060def4b41"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/banner-hero.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253421,
+    "ast_hash": "1f2f07a7ec9941b89e05b86a5ba2bcb4",
+    "semantic_hash": "1f2f07a7ec9941b89e05b86a5ba2bcb4"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/banner-project-description.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253436,
+    "ast_hash": "2b5e7151f5cc0278e7c26eb90dcc35f8",
+    "semantic_hash": "2b5e7151f5cc0278e7c26eb90dcc35f8"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/cta-content-image-on-right.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125345,
+    "ast_hash": "3d2d82a028b5433a2852aee840d72893",
+    "semantic_hash": "3d2d82a028b5433a2852aee840d72893"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/cta-pricing.php": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1253464,
+    "ast_hash": "10575ed3e2784f57f5be81a1986ffc95",
+    "semantic_hash": "10575ed3e2784f57f5be81a1986ffc95"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/cta-rsvp.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253476,
+    "ast_hash": "3b5f5b11b3dc07e22f497712db616dc2",
+    "semantic_hash": "3b5f5b11b3dc07e22f497712db616dc2"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/cta-services-image-left.php": {
+    "mtime": 1698156385.0,
+    "seen": 1789640595.1253488,
+    "ast_hash": "c2b870ce039ac7570f07669d069c00ac",
+    "semantic_hash": "c2b870ce039ac7570f07669d069c00ac"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/cta-subscribe-centered.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253502,
+    "ast_hash": "3ff35a82679686dffdce0f3a297a82fe",
+    "semantic_hash": "3ff35a82679686dffdce0f3a297a82fe"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/footer-centered-logo-nav.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253514,
+    "ast_hash": "010e631b4fdf3592093bebdc9057fce3",
+    "semantic_hash": "010e631b4fdf3592093bebdc9057fce3"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/footer-colophon-3-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253526,
+    "ast_hash": "0440fd154ec1507facfb432d5152eb4b",
+    "semantic_hash": "0440fd154ec1507facfb432d5152eb4b"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/footer.php": {
+    "mtime": 1707736148.0,
+    "seen": 1789640595.1253543,
+    "ast_hash": "57a2531e7694e4414f06c8232ba6c312",
+    "semantic_hash": "57a2531e7694e4414f06c8232ba6c312"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/gallery-full-screen-image.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253555,
+    "ast_hash": "a9aa9a80da57c60249b673510f294866",
+    "semantic_hash": "a9aa9a80da57c60249b673510f294866"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-2-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125357,
+    "ast_hash": "dca9a5a601196a029a51fec6b3a293c0",
+    "semantic_hash": "dca9a5a601196a029a51fec6b3a293c0"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-3-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253583,
+    "ast_hash": "3dc4bbe04efd5438549d950589a37f32",
+    "semantic_hash": "3dc4bbe04efd5438549d950589a37f32"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/gallery-offset-images-grid-4-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253595,
+    "ast_hash": "1d859b822b815c5adf2137b1a08a3037",
+    "semantic_hash": "1d859b822b815c5adf2137b1a08a3037"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/gallery-project-layout.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125362,
+    "ast_hash": "f93da6c5948985e1613c4b7a1f9e3d77",
+    "semantic_hash": "f93da6c5948985e1613c4b7a1f9e3d77"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-404.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125363,
+    "ast_hash": "4ebfaa8ce455e82695766c4a3fc097f2",
+    "semantic_hash": "4ebfaa8ce455e82695766c4a3fc097f2"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-comments.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253645,
+    "ast_hash": "7534184e627b177eb41c4c11d9dbb630",
+    "semantic_hash": "7534184e627b177eb41c4c11d9dbb630"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-no-results.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253662,
+    "ast_hash": "b538cf4b1dc1bc502cbb820583c4f487",
+    "semantic_hash": "b538cf4b1dc1bc502cbb820583c4f487"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-portfolio-hero.php": {
+    "mtime": 1705514416.0,
+    "seen": 1789640595.1253676,
+    "ast_hash": "bb0049226d6df4e8c68e3a091812e863",
+    "semantic_hash": "bb0049226d6df4e8c68e3a091812e863"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-post-meta.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253688,
+    "ast_hash": "8d9c7e5c52aa356ed23960fd7a1cc412",
+    "semantic_hash": "8d9c7e5c52aa356ed23960fd7a1cc412"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-post-navigation.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253698,
+    "ast_hash": "56d8843d920a830fe298c42decc86d60",
+    "semantic_hash": "56d8843d920a830fe298c42decc86d60"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-search.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253712,
+    "ast_hash": "ac2ad17bf9ef7b2ad94cad497878cf1c",
+    "semantic_hash": "ac2ad17bf9ef7b2ad94cad497878cf1c"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/hidden-sidebar.php": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1253724,
+    "ast_hash": "1cf2395261ed3221fa6df8987694d5fe",
+    "semantic_hash": "1cf2395261ed3221fa6df8987694d5fe"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-about-business.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253736,
+    "ast_hash": "ecc17ff93515764aedfeca47abf77534",
+    "semantic_hash": "ecc17ff93515764aedfeca47abf77534"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-home-blogging.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253753,
+    "ast_hash": "87302bde43a061adb247cec66e1d22d4",
+    "semantic_hash": "87302bde43a061adb247cec66e1d22d4"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-home-business.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253765,
+    "ast_hash": "718099cd422019fef77d090945c9543d",
+    "semantic_hash": "718099cd422019fef77d090945c9543d"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-home-portfolio-gallery.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253777,
+    "ast_hash": "82a2056055d927488ce732e601dd29b6",
+    "semantic_hash": "82a2056055d927488ce732e601dd29b6"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-home-portfolio.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253788,
+    "ast_hash": "9bde60742af5555106f26143700a0901",
+    "semantic_hash": "9bde60742af5555106f26143700a0901"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-newsletter-landing.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.1253803,
+    "ast_hash": "5155719d2433e956ebbbe8e068813d65",
+    "semantic_hash": "5155719d2433e956ebbbe8e068813d65"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-portfolio-overview.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.125382,
+    "ast_hash": "278c72fe051e89cfab8dafbf0e336d5e",
+    "semantic_hash": "278c72fe051e89cfab8dafbf0e336d5e"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/page-rsvp-landing.php": {
+    "mtime": 1707335112.0,
+    "seen": 1789640595.125383,
+    "ast_hash": "7926c6472af4007abba1fc6e6bec3056",
+    "semantic_hash": "7926c6472af4007abba1fc6e6bec3056"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-1-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253848,
+    "ast_hash": "b68ccda1cfd607be2aa572275860644c",
+    "semantic_hash": "b68ccda1cfd607be2aa572275860644c"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-3-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125386,
+    "ast_hash": "3167c5efa9850e6e3ac7e2b93c30e86a",
+    "semantic_hash": "3167c5efa9850e6e3ac7e2b93c30e86a"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-grid-2-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253872,
+    "ast_hash": "a564c73e30c39c4d35d49972fa535d48",
+    "semantic_hash": "a564c73e30c39c4d35d49972fa535d48"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-images-only-3-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253886,
+    "ast_hash": "191a4ab7418c5f777572df708bb439b9",
+    "semantic_hash": "191a4ab7418c5f777572df708bb439b9"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-images-only-offset-4-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253898,
+    "ast_hash": "2ae5b2316331cec1bb29c2ea32bb4bea",
+    "semantic_hash": "2ae5b2316331cec1bb29c2ea32bb4bea"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/posts-list.php": {
+    "mtime": 1698773187.0,
+    "seen": 1789640595.125391,
+    "ast_hash": "aecd9d67d0f71bf67d70fa548f185ea1",
+    "semantic_hash": "aecd9d67d0f71bf67d70fa548f185ea1"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/team-4-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253924,
+    "ast_hash": "cfeb883305d644c9e0e3f548063473b6",
+    "semantic_hash": "cfeb883305d644c9e0e3f548063473b6"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-archive-blogging.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253936,
+    "ast_hash": "056f801628c958564d5e14408627a29d",
+    "semantic_hash": "056f801628c958564d5e14408627a29d"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-archive-portfolio.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253953,
+    "ast_hash": "8ac981cb710cf2732d9b413e5e7c8355",
+    "semantic_hash": "8ac981cb710cf2732d9b413e5e7c8355"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-home-blogging.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1253965,
+    "ast_hash": "037fa5bd1e6a5ac8d2873946d20fabff",
+    "semantic_hash": "037fa5bd1e6a5ac8d2873946d20fabff"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-home-business.php": {
+    "mtime": 1698773187.0,
+    "seen": 1789640595.1253977,
+    "ast_hash": "43b28c7ff4170daf8ba11af9599b62cf",
+    "semantic_hash": "43b28c7ff4170daf8ba11af9599b62cf"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-home-portfolio.php": {
+    "mtime": 1698773187.0,
+    "seen": 1789640595.125399,
+    "ast_hash": "fe06ab780c1ef9683de022f7c776aee2",
+    "semantic_hash": "fe06ab780c1ef9683de022f7c776aee2"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-index-blogging.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254003,
+    "ast_hash": "41b28eac92e87815dbf0f87ffa836bd5",
+    "semantic_hash": "41b28eac92e87815dbf0f87ffa836bd5"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-index-portfolio.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254015,
+    "ast_hash": "f015459e248463e098d2bbb9ecb7f5de",
+    "semantic_hash": "f015459e248463e098d2bbb9ecb7f5de"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-search-blogging.php": {
+    "mtime": 1698158123.0,
+    "seen": 1789640595.1254032,
+    "ast_hash": "e5a0d9b7fc1e688958c186a5fe382d43",
+    "semantic_hash": "e5a0d9b7fc1e688958c186a5fe382d43"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-search-portfolio.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254044,
+    "ast_hash": "2107d0672b53c8b29c1e6ced702346c8",
+    "semantic_hash": "2107d0672b53c8b29c1e6ced702346c8"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/template-single-portfolio.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254058,
+    "ast_hash": "e6b9f272db67de6ae3abfcdcf108b7fd",
+    "semantic_hash": "e6b9f272db67de6ae3abfcdcf108b7fd"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/testimonial-centered.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.125407,
+    "ast_hash": "6767fbc3c47e8d38391d848ca5016519",
+    "semantic_hash": "6767fbc3c47e8d38391d848ca5016519"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-alternating-images.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254084,
+    "ast_hash": "3bc1eaae2ee12bb6ed8595cc219ab23b",
+    "semantic_hash": "3bc1eaae2ee12bb6ed8595cc219ab23b"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-centered-statement-small.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.12541,
+    "ast_hash": "6e157cbbe520e8699d4efdcf595f529d",
+    "semantic_hash": "6e157cbbe520e8699d4efdcf595f529d"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-centered-statement.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254113,
+    "ast_hash": "46844ccaf81794a86a24d0b1e28510cb",
+    "semantic_hash": "46844ccaf81794a86a24d0b1e28510cb"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-faq.php": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1254127,
+    "ast_hash": "a7783fddd8b663420a2eb858dd8c92f4",
+    "semantic_hash": "a7783fddd8b663420a2eb858dd8c92f4"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-feature-grid-3-col.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254137,
+    "ast_hash": "63acf83ef23e0407df5f7d4fe5625ba7",
+    "semantic_hash": "63acf83ef23e0407df5f7d4fe5625ba7"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-project-details.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254148,
+    "ast_hash": "f38fd473a2d4b03822b2b2628b78d03e",
+    "semantic_hash": "f38fd473a2d4b03822b2b2628b78d03e"
+  },
+  "wp-content/themes/twentytwentyfour/patterns/text-title-left-image-right.php": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254163,
+    "ast_hash": "8727dca35a8a5eacd53b7a33bf4da7cd",
+    "semantic_hash": "8727dca35a8a5eacd53b7a33bf4da7cd"
+  },
+  "wp-content/themes/twentytwentyfour/styles/ember.json": {
+    "mtime": 1708089307.0,
+    "seen": 1789640595.1254175,
+    "ast_hash": "18939ade3a315ad443bbc048e9cd897c",
+    "semantic_hash": "18939ade3a315ad443bbc048e9cd897c"
+  },
+  "wp-content/themes/twentytwentyfour/styles/fossil.json": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1254199,
+    "ast_hash": "6e1c00e96032379b153dcf01d2fb1f15",
+    "semantic_hash": "6e1c00e96032379b153dcf01d2fb1f15"
+  },
+  "wp-content/themes/twentytwentyfour/styles/ice.json": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.125421,
+    "ast_hash": "16163e409accb664025e80593688647c",
+    "semantic_hash": "16163e409accb664025e80593688647c"
+  },
+  "wp-content/themes/twentytwentyfour/styles/maelstrom.json": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1254222,
+    "ast_hash": "f87c7002eb0dec6227444eced2d92c8e",
+    "semantic_hash": "f87c7002eb0dec6227444eced2d92c8e"
+  },
+  "wp-content/themes/twentytwentyfour/styles/mint.json": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1254234,
+    "ast_hash": "57c632afec4bae75c72cb45de15c09e7",
+    "semantic_hash": "57c632afec4bae75c72cb45de15c09e7"
+  },
+  "wp-content/themes/twentytwentyfour/styles/onyx.json": {
+    "mtime": 1699281803.0,
+    "seen": 1789640595.1254246,
+    "ast_hash": "2d67485332efc2c28c31ebce1ae5cd39",
+    "semantic_hash": "2d67485332efc2c28c31ebce1ae5cd39"
+  },
+  "wp-content/themes/twentytwentyfour/styles/rust.json": {
+    "mtime": 1697508864.0,
+    "seen": 1789640595.1254258,
+    "ast_hash": "705585c4f7c8d1cd6b09308cb807a01e",
+    "semantic_hash": "705585c4f7c8d1cd6b09308cb807a01e"
+  },
+  "wp-content/themes/twentytwentyfour/theme.json": {
+    "mtime": 1709201295.0,
+    "seen": 1789640595.125427,
+    "ast_hash": "60551786dd85b1d13bb9b10dc5f7d6d9",
+    "semantic_hash": "60551786dd85b1d13bb9b10dc5f7d6d9"
+  },
+  "wp-content/themes/twentytwentythree/patterns/call-to-action.php": {
+    "mtime": 1688923407.0,
+    "seen": 1789640595.125428,
+    "ast_hash": "7f9f4298390e7fc73b6c6cd452c580c9",
+    "semantic_hash": "7f9f4298390e7fc73b6c6cd452c580c9"
+  },
+  "wp-content/themes/twentytwentythree/patterns/footer-default.php": {
+    "mtime": 1666661112.0,
+    "seen": 1789640595.1254292,
+    "ast_hash": "ec7c78a287b50edf6bb047a93edeadd2",
+    "semantic_hash": "ec7c78a287b50edf6bb047a93edeadd2"
+  },
+  "wp-content/themes/twentytwentythree/patterns/hidden-404.php": {
+    "mtime": 1666053436.0,
+    "seen": 1789640595.1254306,
+    "ast_hash": "87d7a7f1e44d9d54745f1a7bf321b886",
+    "semantic_hash": "87d7a7f1e44d9d54745f1a7bf321b886"
+  },
+  "wp-content/themes/twentytwentythree/patterns/hidden-comments.php": {
+    "mtime": 1689632782.0,
+    "seen": 1789640595.1254318,
+    "ast_hash": "e9d7676d1775d28a9613e2e427dc3b91",
+    "semantic_hash": "e9d7676d1775d28a9613e2e427dc3b91"
+  },
+  "wp-content/themes/twentytwentythree/patterns/hidden-no-results.php": {
+    "mtime": 1664845933.0,
+    "seen": 1789640595.1254327,
+    "ast_hash": "c9431821f83bdb43306c7a4d94904f65",
+    "semantic_hash": "c9431821f83bdb43306c7a4d94904f65"
+  },
+  "wp-content/themes/twentytwentythree/patterns/post-meta.php": {
+    "mtime": 1666053436.0,
+    "seen": 1789640595.1254342,
+    "ast_hash": "c9c743aaa37100bee1da76e40cf61e9b",
+    "semantic_hash": "c9c743aaa37100bee1da76e40cf61e9b"
+  },
+  "wp-content/themes/twentytwentythree/styles/aubergine.json": {
+    "mtime": 1708546086.0,
+    "seen": 1789640595.125435,
+    "ast_hash": "f529e5abcef727c049e1a912e5f07611",
+    "semantic_hash": "f529e5abcef727c049e1a912e5f07611"
+  },
+  "wp-content/themes/twentytwentythree/styles/block-out.json": {
+    "mtime": 1708546086.0,
+    "seen": 1789640595.1254363,
+    "ast_hash": "f59169eced9fd409d126e3955f7c3247",
+    "semantic_hash": "f59169eced9fd409d126e3955f7c3247"
+  },
+  "wp-content/themes/twentytwentythree/styles/canary.json": {
+    "mtime": 1666661112.0,
+    "seen": 1789640595.1254375,
+    "ast_hash": "4aeea0585024e127ad37e6b1b98516c8",
+    "semantic_hash": "4aeea0585024e127ad37e6b1b98516c8"
+  },
+  "wp-content/themes/twentytwentythree/styles/electric.json": {
+    "mtime": 1666661112.0,
+    "seen": 1789640595.1254387,
+    "ast_hash": "cec7ad0a64e19a0251cea936b5d35fc1",
+    "semantic_hash": "cec7ad0a64e19a0251cea936b5d35fc1"
+  },
+  "wp-content/themes/twentytwentythree/styles/grapes.json": {
+    "mtime": 1666661112.0,
+    "seen": 1789640595.12544,
+    "ast_hash": "ed8ca9203f522c95554d838928dd0b15",
+    "semantic_hash": "ed8ca9203f522c95554d838928dd0b15"
+  },
+  "wp-content/themes/twentytwentythree/styles/marigold.json": {
+    "mtime": 1688478029.0,
+    "seen": 1789640595.125441,
+    "ast_hash": "39329e5ac2ed19054003cb12416108e5",
+    "semantic_hash": "39329e5ac2ed19054003cb12416108e5"
+  },
+  "wp-content/themes/twentytwentythree/styles/pilgrimage.json": {
+    "mtime": 1666661112.0,
+    "seen": 1789640595.125442,
+    "ast_hash": "4a7a37ce9bb76e36f67b66fb5b6c8a26",
+    "semantic_hash": "4a7a37ce9bb76e36f67b66fb5b6c8a26"
+  },
+  "wp-content/themes/twentytwentythree/styles/pitch.json": {
+    "mtime": 1708546086.0,
+    "seen": 1789640595.1254432,
+    "ast_hash": "e6a2264bf81d3f35e34defe4ab159937",
+    "semantic_hash": "e6a2264bf81d3f35e34defe4ab159937"
+  },
+  "wp-content/themes/twentytwentythree/styles/sherbet.json": {
+    "mtime": 1664845933.0,
+    "seen": 1789640595.1254444,
+    "ast_hash": "eb4b2b0fa0d32d8b9a4050978ded7c4f",
+    "semantic_hash": "eb4b2b0fa0d32d8b9a4050978ded7c4f"
+  },
+  "wp-content/themes/twentytwentythree/styles/whisper.json": {
+    "mtime": 1708546086.0,
+    "seen": 1789640595.1254456,
+    "ast_hash": "9b572524ab49abcc528e17f0ae007fb1",
+    "semantic_hash": "9b572524ab49abcc528e17f0ae007fb1"
+  },
+  "wp-content/themes/twentytwentythree/theme.json": {
+    "mtime": 1708546086.0,
+    "seen": 1789640595.1254466,
+    "ast_hash": "a32212ef413b1582de62cdb3fcaa12ee",
+    "semantic_hash": "a32212ef413b1582de62cdb3fcaa12ee"
+  },
+  "wp-content/themes/twentytwentytwo/functions.php": {
+    "mtime": 1694167401.0,
+    "seen": 1789640595.125448,
+    "ast_hash": "293cce70c36884c84e48ba731ceb5187",
+    "semantic_hash": "293cce70c36884c84e48ba731ceb5187"
+  },
+  "wp-content/themes/twentytwentytwo/inc/block-patterns.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1254492,
+    "ast_hash": "60e10c5dab2dde6f80c48ff0e7d7fbd3",
+    "semantic_hash": "60e10c5dab2dde6f80c48ff0e7d7fbd3"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-about-title-logo.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254501,
+    "ast_hash": "92a042b341f277fd060e2d0f4519a744",
+    "semantic_hash": "92a042b341f277fd060e2d0f4519a744"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-blog.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254513,
+    "ast_hash": "1d49d28a78bd3de05cb7ec12b36bd870",
+    "semantic_hash": "1d49d28a78bd3de05cb7ec12b36bd870"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-dark.php": {
+    "mtime": 1652878632.0,
+    "seen": 1789640595.1254525,
+    "ast_hash": "963a94ac4b1db6332d191c0b76d7a91a",
+    "semantic_hash": "963a94ac4b1db6332d191c0b76d7a91a"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-default.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254535,
+    "ast_hash": "3c5bb54f3c2294b1de44ec936882b41c",
+    "semantic_hash": "3c5bb54f3c2294b1de44ec936882b41c"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-logo.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254547,
+    "ast_hash": "a061f272275bb270b9382fdf3ae1c434",
+    "semantic_hash": "a061f272275bb270b9382fdf3ae1c434"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-navigation-copyright.php": {
+    "mtime": 1641241564.0,
+    "seen": 1789640595.1254559,
+    "ast_hash": "97fc7b1effcb428d9b95ab16fb6ddfb1",
+    "semantic_hash": "97fc7b1effcb428d9b95ab16fb6ddfb1"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-navigation.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.125457,
+    "ast_hash": "259405523046d55a8584003e2656a951",
+    "semantic_hash": "259405523046d55a8584003e2656a951"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-query-images-title-citation.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254585,
+    "ast_hash": "cbeb1866fee5662d1fd0448feb7e2912",
+    "semantic_hash": "cbeb1866fee5662d1fd0448feb7e2912"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-query-title-citation.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254594,
+    "ast_hash": "28284d941d0c35d101337c0d267fec56",
+    "semantic_hash": "28284d941d0c35d101337c0d267fec56"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-social-copyright.php": {
+    "mtime": 1641241564.0,
+    "seen": 1789640595.125461,
+    "ast_hash": "3a4c7f36f7cdf369c9ab8e48b241c85d",
+    "semantic_hash": "3a4c7f36f7cdf369c9ab8e48b241c85d"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/footer-title-tagline-social.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254623,
+    "ast_hash": "98d03a66c90e66309cc826cd4cb11135",
+    "semantic_hash": "98d03a66c90e66309cc826cd4cb11135"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-divider-dark.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1254632,
+    "ast_hash": "4ae22a42161f7243febe294534a745bf",
+    "semantic_hash": "4ae22a42161f7243febe294534a745bf"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-divider-light.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1254647,
+    "ast_hash": "cbbc29bf13dffc4871d9195198fbad17",
+    "semantic_hash": "cbbc29bf13dffc4871d9195198fbad17"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-featured-posts.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.1254659,
+    "ast_hash": "c6932963358c3441f0981544c4fe9500",
+    "semantic_hash": "c6932963358c3441f0981544c4fe9500"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-image-with-caption.php": {
+    "mtime": 1641241564.0,
+    "seen": 1789640595.125467,
+    "ast_hash": "9d5afa15290d5e60764fd821001280c4",
+    "semantic_hash": "9d5afa15290d5e60764fd821001280c4"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-large-list-names.php": {
+    "mtime": 1641241564.0,
+    "seen": 1789640595.1254685,
+    "ast_hash": "b1e07d7b599154f31c2e857fb1c6992d",
+    "semantic_hash": "b1e07d7b599154f31c2e857fb1c6992d"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-layered-images-with-duotone.php": {
+    "mtime": 1639501861.0,
+    "seen": 1789640595.1254694,
+    "ast_hash": "6bb33c535ea4b7dfce876431ab91858a",
+    "semantic_hash": "6bb33c535ea4b7dfce876431ab91858a"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-list-events.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254706,
+    "ast_hash": "a952bf5149476836f8def8cd56c25405",
+    "semantic_hash": "a952bf5149476836f8def8cd56c25405"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-pricing-table.php": {
+    "mtime": 1644048005.0,
+    "seen": 1789640595.125472,
+    "ast_hash": "fd781e897e6f2f26dbcbc6a473513afd",
+    "semantic_hash": "fd781e897e6f2f26dbcbc6a473513afd"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-subscribe.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.125473,
+    "ast_hash": "8309923f65f5233dfee10235c0452173",
+    "semantic_hash": "8309923f65f5233dfee10235c0452173"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-two-images-text.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1254742,
+    "ast_hash": "47b9dbe841536e8c3223eb390c4ab368",
+    "semantic_hash": "47b9dbe841536e8c3223eb390c4ab368"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-video-header-details.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254754,
+    "ast_hash": "0fb285896e26a118dfbc83d9614e7806",
+    "semantic_hash": "0fb285896e26a118dfbc83d9614e7806"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-video-trailer.php": {
+    "mtime": 1641241564.0,
+    "seen": 1789640595.1254766,
+    "ast_hash": "18fcc7e2a991e6939aec79738379dfc8",
+    "semantic_hash": "18fcc7e2a991e6939aec79738379dfc8"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/general-wide-image-intro-buttons.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1254778,
+    "ast_hash": "e07ffb0530c05937f27f470789547fe1",
+    "semantic_hash": "e07ffb0530c05937f27f470789547fe1"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-centered-logo-black-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.125479,
+    "ast_hash": "e7146684e0883134581390f6e27fa209",
+    "semantic_hash": "e7146684e0883134581390f6e27fa209"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-centered-logo.php": {
+    "mtime": 1642434239.0,
+    "seen": 1789640595.1254802,
+    "ast_hash": "bc9fdc15fb6310e48f985ac363e29355",
+    "semantic_hash": "bc9fdc15fb6310e48f985ac363e29355"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-centered-title-navigation-social.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.1254811,
+    "ast_hash": "760a3a582cd37c245fb49bd915be3bc4",
+    "semantic_hash": "760a3a582cd37c245fb49bd915be3bc4"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-default.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254826,
+    "ast_hash": "1eec19bdff184f532931576168e9f845",
+    "semantic_hash": "1eec19bdff184f532931576168e9f845"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-image-background-overlay.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254835,
+    "ast_hash": "665138332614ec37fa40e18ca93b1331",
+    "semantic_hash": "665138332614ec37fa40e18ca93b1331"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-image-background.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254847,
+    "ast_hash": "67e17b76651f490937e3e28575b7401e",
+    "semantic_hash": "67e17b76651f490937e3e28575b7401e"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-large-dark.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.125486,
+    "ast_hash": "803fb520b523c80a5cb323c2673bda96",
+    "semantic_hash": "803fb520b523c80a5cb323c2673bda96"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-logo-navigation-gray-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.125487,
+    "ast_hash": "dac530f60af4f4803d664810542b62ea",
+    "semantic_hash": "dac530f60af4f4803d664810542b62ea"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-logo-navigation-offset-tagline.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254883,
+    "ast_hash": "394c56d3096b190c8fabd6b58f0f792f",
+    "semantic_hash": "394c56d3096b190c8fabd6b58f0f792f"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-logo-navigation-social-black-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.1254895,
+    "ast_hash": "a2f0f07930ab153dc249e9fb769a195d",
+    "semantic_hash": "a2f0f07930ab153dc249e9fb769a195d"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-small-dark.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1254907,
+    "ast_hash": "ad87a60590c6ecc660d93a712d2fa37f",
+    "semantic_hash": "ad87a60590c6ecc660d93a712d2fa37f"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-stacked.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254916,
+    "ast_hash": "bc771d0bf3a52f378737016656b56726",
+    "semantic_hash": "bc771d0bf3a52f378737016656b56726"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-text-only-green-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.125493,
+    "ast_hash": "1bd90fe7cd0a205e136fc49d8a07db9e",
+    "semantic_hash": "1bd90fe7cd0a205e136fc49d8a07db9e"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-text-only-salmon-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.125494,
+    "ast_hash": "054837f3b0e113e2c34b9e8e203977fe",
+    "semantic_hash": "054837f3b0e113e2c34b9e8e203977fe"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-text-only-with-tagline-black-background.php": {
+    "mtime": 1674550272.0,
+    "seen": 1789640595.1254952,
+    "ast_hash": "d259b292812ecaaf2bee1034316e64ec",
+    "semantic_hash": "d259b292812ecaaf2bee1034316e64ec"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-title-and-button.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254966,
+    "ast_hash": "efc3da4dff03f9fb72d93d572bbe57c0",
+    "semantic_hash": "efc3da4dff03f9fb72d93d572bbe57c0"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-title-navigation-social.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254976,
+    "ast_hash": "cb3597f4bad25d8150ed1722ca46a02e",
+    "semantic_hash": "cb3597f4bad25d8150ed1722ca46a02e"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/header-with-tagline.php": {
+    "mtime": 1641916682.0,
+    "seen": 1789640595.1254988,
+    "ast_hash": "776ef8b94f2f8952720b77f09ef24c4f",
+    "semantic_hash": "776ef8b94f2f8952720b77f09ef24c4f"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/hidden-404.php": {
+    "mtime": 1643845382.0,
+    "seen": 1789640595.1255002,
+    "ast_hash": "65dca7d038c86eade94de912641001fc",
+    "semantic_hash": "65dca7d038c86eade94de912641001fc"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/hidden-bird.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.1255012,
+    "ast_hash": "7b192a81a09a5751cb4d61c1c4d9218c",
+    "semantic_hash": "7b192a81a09a5751cb4d61c1c4d9218c"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/hidden-heading-and-bird.php": {
+    "mtime": 1695058699.0,
+    "seen": 1789640595.125502,
+    "ast_hash": "dead3b50bd5ed726bfc80e573e5c5e91",
+    "semantic_hash": "dead3b50bd5ed726bfc80e573e5c5e91"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-large-image-and-buttons.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255035,
+    "ast_hash": "83f05bfb905f031fa24096d717f146f8",
+    "semantic_hash": "83f05bfb905f031fa24096d717f146f8"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-links-dark.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255047,
+    "ast_hash": "ae55873612ee9ce7ce879c4b9187b744",
+    "semantic_hash": "ae55873612ee9ce7ce879c4b9187b744"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-links.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255057,
+    "ast_hash": "a8a8b71663766312307d1c4dd5719b94",
+    "semantic_hash": "a8a8b71663766312307d1c4dd5719b94"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-media-left.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.125507,
+    "ast_hash": "b8daaa433cbad562bb84747004dfafef",
+    "semantic_hash": "b8daaa433cbad562bb84747004dfafef"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-media-right.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255083,
+    "ast_hash": "d5639a867c4cf8e00337a990e9b800fe",
+    "semantic_hash": "d5639a867c4cf8e00337a990e9b800fe"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-simple-dark.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255093,
+    "ast_hash": "77dc41c094dda6ab4b1b17d4bc41a954",
+    "semantic_hash": "77dc41c094dda6ab4b1b17d4bc41a954"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-about-solid-color.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255105,
+    "ast_hash": "2850c5a8d6cd1672e37803f7ee6d4262",
+    "semantic_hash": "2850c5a8d6cd1672e37803f7ee6d4262"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-layout-image-and-text.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255116,
+    "ast_hash": "4799239caec4cd73202bf4567b0ae4a8",
+    "semantic_hash": "4799239caec4cd73202bf4567b0ae4a8"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-layout-image-text-and-video.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255126,
+    "ast_hash": "a1e789e4638fb5c0a02be32e00f998e0",
+    "semantic_hash": "a1e789e4638fb5c0a02be32e00f998e0"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-layout-two-columns.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.125514,
+    "ast_hash": "c8c3f6b79291ba869a8fabb0189c5beb",
+    "semantic_hash": "c8c3f6b79291ba869a8fabb0189c5beb"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-sidebar-blog-posts-right.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255152,
+    "ast_hash": "e9cc9d6e38e09552e34f4d9a536bca81",
+    "semantic_hash": "e9cc9d6e38e09552e34f4d9a536bca81"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-sidebar-blog-posts.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255162,
+    "ast_hash": "16aa3d4ee6fb61f4cf599a7ba50718a0",
+    "semantic_hash": "16aa3d4ee6fb61f4cf599a7ba50718a0"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-sidebar-grid-posts.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255176,
+    "ast_hash": "05204d6363201d851db1a6a68e399ee5",
+    "semantic_hash": "05204d6363201d851db1a6a68e399ee5"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/page-sidebar-poster.php": {
+    "mtime": 1707420735.0,
+    "seen": 1789640595.1255186,
+    "ast_hash": "f0f84e3e9a4162e70ec23a6de0527615",
+    "semantic_hash": "f0f84e3e9a4162e70ec23a6de0527615"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-default.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.1255212,
+    "ast_hash": "dfa9bf1cb4a8cf387a0187a73442b18c",
+    "semantic_hash": "dfa9bf1cb4a8cf387a0187a73442b18c"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-grid.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.1255224,
+    "ast_hash": "c4e29e7f43dbf383c37ce42491d240b6",
+    "semantic_hash": "c4e29e7f43dbf383c37ce42491d240b6"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-image-grid.php": {
+    "mtime": 1639501861.0,
+    "seen": 1789640595.1255236,
+    "ast_hash": "31783b991ddf0e1e0fa213ee3a79c856",
+    "semantic_hash": "31783b991ddf0e1e0fa213ee3a79c856"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-irregular-grid.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.1255248,
+    "ast_hash": "fc7c2d2b03ec41fa0ba9fc0673e59aa4",
+    "semantic_hash": "fc7c2d2b03ec41fa0ba9fc0673e59aa4"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-large-titles.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.125526,
+    "ast_hash": "2318de2e2faf2e6e682dd8c958da82e1",
+    "semantic_hash": "2318de2e2faf2e6e682dd8c958da82e1"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-simple-blog.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.1255271,
+    "ast_hash": "b9ffa3d588f29b50b788c9b52a2d0172",
+    "semantic_hash": "b9ffa3d588f29b50b788c9b52a2d0172"
+  },
+  "wp-content/themes/twentytwentytwo/inc/patterns/query-text-grid.php": {
+    "mtime": 1640019005.0,
+    "seen": 1789640595.125528,
+    "ast_hash": "b427297a1357239de0fc4306f24b1821",
+    "semantic_hash": "b427297a1357239de0fc4306f24b1821"
+  },
+  "wp-content/themes/twentytwentytwo/index.php": {
+    "mtime": 1694098761.0,
+    "seen": 1789640595.1255293,
+    "ast_hash": "dfdd9e64586d6bba5f4cd20057b0ba84",
+    "semantic_hash": "dfdd9e64586d6bba5f4cd20057b0ba84"
+  },
+  "wp-content/themes/twentytwentytwo/styles/blue.json": {
+    "mtime": 1650986771.0,
+    "seen": 1789640595.1255307,
+    "ast_hash": "acf002f07188eb45743a1cd91d582bb9",
+    "semantic_hash": "acf002f07188eb45743a1cd91d582bb9"
+  },
+  "wp-content/themes/twentytwentytwo/styles/pink.json": {
+    "mtime": 1650986771.0,
+    "seen": 1789640595.1255317,
+    "ast_hash": "e91d076bf4bc0632268d49d4b1ae78b6",
+    "semantic_hash": "e91d076bf4bc0632268d49d4b1ae78b6"
+  },
+  "wp-content/themes/twentytwentytwo/styles/swiss.json": {
+    "mtime": 1650986771.0,
+    "seen": 1789640595.1255329,
+    "ast_hash": "6da8834c0bb9d63d2429dec1418a7845",
+    "semantic_hash": "6da8834c0bb9d63d2429dec1418a7845"
+  },
+  "wp-content/themes/twentytwentytwo/theme.json": {
+    "mtime": 1706015236.0,
+    "seen": 1789640595.1255343,
+    "ast_hash": "fc5328049ff230f792c2aada8d160236",
+    "semantic_hash": "fc5328049ff230f792c2aada8d160236"
+  },
+  "wp-content/themes/twentytwentytwo/assets/videos/birds.mp4": {
+    "mtime": 1638895082.0,
+    "seen": 1789640595.1255355,
+    "ast_hash": "c15071348d2ff3ad0f2d95bf5355d964",
+    "semantic_hash": "c15071348d2ff3ad0f2d95bf5355d964"
+  }
+}

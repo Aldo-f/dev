@@ -140,6 +140,7 @@ class ComposerStaticInitCircles
         'OCA\\Circles\\Exceptions\\CircleAlreadyExistsException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleAlreadyExistsException.php',
         'OCA\\Circles\\Exceptions\\CircleDoesNotExistException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleDoesNotExistException.php',
         'OCA\\Circles\\Exceptions\\CircleNameFirstCharException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleNameFirstCharException.php',
+        'OCA\\Circles\\Exceptions\\CircleNameTooLongException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleNameTooLongException.php',
         'OCA\\Circles\\Exceptions\\CircleNameTooShortException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleNameTooShortException.php',
         'OCA\\Circles\\Exceptions\\CircleNotFoundException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleNotFoundException.php',
         'OCA\\Circles\\Exceptions\\CircleTypeDisabledException' => __DIR__ . '/../..' . '/lib/Exceptions/CircleTypeDisabledException.php',

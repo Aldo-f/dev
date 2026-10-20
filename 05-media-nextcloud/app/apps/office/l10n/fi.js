@@ -1,6 +1,10 @@
 OC.L10N.register(
     "office",
     {
+    "Documents" : "Asiakirjat",
+    "Spreadsheets" : "Laskentataulukot",
+    "Presentations" : "Esitykset",
+    "Diagrams" : "Kaaviot",
     "Office" : "Toimisto",
     "Create new" : "Luo uusi",
     "Scroll left" : "Vieritä vasemmalle",
@@ -15,14 +19,11 @@ OC.L10N.register(
     "All" : "Kaikki",
     "Mine" : "Omat",
     "Shared with me" : "Jaettu kanssasi",
+    "Starred" : "Suosikkimerkintä päälle/pois",
     "Switch to grid view" : "Vaihda ruudukkonäkymään",
     "Switch to list view" : "Vaihda taulukkonäkymään",
     "Create" : "Luo",
     "Filename" : "Tiedostonimi",
-    "Documents" : "Asiakirjat",
-    "Spreadsheets" : "Laskentataulukot",
-    "Presentations" : "Esitykset",
-    "Diagrams" : "Kaaviot",
     "Filename cannot be empty" : "Tiedoston nimi ei voi olla tyhjä",
     "Filename contains invalid characters" : "Tiedostonimi sisältää virheellisiä merkkejä"
 },

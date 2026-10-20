@@ -1,0 +1,38 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: clocky
+  namespace: default
+  labels:
+    app: clocky
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: clocky
+  template:
+    metadata:
+      labels:
+        app: clocky
+    spec:
+      containers:
+      - name: clocky
+        image: clocky:local
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 3000
+        env:
+        - name: NODE_ENV
+          value: "production"
+        readinessProbe:
+          httpGet:
+            path: /api/community-clocks
+            port: 3000
+          initialDelaySeconds: 10
+          periodSeconds: 10
+        livenessProbe:
+          httpGet:
+            path: /api/community-clocks
+            port: 3000
+          initialDelaySeconds: 15
+          periodSeconds: 30

@@ -1,0 +1,2777 @@
+{
+  "communities": {
+    "0": [
+      "wp_content_plugins_akismet_class_akismet",
+      "wp_content_plugins_akismet_class_akismet_akismet",
+      "wp_content_plugins_akismet_class_akismet_akismet_add_comment_nonce",
+      "wp_content_plugins_akismet_class_akismet_akismet_add_to_jetpack_options_whitelist",
+      "wp_content_plugins_akismet_class_akismet_akismet_added_option",
+      "wp_content_plugins_akismet_class_akismet_akismet_allow_discard",
+      "wp_content_plugins_akismet_class_akismet_akismet_append_custom_form_fields",
+      "wp_content_plugins_akismet_class_akismet_akismet_auto_check_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_auto_check_update_meta",
+      "wp_content_plugins_akismet_class_akismet_akismet_bail_on_activation",
+      "wp_content_plugins_akismet_class_akismet_akismet_build_query",
+      "wp_content_plugins_akismet_class_akismet_akismet_check_db_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_check_key_status",
+      "wp_content_plugins_akismet_class_akismet_akismet_cmp_time",
+      "wp_content_plugins_akismet_class_akismet_akismet_comments_match",
+      "wp_content_plugins_akismet_class_akismet_akismet_cron_recheck",
+      "wp_content_plugins_akismet_class_akismet_akismet_deactivate_key",
+      "wp_content_plugins_akismet_class_akismet_akismet_delete_old_comments",
+      "wp_content_plugins_akismet_class_akismet_akismet_delete_old_comments_meta",
+      "wp_content_plugins_akismet_class_akismet_akismet_delete_orphaned_commentmeta",
+      "wp_content_plugins_akismet_class_akismet_akismet_disable_moderation_emails_if_unreachable",
+      "wp_content_plugins_akismet_class_akismet_akismet_display_comment_form_privacy_notice",
+      "wp_content_plugins_akismet_class_akismet_akismet_fix_scheduled_recheck",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_access_token",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_akismet_form_fields",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_api_key",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_comment_history",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_ip_address",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_last_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_microtime",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_referer",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_user_agent",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_user_comments_approved",
+      "wp_content_plugins_akismet_class_akismet_akismet_get_user_roles",
+      "wp_content_plugins_akismet_class_akismet_akismet_http_post",
+      "wp_content_plugins_akismet_class_akismet_akismet_init",
+      "wp_content_plugins_akismet_class_akismet_akismet_init_hooks",
+      "wp_content_plugins_akismet_class_akismet_akismet_inject_custom_form_fields",
+      "wp_content_plugins_akismet_class_akismet_akismet_is_test_mode",
+      "wp_content_plugins_akismet_class_akismet_akismet_last_comment_status",
+      "wp_content_plugins_akismet_class_akismet_akismet_last_comment_status_change_came_from_akismet",
+      "wp_content_plugins_akismet_class_akismet_akismet_load_form_js",
+      "wp_content_plugins_akismet_class_akismet_akismet_load_form_js_via_filter",
+      "wp_content_plugins_akismet_class_akismet_akismet_log",
+      "wp_content_plugins_akismet_class_akismet_akismet_matches_last_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_output_custom_form_fields",
+      "wp_content_plugins_akismet_class_akismet_akismet_plugin_activation",
+      "wp_content_plugins_akismet_class_akismet_akismet_plugin_deactivation",
+      "wp_content_plugins_akismet_class_akismet_akismet_pre_check_pingback",
+      "wp_content_plugins_akismet_class_akismet_akismet_predefined_api_key",
+      "wp_content_plugins_akismet_class_akismet_akismet_prepare_custom_form_values",
+      "wp_content_plugins_akismet_class_akismet_akismet_recheck_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_rest_auto_check_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_sanitize_comment_as_submitted",
+      "wp_content_plugins_akismet_class_akismet_akismet_set_form_js_async",
+      "wp_content_plugins_akismet_class_akismet_akismet_set_last_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_submit_nonspam_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_submit_spam_comment",
+      "wp_content_plugins_akismet_class_akismet_akismet_transition_comment_status",
+      "wp_content_plugins_akismet_class_akismet_akismet_update_alert",
+      "wp_content_plugins_akismet_class_akismet_akismet_update_comment_history",
+      "wp_content_plugins_akismet_class_akismet_akismet_updated_option",
+      "wp_content_plugins_akismet_class_akismet_akismet_verify_key",
+      "wp_content_plugins_akismet_class_akismet_akismet_view"
+    ],
+    "1": [
+      "wp_content_plugins_akismet_class_akismet_admin",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_add_comment_author_url",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_admin_head",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_admin_help",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_admin_init",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_admin_menu",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_admin_plugin_settings_link",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_are_any_comments_waiting_to_be_checked",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_check_for_spam_button",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_check_server_connectivity",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_check_server_ip_connectivity",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_comment_row_action",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_comment_status_meta_box",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_connect_jetpack_user",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_dashboard_stats",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_alert",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_api_key_warning",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_configuration_page",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_notice",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_page",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_spam_check_warning",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_start_page",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_stats_page",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_status",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_display_usage_limit_alert",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_enter_api_key",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_erase_personal_data",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_exclude_commentmeta_from_export",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_akismet_user",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_asset_file_version",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_jetpack_user",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_notice_kses_allowed_elements",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_page_url",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_server_connectivity",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_spam_count",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_stats",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_get_usage_limit_alert_data",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_init",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_init_hooks",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_load_menu",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_load_resources",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_modify_plugin_description",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_plugin_action_links",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_recheck_queue",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_recheck_queue_portion",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_register_personal_data_eraser",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_remove_comment_author_url",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_rightnow_stats",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_save_key",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_set_form_privacy_notice_option",
+      "wp_content_plugins_akismet_class_akismet_admin_akismet_admin_verify_wpcom_key",
+      "wp_content_plugins_akismet_wrapper_akismet_check_for_spam_button",
+      "wp_content_plugins_akismet_wrapper_akismet_check_server_connectivity",
+      "wp_content_plugins_akismet_wrapper_akismet_comment_row_action",
+      "wp_content_plugins_akismet_wrapper_akismet_rightnow",
+      "wp_content_plugins_akismet_wrapper_akismet_spam_count"
+    ],
+    "2": [
+      "wp_content_plugins_akismet_wrapper",
+      "wp_content_plugins_akismet_wrapper_akismet_add_comment_author_url",
+      "wp_content_plugins_akismet_wrapper_akismet_add_comment_nonce",
+      "wp_content_plugins_akismet_wrapper_akismet_admin_init",
+      "wp_content_plugins_akismet_wrapper_akismet_admin_menu",
+      "wp_content_plugins_akismet_wrapper_akismet_admin_warnings",
+      "wp_content_plugins_akismet_wrapper_akismet_auto_check_comment",
+      "wp_content_plugins_akismet_wrapper_akismet_auto_check_update_meta",
+      "wp_content_plugins_akismet_wrapper_akismet_caught",
+      "wp_content_plugins_akismet_wrapper_akismet_check_db_comment",
+      "wp_content_plugins_akismet_wrapper_akismet_check_key_status",
+      "wp_content_plugins_akismet_wrapper_akismet_cmp_time",
+      "wp_content_plugins_akismet_wrapper_akismet_comment_column_row",
+      "wp_content_plugins_akismet_wrapper_akismet_comment_status_meta_box",
+      "wp_content_plugins_akismet_wrapper_akismet_comments_columns",
+      "wp_content_plugins_akismet_wrapper_akismet_conf",
+      "wp_content_plugins_akismet_wrapper_akismet_cron_recheck",
+      "wp_content_plugins_akismet_wrapper_akismet_delete_old",
+      "wp_content_plugins_akismet_wrapper_akismet_delete_old_metadata",
+      "wp_content_plugins_akismet_wrapper_akismet_fix_scheduled_recheck",
+      "wp_content_plugins_akismet_wrapper_akismet_get_comment_history",
+      "wp_content_plugins_akismet_wrapper_akismet_get_ip_address",
+      "wp_content_plugins_akismet_wrapper_akismet_get_key",
+      "wp_content_plugins_akismet_wrapper_akismet_get_server_connectivity",
+      "wp_content_plugins_akismet_wrapper_akismet_get_user_comments_approved",
+      "wp_content_plugins_akismet_wrapper_akismet_get_user_roles",
+      "wp_content_plugins_akismet_wrapper_akismet_http_post",
+      "wp_content_plugins_akismet_wrapper_akismet_init",
+      "wp_content_plugins_akismet_wrapper_akismet_kill_proxy_check",
+      "wp_content_plugins_akismet_wrapper_akismet_load_js_and_css",
+      "wp_content_plugins_akismet_wrapper_akismet_load_menu",
+      "wp_content_plugins_akismet_wrapper_akismet_manage_page",
+      "wp_content_plugins_akismet_wrapper_akismet_microtime",
+      "wp_content_plugins_akismet_wrapper_akismet_nonce_field",
+      "wp_content_plugins_akismet_wrapper_akismet_pingback_forwarded_for",
+      "wp_content_plugins_akismet_wrapper_akismet_plugin_action_links",
+      "wp_content_plugins_akismet_wrapper_akismet_pre_check_pingback",
+      "wp_content_plugins_akismet_wrapper_akismet_recheck_queue",
+      "wp_content_plugins_akismet_wrapper_akismet_remove_comment_author_url",
+      "wp_content_plugins_akismet_wrapper_akismet_result_hold",
+      "wp_content_plugins_akismet_wrapper_akismet_result_spam",
+      "wp_content_plugins_akismet_wrapper_akismet_server_connectivity_ok",
+      "wp_content_plugins_akismet_wrapper_akismet_spam_comments",
+      "wp_content_plugins_akismet_wrapper_akismet_spam_totals",
+      "wp_content_plugins_akismet_wrapper_akismet_stats",
+      "wp_content_plugins_akismet_wrapper_akismet_stats_display",
+      "wp_content_plugins_akismet_wrapper_akismet_submit_nonspam_comment",
+      "wp_content_plugins_akismet_wrapper_akismet_submit_spam_comment",
+      "wp_content_plugins_akismet_wrapper_akismet_test_mode",
+      "wp_content_plugins_akismet_wrapper_akismet_text_add_link_callback",
+      "wp_content_plugins_akismet_wrapper_akismet_text_add_link_class",
+      "wp_content_plugins_akismet_wrapper_akismet_transition_comment_status",
+      "wp_content_plugins_akismet_wrapper_akismet_update_alert",
+      "wp_content_plugins_akismet_wrapper_akismet_update_comment_history",
+      "wp_content_plugins_akismet_wrapper_akismet_verify_key",
+      "wp_content_plugins_akismet_wrapper_akismet_version_warning",
+      "wp_content_plugins_akismet_wrapper_redirect_old_akismet_urls"
+    ],
+    "3": [
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_button",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_post_comments",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_post_title",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_pullquote",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_query_title",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_quote",
+      "wp_content_themes_twentytwentytwo_theme_blocks_core_site_title",
+      "wp_content_themes_twentytwentytwo_theme_border_radius",
+      "wp_content_themes_twentytwentytwo_theme_border_width",
+      "wp_content_themes_twentytwentytwo_theme_color_background",
+      "wp_content_themes_twentytwentytwo_theme_color_text",
+      "wp_content_themes_twentytwentytwo_theme_core_button_border",
+      "wp_content_themes_twentytwentytwo_theme_core_button_color",
+      "wp_content_themes_twentytwentytwo_theme_core_button_typography",
+      "wp_content_themes_twentytwentytwo_theme_core_post_comments_spacing",
+      "wp_content_themes_twentytwentytwo_theme_core_post_title_typography",
+      "wp_content_themes_twentytwentytwo_theme_core_pullquote_border",
+      "wp_content_themes_twentytwentytwo_theme_core_query_title_typography",
+      "wp_content_themes_twentytwentytwo_theme_core_quote_border",
+      "wp_content_themes_twentytwentytwo_theme_core_site_title_typography",
+      "wp_content_themes_twentytwentytwo_theme_elements_h1",
+      "wp_content_themes_twentytwentytwo_theme_elements_h2",
+      "wp_content_themes_twentytwentytwo_theme_elements_h3",
+      "wp_content_themes_twentytwentytwo_theme_elements_h4",
+      "wp_content_themes_twentytwentytwo_theme_elements_h5",
+      "wp_content_themes_twentytwentytwo_theme_elements_h6",
+      "wp_content_themes_twentytwentytwo_theme_elements_link",
+      "wp_content_themes_twentytwentytwo_theme_h1_typography",
+      "wp_content_themes_twentytwentytwo_theme_h2_typography",
+      "wp_content_themes_twentytwentytwo_theme_h3_typography",
+      "wp_content_themes_twentytwentytwo_theme_h4_typography",
+      "wp_content_themes_twentytwentytwo_theme_h5_typography",
+      "wp_content_themes_twentytwentytwo_theme_h6_typography",
+      "wp_content_themes_twentytwentytwo_theme_link_color",
+      "wp_content_themes_twentytwentytwo_theme_padding_top",
+      "wp_content_themes_twentytwentytwo_theme_spacing_blockgap",
+      "wp_content_themes_twentytwentytwo_theme_spacing_padding",
+      "wp_content_themes_twentytwentytwo_theme_styles",
+      "wp_content_themes_twentytwentytwo_theme_styles_blocks",
+      "wp_content_themes_twentytwentytwo_theme_styles_color",
+      "wp_content_themes_twentytwentytwo_theme_styles_elements",
+      "wp_content_themes_twentytwentytwo_theme_styles_spacing",
+      "wp_content_themes_twentytwentytwo_theme_styles_typography",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontfamily",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontsize",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontstyle",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontweight",
+      "wp_content_themes_twentytwentytwo_theme_typography_lineheight",
+      "wp_content_themes_twentytwentytwo_theme_typography_texttransform"
+    ],
+    "4": [
+      "wp_content_themes_twentytwentyfour_styles_maelstrom",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_blocks_core_button",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_blocks_core_navigation",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_border_radius",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_border_width",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_button_border",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_button_color",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_button_hover",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_button_spacing",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_button_typography",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_color_background",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_color_text",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_core_button_variations",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_core_navigation_typography",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_elements_button",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_elements_heading",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_heading_typography",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_hover_color",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_outline_border",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_outline_spacing",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_padding_bottom",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_padding_left",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_padding_right",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_padding_top",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_schema",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_settings",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_settings_typography",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_spacing_padding",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_styles",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_title",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontfamilies",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontsize",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontsizes",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_typography_letterspacing",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_variations_outline",
+      "wp_content_themes_twentytwentyfour_styles_maelstrom_version"
+    ],
+    "5": [
+      "wp_content_themes_twentytwentyfour_styles_rust",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_calendar",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_comment_date",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_comment_edit_link",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_comment_reply_link",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_post_date",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_post_terms",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_styles_rust_blocks_core_site_tagline",
+      "wp_content_themes_twentytwentyfour_styles_rust_border_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_button_focus",
+      "wp_content_themes_twentytwentyfour_styles_rust_button_hover",
+      "wp_content_themes_twentytwentyfour_styles_rust_caption_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_color_background",
+      "wp_content_themes_twentytwentyfour_styles_rust_color_duotone",
+      "wp_content_themes_twentytwentyfour_styles_rust_color_gradients",
+      "wp_content_themes_twentytwentyfour_styles_rust_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_rust_color_text",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_calendar_css",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_comment_date_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_comment_date_elements",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_comment_edit_link_elements",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_comment_reply_link_elements",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_post_date_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_post_date_elements",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_post_terms_css",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_quote_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_core_site_tagline_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_elements_button",
+      "wp_content_themes_twentytwentyfour_styles_rust_elements_caption",
+      "wp_content_themes_twentytwentyfour_styles_rust_elements_link",
+      "wp_content_themes_twentytwentyfour_styles_rust_focus_border",
+      "wp_content_themes_twentytwentyfour_styles_rust_focus_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_hover_border",
+      "wp_content_themes_twentytwentyfour_styles_rust_hover_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_link_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_schema",
+      "wp_content_themes_twentytwentyfour_styles_rust_settings",
+      "wp_content_themes_twentytwentyfour_styles_rust_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_rust_styles",
+      "wp_content_themes_twentytwentyfour_styles_rust_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_rust_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_rust_title",
+      "wp_content_themes_twentytwentyfour_styles_rust_version"
+    ],
+    "6": [
+      "wp_content_themes_twentytwentyfour_styles_mint",
+      "wp_content_themes_twentytwentyfour_styles_mint_blocks_core_navigation",
+      "wp_content_themes_twentytwentyfour_styles_mint_blocks_core_pullquote",
+      "wp_content_themes_twentytwentyfour_styles_mint_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_styles_mint_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_styles_mint_caption_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_mint_core_navigation_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_core_pullquote_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_core_quote_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_caption",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_h1",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_h2",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_h3",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_h4",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_h5",
+      "wp_content_themes_twentytwentyfour_styles_mint_elements_heading",
+      "wp_content_themes_twentytwentyfour_styles_mint_h1_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_h2_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_h3_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_h4_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_h5_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_heading_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_schema",
+      "wp_content_themes_twentytwentyfour_styles_mint_settings",
+      "wp_content_themes_twentytwentyfour_styles_mint_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_mint_settings_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_styles",
+      "wp_content_themes_twentytwentyfour_styles_mint_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_mint_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_mint_styles_typography",
+      "wp_content_themes_twentytwentyfour_styles_mint_title",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fluid",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fontfamilies",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fontsize",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_styles_mint_typography_lineheight",
+      "wp_content_themes_twentytwentyfour_styles_mint_version"
+    ],
+    "7": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_code",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_navigation",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_excerpt",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_theme_button_typography",
+      "wp_content_themes_twentytwentyfour_theme_cite_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_code_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_code_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_author_name_color",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_author_name_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_author_name_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_navigation_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_navigation_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_excerpt_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_pullquote_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_border",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_color",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_css",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_quote_variations",
+      "wp_content_themes_twentytwentyfour_theme_core_site_title_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_theme_elements_cite",
+      "wp_content_themes_twentytwentyfour_theme_elements_heading",
+      "wp_content_themes_twentytwentyfour_theme_heading_color",
+      "wp_content_themes_twentytwentyfour_theme_heading_typography",
+      "wp_content_themes_twentytwentyfour_theme_plain_color",
+      "wp_content_themes_twentytwentyfour_theme_plain_spacing",
+      "wp_content_themes_twentytwentyfour_theme_plain_typography",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_theme_typography_letterspacing",
+      "wp_content_themes_twentytwentyfour_theme_typography_lineheight",
+      "wp_content_themes_twentytwentyfour_theme_variations_plain"
+    ],
+    "8": [
+      "wp_content_themes_twentytwentythree_styles_electric",
+      "wp_content_themes_twentytwentythree_styles_electric_active_typography",
+      "wp_content_themes_twentytwentythree_styles_electric_border_color",
+      "wp_content_themes_twentytwentythree_styles_electric_border_style",
+      "wp_content_themes_twentytwentythree_styles_electric_border_width",
+      "wp_content_themes_twentytwentythree_styles_electric_button_active",
+      "wp_content_themes_twentytwentythree_styles_electric_button_border",
+      "wp_content_themes_twentytwentythree_styles_electric_button_color",
+      "wp_content_themes_twentytwentythree_styles_electric_button_focus",
+      "wp_content_themes_twentytwentythree_styles_electric_button_hover",
+      "wp_content_themes_twentytwentythree_styles_electric_button_spacing",
+      "wp_content_themes_twentytwentythree_styles_electric_button_visited",
+      "wp_content_themes_twentytwentythree_styles_electric_color_background",
+      "wp_content_themes_twentytwentythree_styles_electric_color_palette",
+      "wp_content_themes_twentytwentythree_styles_electric_color_text",
+      "wp_content_themes_twentytwentythree_styles_electric_elements_button",
+      "wp_content_themes_twentytwentythree_styles_electric_elements_link",
+      "wp_content_themes_twentytwentythree_styles_electric_focus_typography",
+      "wp_content_themes_twentytwentythree_styles_electric_hover_border",
+      "wp_content_themes_twentytwentythree_styles_electric_hover_color",
+      "wp_content_themes_twentytwentythree_styles_electric_link_active",
+      "wp_content_themes_twentytwentythree_styles_electric_link_focus",
+      "wp_content_themes_twentytwentythree_styles_electric_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_electric_padding_left",
+      "wp_content_themes_twentytwentythree_styles_electric_padding_right",
+      "wp_content_themes_twentytwentythree_styles_electric_padding_top",
+      "wp_content_themes_twentytwentythree_styles_electric_schema",
+      "wp_content_themes_twentytwentythree_styles_electric_settings",
+      "wp_content_themes_twentytwentythree_styles_electric_settings_color",
+      "wp_content_themes_twentytwentythree_styles_electric_spacing_padding",
+      "wp_content_themes_twentytwentythree_styles_electric_styles",
+      "wp_content_themes_twentytwentythree_styles_electric_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_electric_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_electric_title",
+      "wp_content_themes_twentytwentythree_styles_electric_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_electric_typography_textdecoration",
+      "wp_content_themes_twentytwentythree_styles_electric_version",
+      "wp_content_themes_twentytwentythree_styles_electric_visited_color"
+    ],
+    "9": [
+      "wp_content_themes_twentytwentythree_styles_grapes",
+      "wp_content_themes_twentytwentythree_styles_grapes_blocks_core_post_comments",
+      "wp_content_themes_twentytwentythree_styles_grapes_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_styles_grapes_blocks_core_post_terms",
+      "wp_content_themes_twentytwentythree_styles_grapes_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_grapes_border_radius",
+      "wp_content_themes_twentytwentythree_styles_grapes_button_border",
+      "wp_content_themes_twentytwentythree_styles_grapes_button_color",
+      "wp_content_themes_twentytwentythree_styles_grapes_button_visited",
+      "wp_content_themes_twentytwentythree_styles_grapes_color_background",
+      "wp_content_themes_twentytwentythree_styles_grapes_color_palette",
+      "wp_content_themes_twentytwentythree_styles_grapes_color_text",
+      "wp_content_themes_twentytwentythree_styles_grapes_core_post_comments_elements",
+      "wp_content_themes_twentytwentythree_styles_grapes_core_post_date_typography",
+      "wp_content_themes_twentytwentythree_styles_grapes_core_post_terms_typography",
+      "wp_content_themes_twentytwentythree_styles_grapes_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_grapes_elements_button",
+      "wp_content_themes_twentytwentythree_styles_grapes_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_grapes_elements_link",
+      "wp_content_themes_twentytwentythree_styles_grapes_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_grapes_hover_typography",
+      "wp_content_themes_twentytwentythree_styles_grapes_link_hover",
+      "wp_content_themes_twentytwentythree_styles_grapes_schema",
+      "wp_content_themes_twentytwentythree_styles_grapes_settings",
+      "wp_content_themes_twentytwentythree_styles_grapes_settings_color",
+      "wp_content_themes_twentytwentythree_styles_grapes_styles",
+      "wp_content_themes_twentytwentythree_styles_grapes_styles_blocks",
+      "wp_content_themes_twentytwentythree_styles_grapes_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_grapes_title",
+      "wp_content_themes_twentytwentythree_styles_grapes_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_grapes_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_grapes_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_grapes_typography_textdecoration",
+      "wp_content_themes_twentytwentythree_styles_grapes_typography_texttransform",
+      "wp_content_themes_twentytwentythree_styles_grapes_version",
+      "wp_content_themes_twentytwentythree_styles_grapes_visited_color"
+    ],
+    "10": [
+      "wp_content_themes_twentytwentytwo_theme",
+      "wp_content_themes_twentytwentytwo_theme_color_duotone",
+      "wp_content_themes_twentytwentytwo_theme_color_gradients",
+      "wp_content_themes_twentytwentytwo_theme_color_palette",
+      "wp_content_themes_twentytwentytwo_theme_custom_spacing",
+      "wp_content_themes_twentytwentytwo_theme_custom_typography",
+      "wp_content_themes_twentytwentytwo_theme_customtemplates",
+      "wp_content_themes_twentytwentytwo_theme_font_size_colossal",
+      "wp_content_themes_twentytwentytwo_theme_font_size_gigantic",
+      "wp_content_themes_twentytwentytwo_theme_font_size_huge",
+      "wp_content_themes_twentytwentytwo_theme_layout_contentsize",
+      "wp_content_themes_twentytwentytwo_theme_layout_widesize",
+      "wp_content_themes_twentytwentytwo_theme_line_height_medium",
+      "wp_content_themes_twentytwentytwo_theme_line_height_normal",
+      "wp_content_themes_twentytwentytwo_theme_line_height_small",
+      "wp_content_themes_twentytwentytwo_theme_line_height_tiny",
+      "wp_content_themes_twentytwentytwo_theme_schema",
+      "wp_content_themes_twentytwentytwo_theme_settings",
+      "wp_content_themes_twentytwentytwo_theme_settings_appearancetools",
+      "wp_content_themes_twentytwentytwo_theme_settings_color",
+      "wp_content_themes_twentytwentytwo_theme_settings_custom",
+      "wp_content_themes_twentytwentytwo_theme_settings_layout",
+      "wp_content_themes_twentytwentytwo_theme_settings_spacing",
+      "wp_content_themes_twentytwentytwo_theme_settings_typography",
+      "wp_content_themes_twentytwentytwo_theme_spacing_large",
+      "wp_content_themes_twentytwentytwo_theme_spacing_medium",
+      "wp_content_themes_twentytwentytwo_theme_spacing_outer",
+      "wp_content_themes_twentytwentytwo_theme_spacing_small",
+      "wp_content_themes_twentytwentytwo_theme_spacing_units",
+      "wp_content_themes_twentytwentytwo_theme_templateparts",
+      "wp_content_themes_twentytwentytwo_theme_typography_dropcap",
+      "wp_content_themes_twentytwentytwo_theme_typography_font_size",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontfamilies",
+      "wp_content_themes_twentytwentytwo_theme_typography_fontsizes",
+      "wp_content_themes_twentytwentytwo_theme_typography_line_height",
+      "wp_content_themes_twentytwentytwo_theme_version"
+    ],
+    "11": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comment_edit_link",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comment_reply_link",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_author_name",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_date",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_terms",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_title",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_edit_link_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_edit_link_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_reply_link_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_reply_link_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_author_name_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_post_author_name_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_date_color",
+      "wp_content_themes_twentytwentyfour_theme_core_post_date_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_post_date_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_terms_css",
+      "wp_content_themes_twentytwentyfour_theme_core_post_terms_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_post_terms_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_title_elements",
+      "wp_content_themes_twentytwentyfour_theme_elements_link",
+      "wp_content_themes_twentytwentyfour_theme_hover_typography",
+      "wp_content_themes_twentytwentyfour_theme_link_color",
+      "wp_content_themes_twentytwentyfour_theme_link_hover",
+      "wp_content_themes_twentytwentyfour_theme_link_typography",
+      "wp_content_themes_twentytwentyfour_theme_typography_textdecoration"
+    ],
+    "12": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_comment_date",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_comment_edit_link",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_comments_pagination",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_paragraph",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_query_pagination",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_comment_author_name_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_comment_date_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_comment_edit_link_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_comments_pagination_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_navigation_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_paragraph_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_paragraph_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_post_date_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_query_pagination_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_separator_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_link",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_styles_blocks"
+    ],
+    "13": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comments_pagination",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comments_pagination_numbers",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comments_pagination_previous",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_footnotes",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_loginout",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_author",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_comments_form",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_query_title",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_search",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_site_tagline",
+      "wp_content_themes_twentytwentyfour_theme_core_comments_pagination_numbers_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comments_pagination_previous_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comments_pagination_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_footnotes_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_loginout_css",
+      "wp_content_themes_twentytwentyfour_theme_core_post_author_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_post_comments_form_css",
+      "wp_content_themes_twentytwentyfour_theme_core_query_title_css",
+      "wp_content_themes_twentytwentyfour_theme_core_search_css",
+      "wp_content_themes_twentytwentyfour_theme_core_search_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_search_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_site_tagline_color",
+      "wp_content_themes_twentytwentyfour_theme_core_site_tagline_typography",
+      "wp_content_themes_twentytwentyfour_theme_styles_blocks"
+    ],
+    "14": [
+      "wp_content_themes_twentytwentyfour_theme_color_defaultduotone",
+      "wp_content_themes_twentytwentyfour_theme_color_defaultgradients",
+      "wp_content_themes_twentytwentyfour_theme_color_defaultpalette",
+      "wp_content_themes_twentytwentyfour_theme_color_duotone",
+      "wp_content_themes_twentytwentyfour_theme_color_gradients",
+      "wp_content_themes_twentytwentyfour_theme_color_palette",
+      "wp_content_themes_twentytwentyfour_theme_layout_contentsize",
+      "wp_content_themes_twentytwentyfour_theme_layout_widesize",
+      "wp_content_themes_twentytwentyfour_theme_settings",
+      "wp_content_themes_twentytwentyfour_theme_settings_appearancetools",
+      "wp_content_themes_twentytwentyfour_theme_settings_color",
+      "wp_content_themes_twentytwentyfour_theme_settings_layout",
+      "wp_content_themes_twentytwentyfour_theme_settings_spacing",
+      "wp_content_themes_twentytwentyfour_theme_settings_typography",
+      "wp_content_themes_twentytwentyfour_theme_settings_userootpaddingawarealignments",
+      "wp_content_themes_twentytwentyfour_theme_spacing_spacingscale",
+      "wp_content_themes_twentytwentyfour_theme_spacing_spacingsizes",
+      "wp_content_themes_twentytwentyfour_theme_spacing_units",
+      "wp_content_themes_twentytwentyfour_theme_spacingscale_steps",
+      "wp_content_themes_twentytwentyfour_theme_typography_fluid",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontfamilies",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontsizes",
+      "wp_content_themes_twentytwentyfour_theme_typography_writingmode"
+    ],
+    "15": [
+      "wp_content_themes_twentytwentythree_styles_whisper_button_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h4",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h5",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_h6",
+      "wp_content_themes_twentytwentythree_styles_whisper_h1_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_h2_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_h2_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_h3_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_h3_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_h4_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_h5_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_h6_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_fontsize",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_letterspacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_lineheight",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_texttransform"
+    ],
+    "16": [
+      "wp_content_themes_twentytwentyfour_theme_active_color",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_calendar",
+      "wp_content_themes_twentytwentyfour_theme_button_active",
+      "wp_content_themes_twentytwentyfour_theme_button_color",
+      "wp_content_themes_twentytwentyfour_theme_button_focus",
+      "wp_content_themes_twentytwentyfour_theme_button_hover",
+      "wp_content_themes_twentytwentyfour_theme_button_spacing",
+      "wp_content_themes_twentytwentyfour_theme_color_background",
+      "wp_content_themes_twentytwentyfour_theme_color_text",
+      "wp_content_themes_twentytwentyfour_theme_core_calendar_color",
+      "wp_content_themes_twentytwentyfour_theme_core_calendar_css",
+      "wp_content_themes_twentytwentyfour_theme_core_code_color",
+      "wp_content_themes_twentytwentyfour_theme_elements_button",
+      "wp_content_themes_twentytwentyfour_theme_focus_border",
+      "wp_content_themes_twentytwentyfour_theme_focus_color",
+      "wp_content_themes_twentytwentyfour_theme_focus_outline",
+      "wp_content_themes_twentytwentyfour_theme_hover_border",
+      "wp_content_themes_twentytwentyfour_theme_hover_color",
+      "wp_content_themes_twentytwentyfour_theme_outline_color",
+      "wp_content_themes_twentytwentyfour_theme_outline_offset",
+      "wp_content_themes_twentytwentyfour_theme_styles_color"
+    ],
+    "17": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_button",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_categories",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_list",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_pullquote",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_query_no_results",
+      "wp_content_themes_twentytwentyfour_theme_core_button_variations",
+      "wp_content_themes_twentytwentyfour_theme_core_categories_css",
+      "wp_content_themes_twentytwentyfour_theme_core_categories_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_list_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_pullquote_border",
+      "wp_content_themes_twentytwentyfour_theme_core_pullquote_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_pullquote_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_query_no_results_spacing",
+      "wp_content_themes_twentytwentyfour_theme_outline_border",
+      "wp_content_themes_twentytwentyfour_theme_outline_spacing",
+      "wp_content_themes_twentytwentyfour_theme_padding_bottom",
+      "wp_content_themes_twentytwentyfour_theme_padding_left",
+      "wp_content_themes_twentytwentyfour_theme_padding_right",
+      "wp_content_themes_twentytwentyfour_theme_padding_top",
+      "wp_content_themes_twentytwentyfour_theme_spacing_padding",
+      "wp_content_themes_twentytwentyfour_theme_variations_outline"
+    ],
+    "18": [
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_post_excerpt",
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_pullquote",
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_query_pagination",
+      "wp_content_themes_twentytwentythree_styles_marigold_border_width",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_comment_author_name_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_post_excerpt_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_pullquote_border",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_query_pagination_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_query_pagination_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_link",
+      "wp_content_themes_twentytwentythree_styles_marigold_hover_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_link_hover",
+      "wp_content_themes_twentytwentythree_styles_marigold_link_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_styles_blocks",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_textdecoration"
+    ],
+    "19": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comment_date",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comment_edit_link",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comment_reply_link",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_author",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_excerpt",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_terms",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_theme_core_comment_date_elements",
+      "wp_content_themes_twentytwentythree_theme_core_comment_date_typography",
+      "wp_content_themes_twentytwentythree_theme_core_comment_edit_link_typography",
+      "wp_content_themes_twentytwentythree_theme_core_comment_reply_link_typography",
+      "wp_content_themes_twentytwentythree_theme_core_navigation_elements",
+      "wp_content_themes_twentytwentythree_theme_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_theme_core_post_author_typography",
+      "wp_content_themes_twentytwentythree_theme_core_post_excerpt_typography",
+      "wp_content_themes_twentytwentythree_theme_core_post_terms_typography",
+      "wp_content_themes_twentytwentythree_theme_core_separator_css",
+      "wp_content_themes_twentytwentythree_theme_styles_blocks",
+      "wp_content_themes_twentytwentythree_theme_typography_fontsize"
+    ],
+    "20": [
+      "wp_content_plugins_akismet_class_akismet_rest_api",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_delete_alert",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_delete_key",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_get_alert",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_get_key",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_get_settings",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_get_stats",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_init",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_key_is_valid",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_parse_boolean",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_privileged_permission_callback",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_receive_webhook",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_remote_call_permission_callback",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_sanitize_interval",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_sanitize_key",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_set_alert",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_set_boolean_settings",
+      "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api_set_key"
+    ],
+    "21": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_avatar",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_image",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_post_featured_image",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_separator",
+      "wp_content_themes_twentytwentyfour_theme_border_color",
+      "wp_content_themes_twentytwentyfour_theme_border_radius",
+      "wp_content_themes_twentytwentyfour_theme_border_style",
+      "wp_content_themes_twentytwentyfour_theme_border_width",
+      "wp_content_themes_twentytwentyfour_theme_button_border",
+      "wp_content_themes_twentytwentyfour_theme_core_avatar_border",
+      "wp_content_themes_twentytwentyfour_theme_core_code_border",
+      "wp_content_themes_twentytwentyfour_theme_core_image_variations",
+      "wp_content_themes_twentytwentyfour_theme_core_post_featured_image_border",
+      "wp_content_themes_twentytwentyfour_theme_core_separator_border",
+      "wp_content_themes_twentytwentyfour_theme_core_separator_color",
+      "wp_content_themes_twentytwentyfour_theme_core_separator_css",
+      "wp_content_themes_twentytwentyfour_theme_plain_border",
+      "wp_content_themes_twentytwentyfour_theme_rounded_border",
+      "wp_content_themes_twentytwentyfour_theme_variations_rounded"
+    ],
+    "22": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comments_pagination_next",
+      "wp_content_themes_twentytwentyfour_theme_caption_color",
+      "wp_content_themes_twentytwentyfour_theme_caption_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comments_pagination_next_typography",
+      "wp_content_themes_twentytwentyfour_theme_elements_caption",
+      "wp_content_themes_twentytwentyfour_theme_elements_h1",
+      "wp_content_themes_twentytwentyfour_theme_elements_h2",
+      "wp_content_themes_twentytwentyfour_theme_elements_h3",
+      "wp_content_themes_twentytwentyfour_theme_elements_h4",
+      "wp_content_themes_twentytwentyfour_theme_elements_h5",
+      "wp_content_themes_twentytwentyfour_theme_elements_h6",
+      "wp_content_themes_twentytwentyfour_theme_h1_typography",
+      "wp_content_themes_twentytwentyfour_theme_h2_typography",
+      "wp_content_themes_twentytwentyfour_theme_h3_typography",
+      "wp_content_themes_twentytwentyfour_theme_h4_typography",
+      "wp_content_themes_twentytwentyfour_theme_h5_typography",
+      "wp_content_themes_twentytwentyfour_theme_h6_typography",
+      "wp_content_themes_twentytwentyfour_theme_styles_elements",
+      "wp_content_themes_twentytwentyfour_theme_typography_fontsize"
+    ],
+    "23": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_active_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_border_radius",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_active",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_border",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_focus",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_hover",
+      "wp_content_themes_twentytwentythree_styles_aubergine_button_visited",
+      "wp_content_themes_twentytwentythree_styles_aubergine_color_background",
+      "wp_content_themes_twentytwentythree_styles_aubergine_color_gradient",
+      "wp_content_themes_twentytwentythree_styles_aubergine_color_text",
+      "wp_content_themes_twentytwentythree_styles_aubergine_elements_button",
+      "wp_content_themes_twentytwentythree_styles_aubergine_focus_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_hover_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_link_active",
+      "wp_content_themes_twentytwentythree_styles_aubergine_link_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_styles_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_visited_color"
+    ],
+    "24": [
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_post_title_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h4",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h5",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_h6",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_marigold_h4_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_h5_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_h6_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_texttransform"
+    ],
+    "25": [
+      "wp_content_themes_twentytwentythree_styles_whisper_active_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_active_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_active",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_focus",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_color_background",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_quote_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_button",
+      "wp_content_themes_twentytwentythree_styles_whisper_focus_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_focus_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_margin_left",
+      "wp_content_themes_twentytwentythree_styles_whisper_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_whisper_padding_left",
+      "wp_content_themes_twentytwentythree_styles_whisper_padding_right",
+      "wp_content_themes_twentytwentythree_styles_whisper_padding_top",
+      "wp_content_themes_twentytwentythree_styles_whisper_spacing_margin",
+      "wp_content_themes_twentytwentythree_styles_whisper_spacing_padding"
+    ],
+    "26": [
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_comment_date",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_comment_edit_link",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_query_pagination",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_comment_author_name_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_comment_date_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_comment_edit_link_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_post_date_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_query_pagination_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_site_title_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_link",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles_blocks"
+    ],
+    "27": [
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_pullquote",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_quote",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_styles_whisper_border_bottom",
+      "wp_content_themes_twentytwentythree_styles_whisper_border_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_border_radius",
+      "wp_content_themes_twentytwentythree_styles_whisper_border_style",
+      "wp_content_themes_twentytwentythree_styles_whisper_border_width",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_pullquote_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_pullquote_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_quote_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_quote_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_separator_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_focus_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_focus",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles_border"
+    ],
+    "28": [
+      "wp_content_themes_twentytwentythree_theme_color_palette",
+      "wp_content_themes_twentytwentythree_theme_layout_contentsize",
+      "wp_content_themes_twentytwentythree_theme_layout_widesize",
+      "wp_content_themes_twentytwentythree_theme_settings",
+      "wp_content_themes_twentytwentythree_theme_settings_appearancetools",
+      "wp_content_themes_twentytwentythree_theme_settings_color",
+      "wp_content_themes_twentytwentythree_theme_settings_layout",
+      "wp_content_themes_twentytwentythree_theme_settings_spacing",
+      "wp_content_themes_twentytwentythree_theme_settings_typography",
+      "wp_content_themes_twentytwentythree_theme_settings_userootpaddingawarealignments",
+      "wp_content_themes_twentytwentythree_theme_spacing_spacingscale",
+      "wp_content_themes_twentytwentythree_theme_spacing_spacingsizes",
+      "wp_content_themes_twentytwentythree_theme_spacing_units",
+      "wp_content_themes_twentytwentythree_theme_spacingscale_steps",
+      "wp_content_themes_twentytwentythree_theme_typography_dropcap",
+      "wp_content_themes_twentytwentythree_theme_typography_fluid",
+      "wp_content_themes_twentytwentythree_theme_typography_fontfamilies",
+      "wp_content_themes_twentytwentythree_theme_typography_fontsizes"
+    ],
+    "29": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_text",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h4",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h5",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_h6",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h1_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h2_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h3_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h4_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h5_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_h6_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_heading_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_link_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_styles_elements"
+    ],
+    "30": [
+      "wp_content_themes_twentytwentythree_styles_pitch_active_border",
+      "wp_content_themes_twentytwentythree_styles_pitch_active_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_border_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_active",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_focus",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_hover",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_spacing",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_visited",
+      "wp_content_themes_twentytwentythree_styles_pitch_color_background",
+      "wp_content_themes_twentytwentythree_styles_pitch_color_text",
+      "wp_content_themes_twentytwentythree_styles_pitch_elements_button",
+      "wp_content_themes_twentytwentythree_styles_pitch_focus_border",
+      "wp_content_themes_twentytwentythree_styles_pitch_focus_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_hover_border",
+      "wp_content_themes_twentytwentythree_styles_pitch_hover_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_visited_color"
+    ],
+    "31": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_comment_reply_link",
+      "wp_content_themes_twentytwentythree_styles_canary_core_comment_reply_link_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_core_comments_title_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_h4",
+      "wp_content_themes_twentytwentythree_styles_canary_h1_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_h2_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_h3_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_h4_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_styles",
+      "wp_content_themes_twentytwentythree_styles_canary_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_canary_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_fontsize"
+    ],
+    "32": [
+      "wp_content_themes_twentytwentythree_styles_pitch",
+      "wp_content_themes_twentytwentythree_styles_pitch_color_palette",
+      "wp_content_themes_twentytwentythree_styles_pitch_layout_contentsize",
+      "wp_content_themes_twentytwentythree_styles_pitch_layout_widesize",
+      "wp_content_themes_twentytwentythree_styles_pitch_schema",
+      "wp_content_themes_twentytwentythree_styles_pitch_settings",
+      "wp_content_themes_twentytwentythree_styles_pitch_settings_color",
+      "wp_content_themes_twentytwentythree_styles_pitch_settings_layout",
+      "wp_content_themes_twentytwentythree_styles_pitch_settings_spacing",
+      "wp_content_themes_twentytwentythree_styles_pitch_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_spacing_spacingscale",
+      "wp_content_themes_twentytwentythree_styles_pitch_spacing_spacingsizes",
+      "wp_content_themes_twentytwentythree_styles_pitch_spacingscale_steps",
+      "wp_content_themes_twentytwentythree_styles_pitch_title",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_pitch_version"
+    ],
+    "33": [
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_comment_content",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_template_part",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_comment_author_name_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_comment_content_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_post_date_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_post_title_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_template_part_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_typography_fontsize",
+      "wp_content_themes_twentytwentythree_styles_sherbet_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_sherbet_typography_texttransform"
+    ],
+    "34": [
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_avatar",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_image",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_post_featured_image",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_search",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_site_logo",
+      "wp_content_themes_twentytwentythree_styles_block_out_border_radius",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_avatar_filter",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_image_border",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_image_filter",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_post_featured_image_border",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_post_featured_image_filter",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_search_border",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_site_logo_filter",
+      "wp_content_themes_twentytwentythree_styles_block_out_filter_duotone",
+      "wp_content_themes_twentytwentythree_styles_block_out_styles_blocks"
+    ],
+    "35": [
+      "wp_content_themes_twentytwentythree_styles_marigold_active_color",
+      "wp_content_themes_twentytwentythree_styles_marigold_border_radius",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_active",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_border",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_color",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_focus",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_hover",
+      "wp_content_themes_twentytwentythree_styles_marigold_button_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_color_background",
+      "wp_content_themes_twentytwentythree_styles_marigold_color_text",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_button",
+      "wp_content_themes_twentytwentythree_styles_marigold_focus_color",
+      "wp_content_themes_twentytwentythree_styles_marigold_hover_color",
+      "wp_content_themes_twentytwentythree_styles_marigold_link_active",
+      "wp_content_themes_twentytwentythree_styles_marigold_link_color"
+    ],
+    "36": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_border_radius",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_border",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_focus",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_hover",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_visited",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_gradient",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_button",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_focus_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_hover_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_link_focus",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_link_hover",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_styles",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_styles_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_visited_color"
+    ],
+    "37": [
+      "wp_content_themes_twentytwentythree_theme_active_color",
+      "wp_content_themes_twentytwentythree_theme_border_radius",
+      "wp_content_themes_twentytwentythree_theme_button_active",
+      "wp_content_themes_twentytwentythree_theme_button_border",
+      "wp_content_themes_twentytwentythree_theme_button_color",
+      "wp_content_themes_twentytwentythree_theme_button_focus",
+      "wp_content_themes_twentytwentythree_theme_button_hover",
+      "wp_content_themes_twentytwentythree_theme_button_visited",
+      "wp_content_themes_twentytwentythree_theme_color_background",
+      "wp_content_themes_twentytwentythree_theme_color_text",
+      "wp_content_themes_twentytwentythree_theme_elements_button",
+      "wp_content_themes_twentytwentythree_theme_focus_color",
+      "wp_content_themes_twentytwentythree_theme_hover_color",
+      "wp_content_themes_twentytwentythree_theme_link_color",
+      "wp_content_themes_twentytwentythree_theme_visited_color"
+    ],
+    "38": [
+      "wp_content_themes_twentytwentythree_styles_block_out_button_border",
+      "wp_content_themes_twentytwentythree_styles_block_out_button_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_button",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_h6",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_block_out_h6_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_link_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_styles",
+      "wp_content_themes_twentytwentythree_styles_block_out_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_block_out_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_fontweight"
+    ],
+    "39": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_comments_title",
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_post_excerpt",
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_canary_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_core_post_excerpt_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_core_post_title_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_canary_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_styles_blocks",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_texttransform"
+    ],
+    "40": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_post_featured_image",
+      "wp_content_themes_twentytwentythree_styles_canary_button_spacing",
+      "wp_content_themes_twentytwentythree_styles_canary_core_post_featured_image_border",
+      "wp_content_themes_twentytwentythree_styles_canary_core_post_featured_image_spacing",
+      "wp_content_themes_twentytwentythree_styles_canary_margin_bottom",
+      "wp_content_themes_twentytwentythree_styles_canary_margin_left",
+      "wp_content_themes_twentytwentythree_styles_canary_margin_right",
+      "wp_content_themes_twentytwentythree_styles_canary_margin_top",
+      "wp_content_themes_twentytwentythree_styles_canary_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_canary_padding_left",
+      "wp_content_themes_twentytwentythree_styles_canary_padding_right",
+      "wp_content_themes_twentytwentythree_styles_canary_padding_top",
+      "wp_content_themes_twentytwentythree_styles_canary_spacing_margin",
+      "wp_content_themes_twentytwentythree_styles_canary_spacing_padding"
+    ],
+    "41": [
+      "wp_content_themes_twentytwentythree_styles_sherbet_active_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_active",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_focus",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_hover",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_background",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_gradient",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_text",
+      "wp_content_themes_twentytwentythree_styles_sherbet_elements_button",
+      "wp_content_themes_twentytwentythree_styles_sherbet_focus_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_hover_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_link_active",
+      "wp_content_themes_twentytwentythree_styles_sherbet_link_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_styles_color"
+    ],
+    "42": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_query",
+      "wp_content_themes_twentytwentythree_theme_core_query_elements",
+      "wp_content_themes_twentytwentythree_theme_elements_h1",
+      "wp_content_themes_twentytwentythree_theme_elements_h2",
+      "wp_content_themes_twentytwentythree_theme_elements_h3",
+      "wp_content_themes_twentytwentythree_theme_elements_h4",
+      "wp_content_themes_twentytwentythree_theme_elements_heading",
+      "wp_content_themes_twentytwentythree_theme_h1_typography",
+      "wp_content_themes_twentytwentythree_theme_h2_typography",
+      "wp_content_themes_twentytwentythree_theme_h3_typography",
+      "wp_content_themes_twentytwentythree_theme_h4_typography",
+      "wp_content_themes_twentytwentythree_theme_heading_typography",
+      "wp_content_themes_twentytwentythree_theme_styles_elements",
+      "wp_content_themes_twentytwentythree_theme_typography_lineheight"
+    ],
+    "43": [
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_button",
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_image",
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_navigation",
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_pullquote",
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_image_filter",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_navigation_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_pullquote_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_filter_duotone",
+      "wp_content_themes_twentytwentyfour_styles_ember_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_lineheight"
+    ],
+    "44": [
+      "wp_content_themes_twentytwentyfour_theme",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_buttons",
+      "wp_content_themes_twentytwentyfour_theme_core_buttons_spacing",
+      "wp_content_themes_twentytwentyfour_theme_customtemplates",
+      "wp_content_themes_twentytwentyfour_theme_patterns",
+      "wp_content_themes_twentytwentyfour_theme_schema",
+      "wp_content_themes_twentytwentyfour_theme_spacing_blockgap",
+      "wp_content_themes_twentytwentyfour_theme_styles",
+      "wp_content_themes_twentytwentyfour_theme_styles_css",
+      "wp_content_themes_twentytwentyfour_theme_styles_spacing",
+      "wp_content_themes_twentytwentyfour_theme_styles_typography",
+      "wp_content_themes_twentytwentyfour_theme_templateparts",
+      "wp_content_themes_twentytwentyfour_theme_version"
+    ],
+    "45": [
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comment_content",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_comment_date",
+      "wp_content_themes_twentytwentyfour_theme_blocks_core_gallery",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_content_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_content_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_date_color",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_date_elements",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_date_spacing",
+      "wp_content_themes_twentytwentyfour_theme_core_comment_date_typography",
+      "wp_content_themes_twentytwentyfour_theme_core_gallery_spacing",
+      "wp_content_themes_twentytwentyfour_theme_margin_bottom",
+      "wp_content_themes_twentytwentyfour_theme_margin_top",
+      "wp_content_themes_twentytwentyfour_theme_spacing_margin"
+    ],
+    "46": [
+      "wp_content_themes_twentytwentythree_styles_block_out_active_color",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_block_out_button_active",
+      "wp_content_themes_twentytwentythree_styles_block_out_color_text",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_post_title_color",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_link",
+      "wp_content_themes_twentytwentythree_styles_block_out_h1_color",
+      "wp_content_themes_twentytwentythree_styles_block_out_link_active",
+      "wp_content_themes_twentytwentythree_styles_block_out_link_color"
+    ],
+    "47": [
+      "wp_content_themes_twentytwentythree_styles_marigold",
+      "wp_content_themes_twentytwentythree_styles_marigold_color_palette",
+      "wp_content_themes_twentytwentythree_styles_marigold_layout_widesize",
+      "wp_content_themes_twentytwentythree_styles_marigold_schema",
+      "wp_content_themes_twentytwentythree_styles_marigold_settings",
+      "wp_content_themes_twentytwentythree_styles_marigold_settings_color",
+      "wp_content_themes_twentytwentythree_styles_marigold_settings_layout",
+      "wp_content_themes_twentytwentythree_styles_marigold_settings_spacing",
+      "wp_content_themes_twentytwentythree_styles_marigold_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_spacing_spacingsizes",
+      "wp_content_themes_twentytwentythree_styles_marigold_title",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_marigold_version"
+    ],
+    "48": [
+      "wp_content_themes_twentytwentythree_theme_active_typography",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comment_author_name",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_theme_core_comment_author_name_elements",
+      "wp_content_themes_twentytwentythree_theme_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_theme_elements_link",
+      "wp_content_themes_twentytwentythree_theme_focus_typography",
+      "wp_content_themes_twentytwentythree_theme_hover_typography",
+      "wp_content_themes_twentytwentythree_theme_link_active",
+      "wp_content_themes_twentytwentythree_theme_link_focus",
+      "wp_content_themes_twentytwentythree_theme_link_hover",
+      "wp_content_themes_twentytwentythree_theme_link_typography",
+      "wp_content_themes_twentytwentythree_theme_typography_textdecoration"
+    ],
+    "49": [
+      "wp_content_themes_twentytwentyfour_styles_ice_blocks_core_button",
+      "wp_content_themes_twentytwentyfour_styles_ice_blocks_core_pullquote",
+      "wp_content_themes_twentytwentyfour_styles_ice_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_styles_ice_core_button_variations",
+      "wp_content_themes_twentytwentyfour_styles_ice_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_elements_heading",
+      "wp_content_themes_twentytwentyfour_styles_ice_heading_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_styles",
+      "wp_content_themes_twentytwentyfour_styles_ice_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_ice_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_letterspacing"
+    ],
+    "50": [
+      "wp_content_themes_twentytwentyfour_styles_ice_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_styles_ice_button_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_core_pullquote_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_core_quote_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_core_quote_variations",
+      "wp_content_themes_twentytwentyfour_styles_ice_plain_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontsize",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_lineheight",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_texttransform",
+      "wp_content_themes_twentytwentyfour_styles_ice_variations_plain"
+    ],
+    "51": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_post_terms",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_comment_reply_link_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_date_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_terms_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_elements_link",
+      "wp_content_themes_twentytwentythree_styles_aubergine_focus_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_hover_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_link_focus",
+      "wp_content_themes_twentytwentythree_styles_aubergine_link_hover"
+    ],
+    "52": [
+      "wp_content_themes_twentytwentythree_styles_block_out",
+      "wp_content_themes_twentytwentythree_styles_block_out_color_duotone",
+      "wp_content_themes_twentytwentythree_styles_block_out_color_palette",
+      "wp_content_themes_twentytwentythree_styles_block_out_layout_contentsize",
+      "wp_content_themes_twentytwentythree_styles_block_out_schema",
+      "wp_content_themes_twentytwentythree_styles_block_out_settings",
+      "wp_content_themes_twentytwentythree_styles_block_out_settings_color",
+      "wp_content_themes_twentytwentythree_styles_block_out_settings_layout",
+      "wp_content_themes_twentytwentythree_styles_block_out_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_title",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_block_out_version"
+    ],
+    "53": [
+      "wp_content_themes_twentytwentythree_styles_canary",
+      "wp_content_themes_twentytwentythree_styles_canary_color_duotone",
+      "wp_content_themes_twentytwentythree_styles_canary_color_palette",
+      "wp_content_themes_twentytwentythree_styles_canary_layout_widesize",
+      "wp_content_themes_twentytwentythree_styles_canary_schema",
+      "wp_content_themes_twentytwentythree_styles_canary_settings",
+      "wp_content_themes_twentytwentythree_styles_canary_settings_color",
+      "wp_content_themes_twentytwentythree_styles_canary_settings_layout",
+      "wp_content_themes_twentytwentythree_styles_canary_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_title",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_canary_version"
+    ],
+    "54": [
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_quote",
+      "wp_content_themes_twentytwentythree_styles_marigold_cite_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_quote_elements",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_quote_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_elements_cite",
+      "wp_content_themes_twentytwentythree_styles_marigold_h1_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_h2_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_h3_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_fontsize",
+      "wp_content_themes_twentytwentythree_styles_marigold_typography_lineheight"
+    ],
+    "55": [
+      "wp_content_themes_twentytwentythree_styles_whisper",
+      "wp_content_themes_twentytwentythree_styles_whisper_color_palette",
+      "wp_content_themes_twentytwentythree_styles_whisper_layout_contentsize",
+      "wp_content_themes_twentytwentythree_styles_whisper_layout_widesize",
+      "wp_content_themes_twentytwentythree_styles_whisper_schema",
+      "wp_content_themes_twentytwentythree_styles_whisper_settings",
+      "wp_content_themes_twentytwentythree_styles_whisper_settings_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_settings_layout",
+      "wp_content_themes_twentytwentythree_styles_whisper_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_title",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_whisper_version"
+    ],
+    "56": [
+      "wp_content_themes_twentytwentythree_styles_whisper_active_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_active_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_hover",
+      "wp_content_themes_twentytwentythree_styles_whisper_focus_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_hover_border",
+      "wp_content_themes_twentytwentythree_styles_whisper_hover_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_hover_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_hover_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_active",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_hover",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_textdecoration"
+    ],
+    "57": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comments_pagination",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_comments_title",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_theme_core_comments_pagination_elements",
+      "wp_content_themes_twentytwentythree_theme_core_comments_pagination_spacing",
+      "wp_content_themes_twentytwentythree_theme_core_comments_title_spacing",
+      "wp_content_themes_twentytwentythree_theme_core_comments_title_typography",
+      "wp_content_themes_twentytwentythree_theme_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_theme_core_post_title_spacing",
+      "wp_content_themes_twentytwentythree_theme_margin_bottom",
+      "wp_content_themes_twentytwentythree_theme_margin_top",
+      "wp_content_themes_twentytwentythree_theme_spacing_margin"
+    ],
+    "58": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_quote",
+      "wp_content_themes_twentytwentythree_theme_border_left",
+      "wp_content_themes_twentytwentythree_theme_core_quote_border",
+      "wp_content_themes_twentytwentythree_theme_core_quote_spacing",
+      "wp_content_themes_twentytwentythree_theme_left_color",
+      "wp_content_themes_twentytwentythree_theme_left_style",
+      "wp_content_themes_twentytwentythree_theme_left_width",
+      "wp_content_themes_twentytwentythree_theme_padding_bottom",
+      "wp_content_themes_twentytwentythree_theme_padding_left",
+      "wp_content_themes_twentytwentythree_theme_padding_right",
+      "wp_content_themes_twentytwentythree_theme_padding_top",
+      "wp_content_themes_twentytwentythree_theme_spacing_padding"
+    ],
+    "59": [
+      "wp_content_themes_twentytwentyfour_styles_ice",
+      "wp_content_themes_twentytwentyfour_styles_ice_color_gradients",
+      "wp_content_themes_twentytwentyfour_styles_ice_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_ice_schema",
+      "wp_content_themes_twentytwentyfour_styles_ice_settings",
+      "wp_content_themes_twentytwentyfour_styles_ice_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_ice_settings_typography",
+      "wp_content_themes_twentytwentyfour_styles_ice_title",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontfamilies",
+      "wp_content_themes_twentytwentyfour_styles_ice_typography_fontsizes",
+      "wp_content_themes_twentytwentyfour_styles_ice_version"
+    ],
+    "60": [
+      "wp_content_themes_twentytwentyfour_styles_ice_border_color",
+      "wp_content_themes_twentytwentyfour_styles_ice_border_radius",
+      "wp_content_themes_twentytwentyfour_styles_ice_button_border",
+      "wp_content_themes_twentytwentyfour_styles_ice_button_color",
+      "wp_content_themes_twentytwentyfour_styles_ice_button_hover",
+      "wp_content_themes_twentytwentyfour_styles_ice_button_spacing",
+      "wp_content_themes_twentytwentyfour_styles_ice_color_background",
+      "wp_content_themes_twentytwentyfour_styles_ice_color_text",
+      "wp_content_themes_twentytwentyfour_styles_ice_elements_button",
+      "wp_content_themes_twentytwentyfour_styles_ice_hover_border",
+      "wp_content_themes_twentytwentyfour_styles_ice_hover_color"
+    ],
+    "61": [
+      "wp_content_themes_twentytwentythree_styles_pitch_elements_h1",
+      "wp_content_themes_twentytwentythree_styles_pitch_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_pitch_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_pitch_h1_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_h2_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_h3_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_pitch_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_fontsize",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_lineheight"
+    ],
+    "62": [
+      "wp_content_themes_twentytwentythree_styles_sherbet",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_duotone",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_gradients",
+      "wp_content_themes_twentytwentythree_styles_sherbet_color_palette",
+      "wp_content_themes_twentytwentythree_styles_sherbet_schema",
+      "wp_content_themes_twentytwentythree_styles_sherbet_settings",
+      "wp_content_themes_twentytwentythree_styles_sherbet_settings_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_title",
+      "wp_content_themes_twentytwentythree_styles_sherbet_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_sherbet_version"
+    ],
+    "63": [
+      "wp_content_themes_twentytwentythree_theme",
+      "wp_content_themes_twentytwentythree_theme_customtemplates",
+      "wp_content_themes_twentytwentythree_theme_schema",
+      "wp_content_themes_twentytwentythree_theme_spacing_blockgap",
+      "wp_content_themes_twentytwentythree_theme_styles",
+      "wp_content_themes_twentytwentythree_theme_styles_color",
+      "wp_content_themes_twentytwentythree_theme_styles_spacing",
+      "wp_content_themes_twentytwentythree_theme_styles_typography",
+      "wp_content_themes_twentytwentythree_theme_templateparts",
+      "wp_content_themes_twentytwentythree_theme_typography_fontfamily",
+      "wp_content_themes_twentytwentythree_theme_version"
+    ],
+    "64": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_post_date",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_query_pagination",
+      "wp_content_themes_twentytwentythree_theme_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_theme_core_post_date_elements",
+      "wp_content_themes_twentytwentythree_theme_core_post_date_typography",
+      "wp_content_themes_twentytwentythree_theme_core_post_title_typography",
+      "wp_content_themes_twentytwentythree_theme_core_query_pagination_elements",
+      "wp_content_themes_twentytwentythree_theme_core_query_pagination_typography",
+      "wp_content_themes_twentytwentythree_theme_core_site_title_elements",
+      "wp_content_themes_twentytwentythree_theme_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_theme_typography_fontweight"
+    ],
+    "65": [
+      "wp_content_themes_twentytwentyfour_styles_ember_border_width",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_button_variations",
+      "wp_content_themes_twentytwentyfour_styles_ember_outline_border",
+      "wp_content_themes_twentytwentyfour_styles_ember_outline_spacing",
+      "wp_content_themes_twentytwentyfour_styles_ember_padding_bottom",
+      "wp_content_themes_twentytwentyfour_styles_ember_padding_left",
+      "wp_content_themes_twentytwentyfour_styles_ember_padding_right",
+      "wp_content_themes_twentytwentyfour_styles_ember_padding_top",
+      "wp_content_themes_twentytwentyfour_styles_ember_spacing_padding",
+      "wp_content_themes_twentytwentyfour_styles_ember_variations_outline"
+    ],
+    "66": [
+      "wp_content_themes_twentytwentyfour_styles_fossil_border_color",
+      "wp_content_themes_twentytwentyfour_styles_fossil_border_radius",
+      "wp_content_themes_twentytwentyfour_styles_fossil_button_border",
+      "wp_content_themes_twentytwentyfour_styles_fossil_button_color",
+      "wp_content_themes_twentytwentyfour_styles_fossil_button_hover",
+      "wp_content_themes_twentytwentyfour_styles_fossil_button_spacing",
+      "wp_content_themes_twentytwentyfour_styles_fossil_color_background",
+      "wp_content_themes_twentytwentyfour_styles_fossil_color_text",
+      "wp_content_themes_twentytwentyfour_styles_fossil_elements_button",
+      "wp_content_themes_twentytwentyfour_styles_fossil_hover_color"
+    ],
+    "67": [
+      "wp_content_themes_twentytwentyfour_styles_fossil_border_width",
+      "wp_content_themes_twentytwentyfour_styles_fossil_core_button_variations",
+      "wp_content_themes_twentytwentyfour_styles_fossil_outline_border",
+      "wp_content_themes_twentytwentyfour_styles_fossil_outline_spacing",
+      "wp_content_themes_twentytwentyfour_styles_fossil_padding_bottom",
+      "wp_content_themes_twentytwentyfour_styles_fossil_padding_left",
+      "wp_content_themes_twentytwentyfour_styles_fossil_padding_right",
+      "wp_content_themes_twentytwentyfour_styles_fossil_padding_top",
+      "wp_content_themes_twentytwentyfour_styles_fossil_spacing_padding",
+      "wp_content_themes_twentytwentyfour_styles_fossil_variations_outline"
+    ],
+    "68": [
+      "wp_content_themes_twentytwentythree_styles_aubergine",
+      "wp_content_themes_twentytwentythree_styles_aubergine_color_gradients",
+      "wp_content_themes_twentytwentythree_styles_aubergine_color_palette",
+      "wp_content_themes_twentytwentythree_styles_aubergine_schema",
+      "wp_content_themes_twentytwentythree_styles_aubergine_settings",
+      "wp_content_themes_twentytwentythree_styles_aubergine_settings_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_settings_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_title",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_fontsizes",
+      "wp_content_themes_twentytwentythree_styles_aubergine_version"
+    ],
+    "69": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_comment_reply_link",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_post_title",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_title_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_title_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_separator_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_styles_blocks",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_fontsize"
+    ],
+    "70": [
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_query",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_query_elements",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_elements_h2",
+      "wp_content_themes_twentytwentythree_styles_block_out_h2_typography",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_fontsize",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_lineheight",
+      "wp_content_themes_twentytwentythree_styles_block_out_typography_texttransform"
+    ],
+    "71": [
+      "wp_content_themes_twentytwentythree_styles_canary_button_color",
+      "wp_content_themes_twentytwentythree_styles_canary_button_focus",
+      "wp_content_themes_twentytwentythree_styles_canary_button_hover",
+      "wp_content_themes_twentytwentythree_styles_canary_button_visited",
+      "wp_content_themes_twentytwentythree_styles_canary_color_background",
+      "wp_content_themes_twentytwentythree_styles_canary_color_text",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_button",
+      "wp_content_themes_twentytwentythree_styles_canary_focus_color",
+      "wp_content_themes_twentytwentythree_styles_canary_hover_color",
+      "wp_content_themes_twentytwentythree_styles_canary_visited_color"
+    ],
+    "72": [
+      "wp_content_themes_twentytwentythree_styles_marigold_blocks_core_query",
+      "wp_content_themes_twentytwentythree_styles_marigold_core_query_spacing",
+      "wp_content_themes_twentytwentythree_styles_marigold_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_marigold_padding_left",
+      "wp_content_themes_twentytwentythree_styles_marigold_padding_right",
+      "wp_content_themes_twentytwentythree_styles_marigold_padding_top",
+      "wp_content_themes_twentytwentythree_styles_marigold_spacing_blockgap",
+      "wp_content_themes_twentytwentythree_styles_marigold_spacing_padding",
+      "wp_content_themes_twentytwentythree_styles_marigold_styles",
+      "wp_content_themes_twentytwentythree_styles_marigold_styles_spacing"
+    ],
+    "73": [
+      "wp_content_themes_twentytwentythree_styles_pitch_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_pitch_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_pitch_styles_blocks",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_letterspacing",
+      "wp_content_themes_twentytwentythree_styles_pitch_typography_texttransform"
+    ],
+    "74": [
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_navigation",
+      "wp_content_themes_twentytwentythree_styles_whisper_blocks_core_navigation_submenu",
+      "wp_content_themes_twentytwentythree_styles_whisper_button_visited",
+      "wp_content_themes_twentytwentythree_styles_whisper_color_text",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_navigation_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_navigation_elements",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_navigation_submenu_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_core_navigation_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_link_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_visited_color"
+    ],
+    "75": [
+      "wp_content_plugins_akismet_class_akismet_widget",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_register_widgets",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget_construct",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget_css",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget_form",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget_update",
+      "wp_content_plugins_akismet_class_akismet_widget_akismet_widget_widget",
+      "wp_widget"
+    ],
+    "76": [
+      "wp_content_themes_twentytwentyfour_styles_ember_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_styles_ember_button_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_quote_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_core_quote_variations",
+      "wp_content_themes_twentytwentyfour_styles_ember_plain_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_fontsize",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_styles_ember_variations_plain"
+    ],
+    "77": [
+      "wp_content_themes_twentytwentyfour_styles_ember_border_radius",
+      "wp_content_themes_twentytwentyfour_styles_ember_button_border",
+      "wp_content_themes_twentytwentyfour_styles_ember_button_color",
+      "wp_content_themes_twentytwentyfour_styles_ember_button_hover",
+      "wp_content_themes_twentytwentyfour_styles_ember_button_spacing",
+      "wp_content_themes_twentytwentyfour_styles_ember_color_background",
+      "wp_content_themes_twentytwentyfour_styles_ember_color_text",
+      "wp_content_themes_twentytwentyfour_styles_ember_elements_button",
+      "wp_content_themes_twentytwentyfour_styles_ember_hover_color"
+    ],
+    "78": [
+      "wp_content_themes_twentytwentyfour_styles_fossil",
+      "wp_content_themes_twentytwentyfour_styles_fossil_elements_heading",
+      "wp_content_themes_twentytwentyfour_styles_fossil_heading_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_schema",
+      "wp_content_themes_twentytwentyfour_styles_fossil_styles",
+      "wp_content_themes_twentytwentyfour_styles_fossil_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_fossil_title",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_letterspacing",
+      "wp_content_themes_twentytwentyfour_styles_fossil_version"
+    ],
+    "79": [
+      "wp_content_themes_twentytwentyfour_styles_fossil_blocks_core_quote",
+      "wp_content_themes_twentytwentyfour_styles_fossil_button_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_core_quote_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_core_quote_variations",
+      "wp_content_themes_twentytwentyfour_styles_fossil_plain_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontfamily",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontsize",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontstyle",
+      "wp_content_themes_twentytwentyfour_styles_fossil_variations_plain"
+    ],
+    "80": [
+      "wp_content_themes_twentytwentyfour_styles_ice_border_width",
+      "wp_content_themes_twentytwentyfour_styles_ice_outline_border",
+      "wp_content_themes_twentytwentyfour_styles_ice_outline_spacing",
+      "wp_content_themes_twentytwentyfour_styles_ice_padding_bottom",
+      "wp_content_themes_twentytwentyfour_styles_ice_padding_left",
+      "wp_content_themes_twentytwentyfour_styles_ice_padding_right",
+      "wp_content_themes_twentytwentyfour_styles_ice_padding_top",
+      "wp_content_themes_twentytwentyfour_styles_ice_spacing_padding",
+      "wp_content_themes_twentytwentyfour_styles_ice_variations_outline"
+    ],
+    "81": [
+      "wp_content_themes_twentytwentyfour_styles_onyx",
+      "wp_content_themes_twentytwentyfour_styles_onyx_color_duotone",
+      "wp_content_themes_twentytwentyfour_styles_onyx_color_gradients",
+      "wp_content_themes_twentytwentyfour_styles_onyx_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_onyx_schema",
+      "wp_content_themes_twentytwentyfour_styles_onyx_settings",
+      "wp_content_themes_twentytwentyfour_styles_onyx_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_onyx_title",
+      "wp_content_themes_twentytwentyfour_styles_onyx_version"
+    ],
+    "82": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_post_author",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_author_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_post_author_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_link_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_letterspacing",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_texttransform"
+    ],
+    "83": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_comments",
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_canary_core_comments_elements",
+      "wp_content_themes_twentytwentythree_styles_canary_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_canary_elements_link",
+      "wp_content_themes_twentytwentythree_styles_canary_hover_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_link_hover",
+      "wp_content_themes_twentytwentythree_styles_canary_link_typography",
+      "wp_content_themes_twentytwentythree_styles_canary_typography_textdecoration"
+    ],
+    "84": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_styles_canary_border_color",
+      "wp_content_themes_twentytwentythree_styles_canary_border_radius",
+      "wp_content_themes_twentytwentythree_styles_canary_border_style",
+      "wp_content_themes_twentytwentythree_styles_canary_border_width",
+      "wp_content_themes_twentytwentythree_styles_canary_button_border",
+      "wp_content_themes_twentytwentythree_styles_canary_core_separator_border",
+      "wp_content_themes_twentytwentythree_styles_canary_focus_border",
+      "wp_content_themes_twentytwentythree_styles_canary_hover_border"
+    ],
+    "85": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_duotone",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_gradients",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_palette",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_schema",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_settings",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_settings_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_title",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_version"
+    ],
+    "86": [
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_post_featured_image",
+      "wp_content_themes_twentytwentythree_styles_sherbet_border_color",
+      "wp_content_themes_twentytwentythree_styles_sherbet_border_radius",
+      "wp_content_themes_twentytwentythree_styles_sherbet_border_style",
+      "wp_content_themes_twentytwentythree_styles_sherbet_border_width",
+      "wp_content_themes_twentytwentythree_styles_sherbet_button_border",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_post_featured_image_border",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_post_featured_image_filter",
+      "wp_content_themes_twentytwentythree_styles_sherbet_filter_duotone"
+    ],
+    "87": [
+      "wp_content_themes_twentytwentythree_styles_whisper_cite_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_cite",
+      "wp_content_themes_twentytwentythree_styles_whisper_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_whisper_heading_color",
+      "wp_content_themes_twentytwentythree_styles_whisper_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles_spacing",
+      "wp_content_themes_twentytwentythree_styles_whisper_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_whisper_typography_fontfamily"
+    ],
+    "88": [
+      "wp_content_themes_twentytwentythree_theme_blocks_core_pullquote",
+      "wp_content_themes_twentytwentythree_theme_border_style",
+      "wp_content_themes_twentytwentythree_theme_border_width",
+      "wp_content_themes_twentytwentythree_theme_core_pullquote_border",
+      "wp_content_themes_twentytwentythree_theme_core_pullquote_elements",
+      "wp_content_themes_twentytwentythree_theme_core_pullquote_spacing",
+      "wp_content_themes_twentytwentythree_theme_core_pullquote_typography",
+      "wp_content_themes_twentytwentythree_theme_core_quote_elements",
+      "wp_content_themes_twentytwentythree_theme_elements_cite"
+    ],
+    "89": [
+      "wp_content_themes_twentytwentyfour_styles_fossil_blocks_core_button",
+      "wp_content_themes_twentytwentyfour_styles_fossil_blocks_core_pullquote",
+      "wp_content_themes_twentytwentyfour_styles_fossil_blocks_core_site_title",
+      "wp_content_themes_twentytwentyfour_styles_fossil_core_pullquote_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_core_site_title_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_styles_blocks",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontweight",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_lineheight"
+    ],
+    "90": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_group",
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_aubergine_border_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_border_style",
+      "wp_content_themes_twentytwentythree_styles_aubergine_border_width",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_group_border",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_site_title_border",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_site_title_elements"
+    ],
+    "91": [
+      "wp_content_themes_twentytwentythree_styles_pitch_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_pitch_padding_left",
+      "wp_content_themes_twentytwentythree_styles_pitch_padding_right",
+      "wp_content_themes_twentytwentythree_styles_pitch_padding_top",
+      "wp_content_themes_twentytwentythree_styles_pitch_spacing_blockgap",
+      "wp_content_themes_twentytwentythree_styles_pitch_spacing_padding",
+      "wp_content_themes_twentytwentythree_styles_pitch_styles",
+      "wp_content_themes_twentytwentythree_styles_pitch_styles_spacing"
+    ],
+    "92": [
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_comments",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_post_content",
+      "wp_content_themes_twentytwentythree_styles_sherbet_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_comments_elements",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_post_content_elements",
+      "wp_content_themes_twentytwentythree_styles_sherbet_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_elements_link",
+      "wp_content_themes_twentytwentythree_styles_sherbet_styles_blocks"
+    ],
+    "93": [
+      "wp_content_plugins_akismet_inc_akismet",
+      "wp_content_plugins_akismet_inc_akismet_akismet_check_for_spam",
+      "wp_content_plugins_akismet_inc_akismet_akismet_enable_comment_author_url_removal",
+      "wp_content_plugins_akismet_inc_akismet_akismet_mshot_url",
+      "wp_content_plugins_akismet_inc_akismet_akismet_preload_mshot",
+      "wp_content_plugins_akismet_inc_akismet_preloadmshotsinviewport",
+      "wp_content_plugins_akismet_inc_akismet_retrymshotuntilloaded"
+    ],
+    "94": [
+      "wp_content_themes_twentytwentyfour_styles_ember_color_duotone",
+      "wp_content_themes_twentytwentyfour_styles_ember_color_gradients",
+      "wp_content_themes_twentytwentyfour_styles_ember_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_ember_settings",
+      "wp_content_themes_twentytwentyfour_styles_ember_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_ember_settings_typography",
+      "wp_content_themes_twentytwentyfour_styles_ember_typography_fontfamilies"
+    ],
+    "95": [
+      "wp_content_themes_twentytwentyfour_styles_fossil_color_gradients",
+      "wp_content_themes_twentytwentyfour_styles_fossil_color_palette",
+      "wp_content_themes_twentytwentyfour_styles_fossil_settings",
+      "wp_content_themes_twentytwentyfour_styles_fossil_settings_color",
+      "wp_content_themes_twentytwentyfour_styles_fossil_settings_typography",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontfamilies",
+      "wp_content_themes_twentytwentyfour_styles_fossil_typography_fontsizes"
+    ],
+    "96": [
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_site_title_elements",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_site_title_spacing",
+      "wp_content_themes_twentytwentythree_styles_block_out_padding_bottom",
+      "wp_content_themes_twentytwentythree_styles_block_out_padding_top",
+      "wp_content_themes_twentytwentythree_styles_block_out_spacing_padding",
+      "wp_content_themes_twentytwentythree_styles_block_out_styles_spacing"
+    ],
+    "97": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_site_title",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_site_title_elements",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_site_title_typography",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_link_typography",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_typography_fontweight",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_typography_textdecoration"
+    ],
+    "98": [
+      "wp_content_themes_twentytwentythree_theme_cite_typography",
+      "wp_content_themes_twentytwentythree_theme_elements_h5",
+      "wp_content_themes_twentytwentythree_theme_elements_h6",
+      "wp_content_themes_twentytwentythree_theme_h5_typography",
+      "wp_content_themes_twentytwentythree_theme_h6_typography",
+      "wp_content_themes_twentytwentythree_theme_typography_fontstyle",
+      "wp_content_themes_twentytwentythree_theme_typography_texttransform"
+    ],
+    "99": [
+      "wp_cli_command",
+      "wp_content_plugins_akismet_class_akismet_cli",
+      "wp_content_plugins_akismet_class_akismet_cli_akismet_cli",
+      "wp_content_plugins_akismet_class_akismet_cli_akismet_cli_check",
+      "wp_content_plugins_akismet_class_akismet_cli_akismet_cli_recheck_queue",
+      "wp_content_plugins_akismet_class_akismet_cli_akismet_cli_stats"
+    ],
+    "100": [
+      "wp_content_themes_twentytwentyfour_styles_ember",
+      "wp_content_themes_twentytwentyfour_styles_ember_schema",
+      "wp_content_themes_twentytwentyfour_styles_ember_styles",
+      "wp_content_themes_twentytwentyfour_styles_ember_styles_elements",
+      "wp_content_themes_twentytwentyfour_styles_ember_title",
+      "wp_content_themes_twentytwentyfour_styles_ember_version"
+    ],
+    "101": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_blocks_core_query",
+      "wp_content_themes_twentytwentythree_styles_aubergine_core_query_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_elements_h3",
+      "wp_content_themes_twentytwentythree_styles_aubergine_h3_color",
+      "wp_content_themes_twentytwentythree_styles_aubergine_h3_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_fontweight"
+    ],
+    "102": [
+      "wp_content_themes_twentytwentythree_styles_pitch_blocks_core_separator",
+      "wp_content_themes_twentytwentythree_styles_pitch_border_radius",
+      "wp_content_themes_twentytwentythree_styles_pitch_border_style",
+      "wp_content_themes_twentytwentythree_styles_pitch_border_width",
+      "wp_content_themes_twentytwentythree_styles_pitch_button_border",
+      "wp_content_themes_twentytwentythree_styles_pitch_core_separator_border"
+    ],
+    "103": [
+      "wp_content_themes_twentytwentythree_styles_sherbet_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_sherbet_heading_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_styles",
+      "wp_content_themes_twentytwentythree_styles_sherbet_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_sherbet_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_sherbet_typography_fontfamily"
+    ],
+    "104": [
+      "wp_content_themes_twentytwentythree_styles_aubergine_elements_heading",
+      "wp_content_themes_twentytwentythree_styles_aubergine_styles",
+      "wp_content_themes_twentytwentythree_styles_aubergine_styles_elements",
+      "wp_content_themes_twentytwentythree_styles_aubergine_styles_typography",
+      "wp_content_themes_twentytwentythree_styles_aubergine_typography_fontfamily"
+    ],
+    "105": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_active_color",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_active_typography",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_button_active",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_color_background",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_link_active"
+    ],
+    "106": [
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_image",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_blocks_core_post_featured_image",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_image_filter",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_core_post_featured_image_filter",
+      "wp_content_themes_twentytwentythree_styles_pilgrimage_filter_duotone"
+    ],
+    "107": [
+      "wp_content_plugins_hello",
+      "wp_content_plugins_hello_dolly_css",
+      "wp_content_plugins_hello_hello_dolly",
+      "wp_content_plugins_hello_hello_dolly_get_lyric"
+    ],
+    "108": [
+      "wp_content_themes_twentytwentyfour_functions",
+      "wp_content_themes_twentytwentyfour_functions_twentytwentyfour_block_styles",
+      "wp_content_themes_twentytwentyfour_functions_twentytwentyfour_block_stylesheets",
+      "wp_content_themes_twentytwentyfour_functions_twentytwentyfour_pattern_categories"
+    ],
+    "109": [
+      "wp_content_themes_twentytwentythree_styles_canary_blocks_core_image",
+      "wp_content_themes_twentytwentythree_styles_canary_core_image_border",
+      "wp_content_themes_twentytwentythree_styles_canary_core_image_filter",
+      "wp_content_themes_twentytwentythree_styles_canary_filter_duotone"
+    ],
+    "110": [
+      "wp_content_themes_twentytwentythree_styles_marigold_core_post_title_spacing",
+      "wp_content_themes_twentytwentythree_styles_marigold_margin_bottom",
+      "wp_content_themes_twentytwentythree_styles_marigold_margin_top",
+      "wp_content_themes_twentytwentythree_styles_marigold_spacing_margin"
+    ],
+    "111": [
+      "wp_content_plugins_akismet_inc_akismet_frontend",
+      "wp_content_plugins_akismet_inc_akismet_frontend_init",
+      "wp_content_plugins_akismet_inc_akismet_frontend_prepare_timestamp_array_for_request"
+    ],
+    "112": [
+      "wp_content_themes_twentytwentythree_styles_block_out_blocks_core_quote",
+      "wp_content_themes_twentytwentythree_styles_block_out_border_width",
+      "wp_content_themes_twentytwentythree_styles_block_out_core_quote_border"
+    ],
+    "113": [
+      "wp_content_themes_twentytwentytwo_functions",
+      "wp_content_themes_twentytwentytwo_functions_twentytwentytwo_styles",
+      "wp_content_themes_twentytwentytwo_functions_twentytwentytwo_support"
+    ],
+    "114": [
+      "setup",
+      "setup_sh__entry"
+    ],
+    "115": [
+      "wp_content_themes_twentytwentytwo_inc_block_patterns",
+      "wp_content_themes_twentytwentytwo_inc_block_patterns_twentytwentytwo_register_block_patterns"
+    ],
+    "116": [
+      "wp_content_index"
+    ],
+    "117": [
+      "wp_content_plugins_akismet_akismet"
+    ],
+    "118": [
+      "wp_content_plugins_akismet_inc_akismet_admin"
+    ],
+    "119": [
+      "wp_content_plugins_akismet_index"
+    ],
+    "120": [
+      "wp_content_plugins_akismet_views_activate"
+    ],
+    "121": [
+      "wp_content_plugins_akismet_views_config"
+    ],
+    "122": [
+      "wp_content_plugins_akismet_views_connect_jp"
+    ],
+    "123": [
+      "wp_content_plugins_akismet_views_enter"
+    ],
+    "124": [
+      "wp_content_plugins_akismet_views_get"
+    ],
+    "125": [
+      "wp_content_plugins_akismet_views_logo"
+    ],
+    "126": [
+      "wp_content_plugins_akismet_views_notice"
+    ],
+    "127": [
+      "wp_content_plugins_akismet_views_predefined"
+    ],
+    "128": [
+      "wp_content_plugins_akismet_views_setup"
+    ],
+    "129": [
+      "wp_content_plugins_akismet_views_start"
+    ],
+    "130": [
+      "wp_content_plugins_akismet_views_stats"
+    ],
+    "131": [
+      "wp_content_plugins_akismet_views_title"
+    ],
+    "132": [
+      "wp_content_plugins_index"
+    ],
+    "133": [
+      "wp_content_themes_index"
+    ],
+    "134": [
+      "wp_content_themes_twentytwentyfour_patterns_banner_hero"
+    ],
+    "135": [
+      "wp_content_themes_twentytwentyfour_patterns_banner_project_description"
+    ],
+    "136": [
+      "wp_content_themes_twentytwentyfour_patterns_cta_content_image_on_right"
+    ],
+    "137": [
+      "wp_content_themes_twentytwentyfour_patterns_cta_pricing"
+    ],
+    "138": [
+      "wp_content_themes_twentytwentyfour_patterns_cta_rsvp"
+    ],
+    "139": [
+      "wp_content_themes_twentytwentyfour_patterns_cta_services_image_left"
+    ],
+    "140": [
+      "wp_content_themes_twentytwentyfour_patterns_cta_subscribe_centered"
+    ],
+    "141": [
+      "wp_content_themes_twentytwentyfour_patterns_footer"
+    ],
+    "142": [
+      "wp_content_themes_twentytwentyfour_patterns_footer_centered_logo_nav"
+    ],
+    "143": [
+      "wp_content_themes_twentytwentyfour_patterns_footer_colophon_3_col"
+    ],
+    "144": [
+      "wp_content_themes_twentytwentyfour_patterns_gallery_full_screen_image"
+    ],
+    "145": [
+      "wp_content_themes_twentytwentyfour_patterns_gallery_offset_images_grid_2_col"
+    ],
+    "146": [
+      "wp_content_themes_twentytwentyfour_patterns_gallery_offset_images_grid_3_col"
+    ],
+    "147": [
+      "wp_content_themes_twentytwentyfour_patterns_gallery_offset_images_grid_4_col"
+    ],
+    "148": [
+      "wp_content_themes_twentytwentyfour_patterns_gallery_project_layout"
+    ],
+    "149": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_404"
+    ],
+    "150": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_comments"
+    ],
+    "151": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_no_results"
+    ],
+    "152": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_portfolio_hero"
+    ],
+    "153": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_post_meta"
+    ],
+    "154": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_post_navigation"
+    ],
+    "155": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_search"
+    ],
+    "156": [
+      "wp_content_themes_twentytwentyfour_patterns_hidden_sidebar"
+    ],
+    "157": [
+      "wp_content_themes_twentytwentyfour_patterns_page_about_business"
+    ],
+    "158": [
+      "wp_content_themes_twentytwentyfour_patterns_page_home_blogging"
+    ],
+    "159": [
+      "wp_content_themes_twentytwentyfour_patterns_page_home_business"
+    ],
+    "160": [
+      "wp_content_themes_twentytwentyfour_patterns_page_home_portfolio"
+    ],
+    "161": [
+      "wp_content_themes_twentytwentyfour_patterns_page_home_portfolio_gallery"
+    ],
+    "162": [
+      "wp_content_themes_twentytwentyfour_patterns_page_newsletter_landing"
+    ],
+    "163": [
+      "wp_content_themes_twentytwentyfour_patterns_page_portfolio_overview"
+    ],
+    "164": [
+      "wp_content_themes_twentytwentyfour_patterns_page_rsvp_landing"
+    ],
+    "165": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_1_col"
+    ],
+    "166": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_3_col"
+    ],
+    "167": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_grid_2_col"
+    ],
+    "168": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_images_only_3_col"
+    ],
+    "169": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_images_only_offset_4_col"
+    ],
+    "170": [
+      "wp_content_themes_twentytwentyfour_patterns_posts_list"
+    ],
+    "171": [
+      "wp_content_themes_twentytwentyfour_patterns_team_4_col"
+    ],
+    "172": [
+      "wp_content_themes_twentytwentyfour_patterns_template_archive_blogging"
+    ],
+    "173": [
+      "wp_content_themes_twentytwentyfour_patterns_template_archive_portfolio"
+    ],
+    "174": [
+      "wp_content_themes_twentytwentyfour_patterns_template_home_blogging"
+    ],
+    "175": [
+      "wp_content_themes_twentytwentyfour_patterns_template_home_business"
+    ],
+    "176": [
+      "wp_content_themes_twentytwentyfour_patterns_template_home_portfolio"
+    ],
+    "177": [
+      "wp_content_themes_twentytwentyfour_patterns_template_index_blogging"
+    ],
+    "178": [
+      "wp_content_themes_twentytwentyfour_patterns_template_index_portfolio"
+    ],
+    "179": [
+      "wp_content_themes_twentytwentyfour_patterns_template_search_blogging"
+    ],
+    "180": [
+      "wp_content_themes_twentytwentyfour_patterns_template_search_portfolio"
+    ],
+    "181": [
+      "wp_content_themes_twentytwentyfour_patterns_template_single_portfolio"
+    ],
+    "182": [
+      "wp_content_themes_twentytwentyfour_patterns_testimonial_centered"
+    ],
+    "183": [
+      "wp_content_themes_twentytwentyfour_patterns_text_alternating_images"
+    ],
+    "184": [
+      "wp_content_themes_twentytwentyfour_patterns_text_centered_statement"
+    ],
+    "185": [
+      "wp_content_themes_twentytwentyfour_patterns_text_centered_statement_small"
+    ],
+    "186": [
+      "wp_content_themes_twentytwentyfour_patterns_text_faq"
+    ],
+    "187": [
+      "wp_content_themes_twentytwentyfour_patterns_text_feature_grid_3_col"
+    ],
+    "188": [
+      "wp_content_themes_twentytwentyfour_patterns_text_project_details"
+    ],
+    "189": [
+      "wp_content_themes_twentytwentyfour_patterns_text_title_left_image_right"
+    ],
+    "190": [
+      "wp_content_themes_twentytwentythree_patterns_call_to_action"
+    ],
+    "191": [
+      "wp_content_themes_twentytwentythree_patterns_footer_default"
+    ],
+    "192": [
+      "wp_content_themes_twentytwentythree_patterns_hidden_404"
+    ],
+    "193": [
+      "wp_content_themes_twentytwentythree_patterns_hidden_comments"
+    ],
+    "194": [
+      "wp_content_themes_twentytwentythree_patterns_hidden_no_results"
+    ],
+    "195": [
+      "wp_content_themes_twentytwentythree_patterns_post_meta"
+    ],
+    "196": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_about_title_logo"
+    ],
+    "197": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_blog"
+    ],
+    "198": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_dark"
+    ],
+    "199": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_default"
+    ],
+    "200": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_logo"
+    ],
+    "201": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_navigation"
+    ],
+    "202": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_navigation_copyright"
+    ],
+    "203": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_query_images_title_citation"
+    ],
+    "204": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_query_title_citation"
+    ],
+    "205": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_social_copyright"
+    ],
+    "206": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_footer_title_tagline_social"
+    ],
+    "207": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_divider_dark"
+    ],
+    "208": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_divider_light"
+    ],
+    "209": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_featured_posts"
+    ],
+    "210": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_image_with_caption"
+    ],
+    "211": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_large_list_names"
+    ],
+    "212": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_layered_images_with_duotone"
+    ],
+    "213": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_list_events"
+    ],
+    "214": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_pricing_table"
+    ],
+    "215": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_subscribe"
+    ],
+    "216": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_two_images_text"
+    ],
+    "217": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_video_header_details"
+    ],
+    "218": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_video_trailer"
+    ],
+    "219": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_general_wide_image_intro_buttons"
+    ],
+    "220": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_centered_logo"
+    ],
+    "221": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_centered_logo_black_background"
+    ],
+    "222": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_centered_title_navigation_social"
+    ],
+    "223": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_default"
+    ],
+    "224": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_image_background"
+    ],
+    "225": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_image_background_overlay"
+    ],
+    "226": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_large_dark"
+    ],
+    "227": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_logo_navigation_gray_background"
+    ],
+    "228": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_logo_navigation_offset_tagline"
+    ],
+    "229": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_logo_navigation_social_black_background"
+    ],
+    "230": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_small_dark"
+    ],
+    "231": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_stacked"
+    ],
+    "232": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_text_only_green_background"
+    ],
+    "233": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_text_only_salmon_background"
+    ],
+    "234": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_text_only_with_tagline_black_background"
+    ],
+    "235": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_title_and_button"
+    ],
+    "236": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_title_navigation_social"
+    ],
+    "237": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_header_with_tagline"
+    ],
+    "238": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_hidden_404"
+    ],
+    "239": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_hidden_bird"
+    ],
+    "240": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_hidden_heading_and_bird"
+    ],
+    "241": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_large_image_and_buttons"
+    ],
+    "242": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_links"
+    ],
+    "243": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_links_dark"
+    ],
+    "244": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_media_left"
+    ],
+    "245": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_media_right"
+    ],
+    "246": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_simple_dark"
+    ],
+    "247": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_about_solid_color"
+    ],
+    "248": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_layout_image_and_text"
+    ],
+    "249": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_layout_image_text_and_video"
+    ],
+    "250": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_layout_two_columns"
+    ],
+    "251": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_sidebar_blog_posts"
+    ],
+    "252": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_sidebar_blog_posts_right"
+    ],
+    "253": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_sidebar_grid_posts"
+    ],
+    "254": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_page_sidebar_poster"
+    ],
+    "255": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_default"
+    ],
+    "256": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_grid"
+    ],
+    "257": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_image_grid"
+    ],
+    "258": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_irregular_grid"
+    ],
+    "259": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_large_titles"
+    ],
+    "260": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_simple_blog"
+    ],
+    "261": [
+      "wp_content_themes_twentytwentytwo_inc_patterns_query_text_grid"
+    ],
+    "262": [
+      "wp_content_themes_twentytwentytwo_index"
+    ]
+  },
+  "cohesion": {
+    "0": 0.03125,
+    "1": 0.03508771929824561,
+    "2": 0.03508771929824561,
+    "3": 0.07568027210884354,
+    "4": 0.050505050505050504,
+    "5": 0.056025369978858354,
+    "6": 0.06951219512195123,
+    "7": 0.07152496626180836,
+    "8": 0.06543385490753911,
+    "9": 0.06349206349206349,
+    "10": 0.05555555555555555,
+    "11": 0.08333333333333333,
+    "12": 0.11,
+    "13": 0.08333333333333333,
+    "14": 0.08695652173913043,
+    "15": 0.1645021645021645,
+    "16": 0.13333333333333333,
+    "17": 0.09523809523809523,
+    "18": 0.12105263157894737,
+    "19": 0.13157894736842105,
+    "20": 0.10526315789473684,
+    "21": 0.1286549707602339,
+    "22": 0.14035087719298245,
+    "23": 0.16993464052287582,
+    "24": 0.13725490196078433,
+    "25": 0.13725490196078433,
+    "26": 0.1568627450980392,
+    "27": 0.1895424836601307,
+    "28": 0.1111111111111111,
+    "29": 0.16176470588235295,
+    "30": 0.18382352941176472,
+    "31": 0.15833333333333333,
+    "32": 0.125,
+    "33": 0.18333333333333332,
+    "34": 0.18095238095238095,
+    "35": 0.17142857142857143,
+    "36": 0.1523809523809524,
+    "37": 0.2,
+    "38": 0.2087912087912088,
+    "39": 0.16483516483516483,
+    "40": 0.14285714285714285,
+    "41": 0.2087912087912088,
+    "42": 0.16483516483516483,
+    "43": 0.1794871794871795,
+    "44": 0.15384615384615385,
+    "45": 0.15384615384615385,
+    "46": 0.19230769230769232,
+    "47": 0.15384615384615385,
+    "48": 0.19230769230769232,
+    "49": 0.18181818181818182,
+    "50": 0.22727272727272727,
+    "51": 0.16666666666666666,
+    "52": 0.16666666666666666,
+    "53": 0.16666666666666666,
+    "54": 0.24242424242424243,
+    "55": 0.16666666666666666,
+    "56": 0.18181818181818182,
+    "57": 0.16666666666666666,
+    "58": 0.16666666666666666,
+    "59": 0.18181818181818182,
+    "60": 0.21818181818181817,
+    "61": 0.2545454545454545,
+    "62": 0.18181818181818182,
+    "63": 0.18181818181818182,
+    "64": 0.18181818181818182,
+    "65": 0.2,
+    "66": 0.2222222222222222,
+    "67": 0.2,
+    "68": 0.2,
+    "69": 0.2222222222222222,
+    "70": 0.2,
+    "71": 0.28888888888888886,
+    "72": 0.2,
+    "73": 0.2,
+    "74": 0.2,
+    "75": 0.2222222222222222,
+    "76": 0.3055555555555556,
+    "77": 0.25,
+    "78": 0.2222222222222222,
+    "79": 0.3055555555555556,
+    "80": 0.2222222222222222,
+    "81": 0.2222222222222222,
+    "82": 0.25,
+    "83": 0.2222222222222222,
+    "84": 0.3333333333333333,
+    "85": 0.2222222222222222,
+    "86": 0.25,
+    "87": 0.2222222222222222,
+    "88": 0.2222222222222222,
+    "89": 0.2857142857142857,
+    "90": 0.25,
+    "91": 0.25,
+    "92": 0.2857142857142857,
+    "93": 0.42857142857142855,
+    "94": 0.2857142857142857,
+    "95": 0.2857142857142857,
+    "96": 0.2857142857142857,
+    "97": 0.2857142857142857,
+    "98": 0.2857142857142857,
+    "99": 0.3333333333333333,
+    "100": 0.3333333333333333,
+    "101": 0.3333333333333333,
+    "102": 0.3333333333333333,
+    "103": 0.3333333333333333,
+    "104": 0.4,
+    "105": 0.4,
+    "106": 0.4,
+    "107": 0.6666666666666666,
+    "108": 0.5,
+    "109": 0.5,
+    "110": 0.5,
+    "111": 1.0,
+    "112": 0.6666666666666666,
+    "113": 0.6666666666666666,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0,
+    "142": 1.0,
+    "143": 1.0,
+    "144": 1.0,
+    "145": 1.0,
+    "146": 1.0,
+    "147": 1.0,
+    "148": 1.0,
+    "149": 1.0,
+    "150": 1.0,
+    "151": 1.0,
+    "152": 1.0,
+    "153": 1.0,
+    "154": 1.0,
+    "155": 1.0,
+    "156": 1.0,
+    "157": 1.0,
+    "158": 1.0,
+    "159": 1.0,
+    "160": 1.0,
+    "161": 1.0,
+    "162": 1.0,
+    "163": 1.0,
+    "164": 1.0,
+    "165": 1.0,
+    "166": 1.0,
+    "167": 1.0,
+    "168": 1.0,
+    "169": 1.0,
+    "170": 1.0,
+    "171": 1.0,
+    "172": 1.0,
+    "173": 1.0,
+    "174": 1.0,
+    "175": 1.0,
+    "176": 1.0,
+    "177": 1.0,
+    "178": 1.0,
+    "179": 1.0,
+    "180": 1.0,
+    "181": 1.0,
+    "182": 1.0,
+    "183": 1.0,
+    "184": 1.0,
+    "185": 1.0,
+    "186": 1.0,
+    "187": 1.0,
+    "188": 1.0,
+    "189": 1.0,
+    "190": 1.0,
+    "191": 1.0,
+    "192": 1.0,
+    "193": 1.0,
+    "194": 1.0,
+    "195": 1.0,
+    "196": 1.0,
+    "197": 1.0,
+    "198": 1.0,
+    "199": 1.0,
+    "200": 1.0,
+    "201": 1.0,
+    "202": 1.0,
+    "203": 1.0,
+    "204": 1.0,
+    "205": 1.0,
+    "206": 1.0,
+    "207": 1.0,
+    "208": 1.0,
+    "209": 1.0,
+    "210": 1.0,
+    "211": 1.0,
+    "212": 1.0,
+    "213": 1.0,
+    "214": 1.0,
+    "215": 1.0,
+    "216": 1.0,
+    "217": 1.0,
+    "218": 1.0,
+    "219": 1.0,
+    "220": 1.0,
+    "221": 1.0,
+    "222": 1.0,
+    "223": 1.0,
+    "224": 1.0,
+    "225": 1.0,
+    "226": 1.0,
+    "227": 1.0,
+    "228": 1.0,
+    "229": 1.0,
+    "230": 1.0,
+    "231": 1.0,
+    "232": 1.0,
+    "233": 1.0,
+    "234": 1.0,
+    "235": 1.0,
+    "236": 1.0,
+    "237": 1.0,
+    "238": 1.0,
+    "239": 1.0,
+    "240": 1.0,
+    "241": 1.0,
+    "242": 1.0,
+    "243": 1.0,
+    "244": 1.0,
+    "245": 1.0,
+    "246": 1.0,
+    "247": 1.0,
+    "248": 1.0,
+    "249": 1.0,
+    "250": 1.0,
+    "251": 1.0,
+    "252": 1.0,
+    "253": 1.0,
+    "254": 1.0,
+    "255": 1.0,
+    "256": 1.0,
+    "257": 1.0,
+    "258": 1.0,
+    "259": 1.0,
+    "260": 1.0,
+    "261": 1.0,
+    "262": 1.0
+  },
+  "gods": [
+    {
+      "id": "wp_content_plugins_akismet_class_akismet_akismet",
+      "label": "Akismet",
+      "degree": 123
+    },
+    {
+      "id": "wp_content_plugins_akismet_class_akismet_admin_akismet_admin",
+      "label": "Akismet_Admin",
+      "degree": 68
+    },
+    {
+      "id": "wp_content_themes_twentytwentyfour_theme_styles_blocks",
+      "label": "blocks",
+      "degree": 38
+    },
+    {
+      "id": "wp_content_themes_twentytwentyfour_theme_typography_fontsize",
+      "label": "fontSize",
+      "degree": 31
+    },
+    {
+      "id": "wp_content_themes_twentytwentythree_theme_styles_blocks",
+      "label": "blocks",
+      "degree": 20
+    },
+    {
+      "id": "wp_content_themes_twentytwentythree_theme_typography_fontsize",
+      "label": "fontSize",
+      "degree": 19
+    },
+    {
+      "id": "wp_content_plugins_akismet_class_akismet_rest_api_akismet_rest_api",
+      "label": "Akismet_REST_API",
+      "degree": 18
+    },
+    {
+      "id": "wp_content_themes_twentytwentythree_styles_pilgrimage_elements_link",
+      "label": "link",
+      "degree": 17
+    },
+    {
+      "id": "wp_content_themes_twentytwentythree_styles_whisper_elements_link",
+      "label": "link",
+      "degree": 16
+    },
+    {
+      "id": "wp_content_themes_twentytwentythree_styles_pilgrimage_styles_blocks",
+      "label": "blocks",
+      "degree": 15
+    }
+  ],
+  "surprises": [
+    {
+      "source": "akismet_add_comment_nonce()",
+      "target": "Akismet",
+      "source_files": [
+        "wp-content/plugins/akismet/wrapper.php",
+        "wp-content/plugins/akismet/class.akismet.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `akismet_add_comment_nonce()` unexpectedly reaches hub `Akismet`"
+    },
+    {
+      "source": "akismet_auto_check_comment()",
+      "target": "Akismet",
+      "source_files": [
+        "wp-content/plugins/akismet/wrapper.php",
+        "wp-content/plugins/akismet/class.akismet.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `akismet_auto_check_comment()` unexpectedly reaches hub `Akismet`"
+    },
+    {
+      "source": "akismet_auto_check_update_meta()",
+      "target": "Akismet",
+      "source_files": [
+        "wp-content/plugins/akismet/wrapper.php",
+        "wp-content/plugins/akismet/class.akismet.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `akismet_auto_check_update_meta()` unexpectedly reaches hub `Akismet`"
+    },
+    {
+      "source": "akismet_check_db_comment()",
+      "target": "Akismet",
+      "source_files": [
+        "wp-content/plugins/akismet/wrapper.php",
+        "wp-content/plugins/akismet/class.akismet.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `akismet_check_db_comment()` unexpectedly reaches hub `Akismet`"
+    },
+    {
+      "source": "akismet_check_key_status()",
+      "target": "Akismet",
+      "source_files": [
+        "wp-content/plugins/akismet/wrapper.php",
+        "wp-content/plugins/akismet/class.akismet.php"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities; peripheral node `akismet_check_key_status()` unexpectedly reaches hub `Akismet`"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

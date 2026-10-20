@@ -1,0 +1,83 @@
+{
+  "communities": {
+    "0": [
+      "fastapi",
+      "fastapi_responses",
+      "fastapi_staticfiles",
+      "httpx",
+      "hub",
+      "hub_rationale_1",
+      "os",
+      "pathlib"
+    ],
+    "1": [
+      "get",
+      "head",
+      "hub_health",
+      "hub_root"
+    ],
+    "2": [
+      "entrypoint",
+      "entrypoint_sh__entry"
+    ],
+    "3": [
+      "hub_rationale_29",
+      "hub_subsystems"
+    ]
+  },
+  "cohesion": {
+    "0": 0.25,
+    "1": 0.5,
+    "2": 1.0,
+    "3": 1.0
+  },
+  "gods": [
+    {
+      "id": "hub_root",
+      "label": "root()",
+      "degree": 3
+    },
+    {
+      "id": "hub_subsystems",
+      "label": "subsystems()",
+      "degree": 3
+    },
+    {
+      "id": "hub_health",
+      "label": "health()",
+      "degree": 2
+    },
+    {
+      "id": "hub_rationale_1",
+      "label": "Hermes Hub \u2013 auto-discovered dashboard of *.hermes.dev.aldof.duckdns.org\u2026",
+      "degree": 1
+    },
+    {
+      "id": "entrypoint_sh__entry",
+      "label": "entrypoint.sh script",
+      "degree": 1
+    },
+    {
+      "id": "hub_rationale_29",
+      "label": "Proxy the discovery endpoint from hermes-tq.",
+      "degree": 1
+    }
+  ],
+  "surprises": [
+    {
+      "source": "subsystems()",
+      "target": "get",
+      "source_files": [
+        "hub.py",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "note": "Bridges community 3 \u2192 community 1"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

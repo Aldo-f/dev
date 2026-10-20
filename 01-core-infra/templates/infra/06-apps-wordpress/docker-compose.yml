@@ -27,7 +27,8 @@ services:
       - "traefik.http.routers.wp.tls=true"
     volumes:
       - wp_data:/var/www/html
-    ports: []
+    ports:
+      - "4001:80"
 
   duckdns:
     image: linuxserver/duckdns

@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_nextcloud_3rdparty_symfony_polyfill_intl_idn_resources_unidata_ignored_php", "label": "ignored.php", "file_type": "code", "source_file": "nextcloud/3rdparty/symfony/polyfill-intl-idn/Resources/unidata/ignored.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -14,6 +14,9 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Comment" : "Commentario",
     "Reply" : "Responde",
+    "Details" : "Detalios",
+    "Previous" : "Previe",
+    "Next" : "Proxime",
     "you" : "Tu",
     "edit" : "modificar",
     "Copy link" : "Copiar ligamine",
@@ -22,10 +25,10 @@ OC.L10N.register(
     "Link" : "Ligamine",
     "Undo" : "Disfacer",
     "URL" : "URL",
+    "Changes" : "Modificationes",
     "Translate" : "Translate",
     "Upload" : "Incargar",
     "Done" : "Preste",
-    "Details" : "Detalios",
     "to" : "a"
 },
 "nplurals=2; plural=(n != 1);");

@@ -135,6 +135,13 @@
     state: present
   when: "'toot' in tools_sentries"
 
+- name: Install clasp (@google/clasp) globally via npm
+  shell: sudo npm install -g @google/clasp
+  args:
+    creates: /usr/bin/clasp
+  become: true
+  when: "'script_google' in tools_sentries"
+
 - name: Install and configure lm-sensors
   block:
     - name: Install lm-sensors

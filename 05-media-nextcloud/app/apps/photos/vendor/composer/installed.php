@@ -3,7 +3,7 @@
         'name' => 'nextcloud/photos',
         'pretty_version' => 'dev-stable34',
         'version' => 'dev-stable34',
-        'reference' => '9137d32018e280175e3e6f6248d130e64cdf3213',
+        'reference' => 'b953b0b57917f996763f1c114ff69ffb2396aa1d',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -31,7 +31,7 @@
         'nextcloud/photos' => array(
             'pretty_version' => 'dev-stable34',
             'version' => 'dev-stable34',
-            'reference' => '9137d32018e280175e3e6f6248d130e64cdf3213',
+            'reference' => 'b953b0b57917f996763f1c114ff69ffb2396aa1d',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

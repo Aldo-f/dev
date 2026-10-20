@@ -1,0 +1,58 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: openviking
+  namespace: default
+  labels:
+    app: openviking
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: openviking
+  template:
+    metadata:
+      labels:
+        app: openviking
+    spec:
+      containers:
+      - name: openviking
+        image: ghcr.io/volcengine/openviking:v0.4.20
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 1933
+        env:
+        - name: OPENVIKING_SERVER_PORT
+          value: "1933"
+        - name: OPENVIKING_PUBLIC_BASE_URL
+          value: ""
+        - name: OPENVIKING_CONF_CONTENT
+          value: '{"storage": {"workspace": "./data", "vectordb": {"name": "context", "backend": "local"}, "agfs": {"backend": "local"}}, "embedding": {"dense": {"provider": "ollama", "model": "nomic-embed-text:latest", "dimension": 768, "api_base": "http://ollama.default.svc.cluster.local:11434/v1"}}, "vlm": {"provider": "litellm", "model": "ollama/llama3.2:1b", "api_base": "http://ollama.default.svc.cluster.local:11434"}, "server": {"host": "0.0.0.0", "port": 1933, "cors_origins": ["*"], "auth_mode": "api_key", "root_api_key": "openviking-local-dev-key"}}'
+        volumeMounts:
+        - name: openviking-data
+          mountPath: /app/.openviking
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "100m"
+          limits:
+            memory: "2Gi"
+            cpu: "1000m"
+        livenessProbe:
+          exec:
+            command: ["openviking-entrypoint", "--healthcheck"]
+          initialDelaySeconds: 300
+          periodSeconds: 30
+          timeoutSeconds: 30
+          failureThreshold: 3
+        readinessProbe:
+          exec:
+            command: ["openviking-entrypoint", "--healthcheck"]
+          initialDelaySeconds: 120
+          periodSeconds: 30
+          timeoutSeconds: 30
+          failureThreshold: 3
+      volumes:
+      - name: openviking-data
+        persistentVolumeClaim:
+          claimName: openviking-data

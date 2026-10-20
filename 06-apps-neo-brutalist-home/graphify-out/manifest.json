@@ -1,0 +1,80 @@
+{
+  ".specify/init-options.json": {
+    "mtime": 1789667655.972844,
+    "seen": 1789690373.4021063,
+    "ast_hash": "559fe30d1dcdf2ded85661a9b3e8aaa8",
+    "semantic_hash": "559fe30d1dcdf2ded85661a9b3e8aaa8"
+  },
+  ".specify/integration.json": {
+    "mtime": 1789667655.972844,
+    "seen": 1789690373.4021118,
+    "ast_hash": "a7e9084218d801796a90967676b22e6b",
+    "semantic_hash": "a7e9084218d801796a90967676b22e6b"
+  },
+  ".specify/integrations/hermes.manifest.json": {
+    "mtime": 1789667655.972844,
+    "seen": 1789690373.4021146,
+    "ast_hash": "a6e70a637bf1beacd9b2cbe8762d661b",
+    "semantic_hash": "a6e70a637bf1beacd9b2cbe8762d661b"
+  },
+  ".specify/integrations/speckit.manifest.json": {
+    "mtime": 1789667655.972844,
+    "seen": 1789690373.4021163,
+    "ast_hash": "6756129905ec1a2e68e7080c87d4c2ae",
+    "semantic_hash": "6756129905ec1a2e68e7080c87d4c2ae"
+  },
+  ".specify/memory/.constitution-template.json": {
+    "mtime": 1789667655.972844,
+    "seen": 1789690373.402118,
+    "ast_hash": "7e3332a78cec1722b4351c6bf52dfc51",
+    "semantic_hash": "7e3332a78cec1722b4351c6bf52dfc51"
+  },
+  ".specify/scripts/bash/check-prerequisites.sh": {
+    "mtime": 1789667656.7528474,
+    "seen": 1789690373.4021194,
+    "ast_hash": "e8f1e7d868ab35e0fa68e6a7aa50f707",
+    "semantic_hash": "e8f1e7d868ab35e0fa68e6a7aa50f707"
+  },
+  ".specify/scripts/bash/common.sh": {
+    "mtime": 1789667656.7528474,
+    "seen": 1789690373.4021213,
+    "ast_hash": "047f4eb5725671079d617c3b2935a4f6",
+    "semantic_hash": "047f4eb5725671079d617c3b2935a4f6"
+  },
+  ".specify/scripts/bash/create-new-feature.sh": {
+    "mtime": 1789667656.7528474,
+    "seen": 1789690373.402123,
+    "ast_hash": "bd3d0b837199f0f6f9f5b33a0693a6e9",
+    "semantic_hash": "bd3d0b837199f0f6f9f5b33a0693a6e9"
+  },
+  ".specify/scripts/bash/resolve-template.sh": {
+    "mtime": 1789667656.7528474,
+    "seen": 1789690373.4021246,
+    "ast_hash": "8e3dfe574895c76bb9cd555fea0ce54d",
+    "semantic_hash": "8e3dfe574895c76bb9cd555fea0ce54d"
+  },
+  ".specify/scripts/bash/setup-plan.sh": {
+    "mtime": 1789667656.7528474,
+    "seen": 1789690373.4021263,
+    "ast_hash": "918d00539c8114c53e6360f5871c61c8",
+    "semantic_hash": "918d00539c8114c53e6360f5871c61c8"
+  },
+  ".specify/scripts/bash/setup-tasks.sh": {
+    "mtime": 1789667656.7568474,
+    "seen": 1789690373.4021282,
+    "ast_hash": "30ec558a29cb7cee770f6a1238a6e68b",
+    "semantic_hash": "30ec558a29cb7cee770f6a1238a6e68b"
+  },
+  ".specify/workflows/workflow-registry.json": {
+    "mtime": 1789667656.7568474,
+    "seen": 1789690373.4021297,
+    "ast_hash": "ba034398e12034371f6ca4354f80f3a5",
+    "semantic_hash": "ba034398e12034371f6ca4354f80f3a5"
+  },
+  "config/custom.js": {
+    "mtime": 1789667656.840848,
+    "seen": 1789690373.4021313,
+    "ast_hash": "81c44a5cb54d912a811a36ea1efcc823",
+    "semantic_hash": "81c44a5cb54d912a811a36ea1efcc823"
+  }
+}

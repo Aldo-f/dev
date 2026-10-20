@@ -1,0 +1,15 @@
+services:
+  wordpress:
+    image: wordpress:6.5-php8.2-apache
+    container_name: wordpress
+    restart: unless-stopped
+    ports:
+      - "4001:80"
+    volumes:
+      - ./wp-content:/var/www/html/wp-content
+    networks:
+      - traefik_net
+
+networks:
+  traefik_net:
+    external: true

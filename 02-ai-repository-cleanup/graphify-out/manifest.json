@@ -1,0 +1,56 @@
+{
+  "apply-readme-template.sh": {
+    "mtime": 1789667615.5446525,
+    "seen": 1789689938.3696904,
+    "ast_hash": "f690db6f63bf65b9af2d10ad52eab4a3",
+    "semantic_hash": "f690db6f63bf65b9af2d10ad52eab4a3"
+  },
+  "cleanup-master.sh": {
+    "mtime": 1789667615.7686536,
+    "seen": 1789689938.3696978,
+    "ast_hash": "00bc277d2b537922d0ea33d9e27de984",
+    "semantic_hash": "00bc277d2b537922d0ea33d9e27de984"
+  },
+  "cleanup-test.sh": {
+    "mtime": 1789667615.8726542,
+    "seen": 1789689938.3697016,
+    "ast_hash": "718a1ad2715238294dc6683f0a92fdab",
+    "semantic_hash": "718a1ad2715238294dc6683f0a92fdab"
+  },
+  "generate-final-template.sh": {
+    "mtime": 1789667615.880654,
+    "seen": 1789689938.3697045,
+    "ast_hash": "1d3c99cc47d3d8788c2cb1113d5fd9c6",
+    "semantic_hash": "1d3c99cc47d3d8788c2cb1113d5fd9c6"
+  },
+  "lib/discovery.sh": {
+    "mtime": 1789667615.9206543,
+    "seen": 1789689938.3697064,
+    "ast_hash": "c413b7c5a9d5c3734714bc4671c2cfa9",
+    "semantic_hash": "c413b7c5a9d5c3734714bc4671c2cfa9"
+  },
+  "lib/env.sh": {
+    "mtime": 1789667616.0446548,
+    "seen": 1789689938.3697083,
+    "ast_hash": "d9a96be0138a37c0124c525d21b5b8db",
+    "semantic_hash": "d9a96be0138a37c0124c525d21b5b8db"
+  },
+  "lib/logging.sh": {
+    "mtime": 1789667616.272656,
+    "seen": 1789689938.3697107,
+    "ast_hash": "6f4b9aa7f0a4dd1cf5f7a1e1e6f1c18d",
+    "semantic_hash": "6f4b9aa7f0a4dd1cf5f7a1e1e6f1c18d"
+  },
+  "lib/repo_ops.sh": {
+    "mtime": 1789667616.3446565,
+    "seen": 1789689938.369712,
+    "ast_hash": "dbbe64eda7c0dbc8f7319cef2b2873cf",
+    "semantic_hash": "dbbe64eda7c0dbc8f7319cef2b2873cf"
+  },
+  "verify-setup.sh": {
+    "mtime": 1789667616.5926576,
+    "seen": 1789689938.369714,
+    "ast_hash": "dec41d2bbc7febfe12529edb00b09b43",
+    "semantic_hash": "dec41d2bbc7febfe12529edb00b09b43"
+  }
+}

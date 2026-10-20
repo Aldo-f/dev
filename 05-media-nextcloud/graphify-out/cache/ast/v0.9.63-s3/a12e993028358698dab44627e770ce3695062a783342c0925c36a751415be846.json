@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_app_3rdparty_aws_aws_sdk_php_src_handler_guzzlev6_guzzlehandler_php", "label": "GuzzleHandler.php", "file_type": "code", "source_file": "app/3rdparty/aws/aws-sdk-php/src/Handler/GuzzleV6/GuzzleHandler.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

@@ -1,0 +1,236 @@
+{
+  "communities": {
+    "0": [
+      "argparse",
+      "pathlib",
+      "pytest",
+      "src_mkdocs_autotranslate_cli",
+      "src_mkdocs_autotranslate_cli_main",
+      "src_mkdocs_autotranslate_cli_rationale_1",
+      "src_mkdocs_autotranslate_core_deepl_key",
+      "src_mkdocs_autotranslate_core_make_deepl_translator",
+      "src_mkdocs_autotranslate_core_make_deepl_translator_translate",
+      "src_mkdocs_autotranslate_core_rationale_212",
+      "sys",
+      "tests_test_cli",
+      "tests_test_cli_docs",
+      "tests_test_cli_make_post",
+      "tests_test_cli_py_fixture",
+      "tests_test_cli_py_path",
+      "tests_test_cli_rationale_1",
+      "tests_test_cli_test_cli_custom_languages_and_path",
+      "tests_test_cli_test_cli_dry_run_no_key_needed",
+      "tests_test_cli_test_cli_in_sync_message",
+      "tests_test_cli_test_cli_write_uses_translator",
+      "tests_test_cli_test_cli_write_uses_translator_fake_translator",
+      "tests_test_cli_test_cli_write_uses_translator_fake_translator_translate"
+    ],
+    "1": [
+      "src_mkdocs_autotranslate_core_parse_post",
+      "src_mkdocs_autotranslate_core_rationale_43",
+      "tests_test_core",
+      "tests_test_core_docs",
+      "tests_test_core_make_post",
+      "tests_test_core_py_fixture",
+      "tests_test_core_py_path",
+      "tests_test_core_rationale_1",
+      "tests_test_core_test_exclude_patterns",
+      "tests_test_core_test_fill_gaps_dry_run_writes_nothing",
+      "tests_test_core_test_fill_gaps_skips_drafts_on_write",
+      "tests_test_core_test_fill_gaps_write_creates_translated_once",
+      "tests_test_core_test_fill_gaps_write_creates_translated_once_tr",
+      "tests_test_core_test_find_gaps_both_directions_and_drafts",
+      "tests_test_core_test_glob_paths",
+      "tests_test_core_test_multi_path_scan_and_gaps",
+      "tests_test_core_test_parse_post_basic",
+      "tests_test_core_test_parse_post_empty_file_skipped",
+      "tests_test_core_test_parse_post_no_frontmatter_gets_derived_title",
+      "textwrap"
+    ],
+    "2": [
+      "dataclasses",
+      "datetime",
+      "json",
+      "os",
+      "re",
+      "src_mkdocs_autotranslate_core",
+      "src_mkdocs_autotranslate_core_fill_gaps",
+      "src_mkdocs_autotranslate_core_iter_docs",
+      "src_mkdocs_autotranslate_core_posts_dir_for",
+      "src_mkdocs_autotranslate_core_py_path",
+      "src_mkdocs_autotranslate_core_rationale_1",
+      "src_mkdocs_autotranslate_core_rationale_133",
+      "src_mkdocs_autotranslate_core_rationale_139",
+      "src_mkdocs_autotranslate_core_rationale_169",
+      "src_mkdocs_autotranslate_core_report",
+      "src_mkdocs_autotranslate_core_scan_slugs",
+      "src_mkdocs_autotranslate_core_slug_key",
+      "urllib_request"
+    ],
+    "3": [
+      "mkdocs_structure_files",
+      "tests_test_plugin",
+      "tests_test_plugin_build_plugin",
+      "tests_test_plugin_docs",
+      "tests_test_plugin_fake_files",
+      "tests_test_plugin_make_post",
+      "tests_test_plugin_py_fixture",
+      "tests_test_plugin_py_path",
+      "tests_test_plugin_rationale_1",
+      "tests_test_plugin_test_drafts_skipped_and_logged",
+      "tests_test_plugin_test_in_sync_is_silent",
+      "tests_test_plugin_test_report_mode_logs_warning_not_raise",
+      "tests_test_plugin_test_single_language_warns_and_noop",
+      "tests_test_plugin_test_strict_mode_raises"
+    ],
+    "4": [
+      "baseplugin",
+      "logging",
+      "mkdocs_config",
+      "mkdocs_exceptions",
+      "mkdocs_plugins",
+      "src_mkdocs_autotranslate_core_find_gaps",
+      "src_mkdocs_autotranslate_core_rationale_183",
+      "src_mkdocs_autotranslate_plugin",
+      "src_mkdocs_autotranslate_plugin_autotranslateplugin",
+      "src_mkdocs_autotranslate_plugin_autotranslateplugin_on_files",
+      "src_mkdocs_autotranslate_plugin_rationale_1"
+    ],
+    "5": [
+      "src_mkdocs_autotranslate_core_rationale_82",
+      "src_mkdocs_autotranslate_core_split_blocks",
+      "src_mkdocs_autotranslate_core_split_blocks_flush",
+      "tests_test_core_test_split_blocks_batches_prose",
+      "tests_test_core_test_split_blocks_code_passthrough"
+    ],
+    "6": [
+      "pkg_mkdocs_autotranslate"
+    ],
+    "7": [
+      "src_mkdocs_autotranslate_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.12648221343873517,
+    "1": 0.15263157894736842,
+    "2": 0.17647058823529413,
+    "3": 0.2967032967032967,
+    "4": 0.2,
+    "5": 0.4,
+    "6": 1.0,
+    "7": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_mkdocs_autotranslate_core_scan_slugs",
+      "label": "scan_slugs()",
+      "degree": 13
+    },
+    {
+      "id": "src_mkdocs_autotranslate_core_fill_gaps",
+      "label": "fill_gaps()",
+      "degree": 11
+    },
+    {
+      "id": "tests_test_core_make_post",
+      "label": "make_post()",
+      "degree": 10
+    },
+    {
+      "id": "src_mkdocs_autotranslate_cli_main",
+      "label": "main()",
+      "degree": 7
+    },
+    {
+      "id": "src_mkdocs_autotranslate_core_parse_post",
+      "label": "parse_post()",
+      "degree": 7
+    },
+    {
+      "id": "tests_test_plugin_build_plugin",
+      "label": "build_plugin()",
+      "degree": 7
+    },
+    {
+      "id": "src_mkdocs_autotranslate_core_make_deepl_translator",
+      "label": "make_deepl_translator()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_cli_make_post",
+      "label": "make_post()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_plugin_fake_files",
+      "label": "fake_files()",
+      "degree": 6
+    },
+    {
+      "id": "tests_test_plugin_make_post",
+      "label": "make_post()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "build_plugin()",
+      "target": "AutotranslatePlugin",
+      "source_files": [
+        "tests/test_plugin.py",
+        "src/mkdocs_autotranslate/plugin.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "uses",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "test_parse_post_empty_file_skipped()",
+      "target": "parse_post()",
+      "source_files": [
+        "tests/test_core.py",
+        "src/mkdocs_autotranslate/core.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `test_parse_post_empty_file_skipped()` unexpectedly reaches hub `parse_post()`"
+    },
+    {
+      "source": "test_parse_post_no_frontmatter_gets_derived_title()",
+      "target": "parse_post()",
+      "source_files": [
+        "tests/test_core.py",
+        "src/mkdocs_autotranslate/core.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; peripheral node `test_parse_post_no_frontmatter_gets_derived_title()` unexpectedly reaches hub `parse_post()`"
+    },
+    {
+      "source": "test_exclude_patterns()",
+      "target": "scan_slugs()",
+      "source_files": [
+        "tests/test_core.py",
+        "src/mkdocs_autotranslate/core.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "test_fill_gaps_dry_run_writes_nothing()",
+      "target": "fill_gaps()",
+      "source_files": [
+        "tests/test_core.py",
+        "src/mkdocs_autotranslate/core.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

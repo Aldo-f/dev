@@ -1,0 +1,305 @@
+{
+  "communities": {
+    "0": [
+      "doctor_doctor",
+      "doctor_doctor_apt_install",
+      "doctor_doctor_auto_fix",
+      "doctor_doctor_brew_install",
+      "doctor_doctor_choco_install",
+      "doctor_doctor_detect_package_manager",
+      "doctor_doctor_dnf_install",
+      "doctor_doctor_fix_decrypt_drm",
+      "doctor_doctor_fix_decryption_engine",
+      "doctor_doctor_fix_env_file",
+      "doctor_doctor_fix_n_m3u8dl_re",
+      "doctor_doctor_fix_python_deps",
+      "doctor_doctor_init",
+      "doctor_doctor_log",
+      "doctor_doctor_pacman_install",
+      "doctor_doctor_run_with_sudo",
+      "doctor_rationale_327",
+      "doctor_rationale_359",
+      "doctor_rationale_391",
+      "doctor_rationale_412",
+      "doctor_rationale_418",
+      "doctor_rationale_450",
+      "doctor_rationale_479",
+      "doctor_rationale_493",
+      "doctor_rationale_503",
+      "doctor_rationale_510",
+      "doctor_rationale_519",
+      "doctor_rationale_523",
+      "doctor_rationale_527",
+      "doctor_rationale_65"
+    ],
+    "1": [
+      "cdm",
+      "cdm_assemble_wvd",
+      "cdm_download_file",
+      "cdm_ensure_cdm",
+      "cdm_extract_wvd_from_zip",
+      "cdm_fetch_cdm",
+      "cdm_get_cdm_cache_dir",
+      "cdm_get_cdm_path",
+      "cdm_main",
+      "cdm_py_path",
+      "cdm_rationale_116",
+      "cdm_rationale_166",
+      "cdm_rationale_194",
+      "cdm_rationale_2",
+      "cdm_rationale_238",
+      "cdm_rationale_38",
+      "cdm_rationale_55",
+      "cdm_rationale_65",
+      "cdm_rationale_94",
+      "cdm_validate_cdm",
+      "zipfile"
+    ],
+    "2": [
+      "doctor_checkresult",
+      "doctor_doctor_check_cdm",
+      "doctor_doctor_check_decryption_engines",
+      "doctor_doctor_check_env_file",
+      "doctor_doctor_check_env_vars",
+      "doctor_doctor_check_n_m3u8dl_re",
+      "doctor_doctor_check_python_deps",
+      "doctor_doctor_format_report",
+      "doctor_doctor_run_all_checks",
+      "doctor_rationale_117",
+      "doctor_rationale_144",
+      "doctor_rationale_161",
+      "doctor_rationale_209",
+      "doctor_rationale_243",
+      "doctor_rationale_290",
+      "doctor_rationale_56",
+      "doctor_rationale_76",
+      "doctor_rationale_88",
+      "drm_decrypt_find_binary",
+      "drm_decrypt_rationale_77"
+    ],
+    "3": [
+      "extract_cdm",
+      "extract_cdm_find_wvd_files",
+      "extract_cdm_get_cdm_cache_dir",
+      "extract_cdm_main",
+      "extract_cdm_print_extraction_guide",
+      "extract_cdm_py_path",
+      "extract_cdm_rationale_181",
+      "extract_cdm_rationale_2",
+      "extract_cdm_rationale_41",
+      "extract_cdm_rationale_51",
+      "extract_cdm_rationale_58",
+      "extract_cdm_rationale_91",
+      "extract_cdm_validate_cache",
+      "extract_cdm_validate_wvd",
+      "os",
+      "pathlib",
+      "pywidevine_device",
+      "typing"
+    ],
+    "4": [
+      "dataclasses",
+      "doctor",
+      "doctor_colors",
+      "doctor_main",
+      "doctor_rationale_2",
+      "doctor_rationale_537",
+      "doctor_run_doctor",
+      "logging",
+      "mnt_hdd1_dev_06_apps_thuis_plugin_dedrm_main_py",
+      "shutil",
+      "subprocess",
+      "thuis_cdm",
+      "thuis_drm_decrypt",
+      "thuis_main"
+    ],
+    "5": [
+      "argparse",
+      "re",
+      "requests",
+      "scripts_fetch_segments",
+      "scripts_fetch_segments_fetch",
+      "scripts_fetch_segments_main",
+      "scripts_fetch_segments_parse_mpd",
+      "scripts_fetch_segments_rationale_2",
+      "sys",
+      "urllib_parse",
+      "xml_etree_elementtree"
+    ],
+    "6": [
+      "cdm_rationale_293",
+      "drm_decrypt_build_n_m3u8dl_re_cmd",
+      "drm_decrypt_decrypt_drm_content",
+      "drm_decrypt_main",
+      "drm_decrypt_py_path",
+      "drm_decrypt_rationale_408",
+      "drm_decrypt_rationale_441",
+      "drm_decrypt_rationale_510",
+      "drm_decrypt_run_n_m3u8dl_re"
+    ],
+    "7": [
+      "drm_decrypt_download_init_segment",
+      "drm_decrypt_extract_pssh_from_init",
+      "drm_decrypt_extract_pssh_from_mp4",
+      "drm_decrypt_extract_pssh_from_mp4_find_pssh_recursive",
+      "drm_decrypt_psshextractionerror",
+      "drm_decrypt_rationale_162",
+      "drm_decrypt_rationale_186",
+      "drm_decrypt_rationale_244",
+      "drm_decrypt_rationale_57"
+    ],
+    "8": [
+      "drm_decrypt_drmdecrypterror",
+      "drm_decrypt_load_keys_from_file",
+      "drm_decrypt_load_keys_from_source",
+      "drm_decrypt_n_m3u8dl_re_error",
+      "drm_decrypt_rationale_119",
+      "drm_decrypt_rationale_52",
+      "drm_decrypt_rationale_72",
+      "drm_decrypt_rationale_98",
+      "exception"
+    ],
+    "9": [
+      "base64",
+      "drm_decrypt",
+      "drm_decrypt_rationale_2",
+      "pymp4_parser",
+      "struct",
+      "tempfile",
+      "urllib_error",
+      "urllib_request"
+    ],
+    "10": [
+      "drm_decrypt_acquire_license",
+      "drm_decrypt_licenseacquisitionerror",
+      "drm_decrypt_rationale_268",
+      "drm_decrypt_rationale_62"
+    ],
+    "11": [
+      "drm_decrypt_decryptionengineerror",
+      "drm_decrypt_get_available_decryption_engine",
+      "drm_decrypt_rationale_133",
+      "drm_decrypt_rationale_67"
+    ],
+    "12": [
+      "scripts_decrypt",
+      "scripts_decrypt_sh__entry"
+    ],
+    "13": [
+      "scripts_decrypt_dash",
+      "scripts_decrypt_dash_sh__entry"
+    ],
+    "14": [
+      "scripts_inspect",
+      "scripts_inspect_sh__entry"
+    ]
+  },
+  "cohesion": {
+    "0": 0.10804597701149425,
+    "1": 0.16666666666666666,
+    "2": 0.1368421052631579,
+    "3": 0.16339869281045752,
+    "4": 0.15384615384615385,
+    "5": 0.21818181818181817,
+    "6": 0.2777777777777778,
+    "7": 0.25,
+    "8": 0.25,
+    "9": 0.25,
+    "10": 0.5,
+    "11": 0.5,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0
+  },
+  "gods": [
+    {
+      "id": "doctor_doctor",
+      "label": "Doctor",
+      "degree": 26
+    },
+    {
+      "id": "doctor_checkresult",
+      "label": "CheckResult",
+      "degree": 11
+    },
+    {
+      "id": "drm_decrypt_decrypt_drm_content",
+      "label": "decrypt_drm_content()",
+      "degree": 10
+    },
+    {
+      "id": "drm_decrypt_drmdecrypterror",
+      "label": "DrmDecryptError",
+      "degree": 9
+    },
+    {
+      "id": "cdm_ensure_cdm",
+      "label": "ensure_cdm()",
+      "degree": 9
+    },
+    {
+      "id": "cdm_fetch_cdm",
+      "label": "fetch_cdm()",
+      "degree": 7
+    },
+    {
+      "id": "drm_decrypt_load_keys_from_source",
+      "label": "load_keys_from_source()",
+      "degree": 7
+    },
+    {
+      "id": "cdm_get_cdm_cache_dir",
+      "label": "get_cdm_cache_dir()",
+      "degree": 6
+    },
+    {
+      "id": "drm_decrypt_find_binary",
+      "label": "find_binary()",
+      "degree": 6
+    },
+    {
+      "id": "extract_cdm_validate_cache",
+      "label": "validate_cache()",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "decrypt_drm_content()",
+      "target": "ensure_cdm()",
+      "source_files": [
+        "drm_decrypt.py",
+        "cdm.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "load_keys_from_source()",
+      "target": "ensure_cdm()",
+      "source_files": [
+        "drm_decrypt.py",
+        "cdm.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "CLI entry point for testing.",
+      "target": "main()",
+      "source_files": [
+        "cdm.py",
+        "drm_decrypt.py"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "rationale_for",
+      "why": "connects across different repos/directories"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

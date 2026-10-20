@@ -1,0 +1,16 @@
+services:
+  cockpit:
+    image: linuxserver/cockpit:latest
+    container_name: cockpit
+    restart: unless-stopped
+    expose:
+      - "9090"
+    networks:
+      - traefik_net
+    volumes:
+      - cockpit_data:/data
+volumes:
+  cockpit_data:
+networks:
+  traefik_net:
+    external: true

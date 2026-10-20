@@ -16,6 +16,8 @@
     "Save" : "Պահպանել",
     "Cancel" : "չեղարկել",
     "Comment" : "Մեկնաբանել",
+    "Details" : "Մանրամասներ",
+    "Previous" : "Նախորդ",
     "Copy link" : "Պատճենել հղումը",
     "Saved" : "Պահված",
     "Link" : "Հղում",
@@ -23,7 +25,6 @@
     "Translate" : "Թարգմանել",
     "Upload" : "Բեռնել",
     "Source code" : "ծրագրի կոդը",
-    "Details" : "Մանրամասներ",
     "Choose" : "Ընտրել"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

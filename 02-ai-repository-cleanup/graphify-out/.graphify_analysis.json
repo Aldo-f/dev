@@ -1,0 +1,114 @@
+{
+  "communities": {
+    "0": [
+      "lib_repo_ops",
+      "lib_repo_ops_clone_repo",
+      "lib_repo_ops_detect_stack",
+      "lib_repo_ops_run_cleanup",
+      "lib_repo_ops_sh__entry"
+    ],
+    "1": [
+      "cleanup_master",
+      "cleanup_master_hermes_ask",
+      "cleanup_master_sh__entry"
+    ],
+    "2": [
+      "lib_discovery",
+      "lib_discovery_discover_repos",
+      "lib_discovery_sh__entry"
+    ],
+    "3": [
+      "lib_logging",
+      "lib_logging_sh__entry",
+      "lib_logging_write_log"
+    ],
+    "4": [
+      "apply_readme_template",
+      "apply_readme_template_sh__entry"
+    ],
+    "5": [
+      "cleanup_test",
+      "cleanup_test_sh__entry"
+    ],
+    "6": [
+      "generate_final_template",
+      "generate_final_template_sh__entry"
+    ],
+    "7": [
+      "lib_env",
+      "lib_env_sh__entry"
+    ],
+    "8": [
+      "verify_setup",
+      "verify_setup_sh__entry"
+    ]
+  },
+  "cohesion": {
+    "0": 0.5,
+    "1": 1.0,
+    "2": 0.6666666666666666,
+    "3": 0.6666666666666666,
+    "4": 1.0,
+    "5": 1.0,
+    "6": 1.0,
+    "7": 1.0,
+    "8": 1.0
+  },
+  "gods": [
+    {
+      "id": "lib_repo_ops_detect_stack",
+      "label": "detect_stack()",
+      "degree": 2
+    },
+    {
+      "id": "lib_repo_ops_run_cleanup",
+      "label": "run_cleanup()",
+      "degree": 2
+    },
+    {
+      "id": "cleanup_master_hermes_ask",
+      "label": "hermes_ask()",
+      "degree": 2
+    },
+    {
+      "id": "cleanup_master_sh__entry",
+      "label": "cleanup-master.sh script",
+      "degree": 2
+    },
+    {
+      "id": "lib_repo_ops_sh__entry",
+      "label": "repo_ops.sh script",
+      "degree": 1
+    },
+    {
+      "id": "lib_discovery_sh__entry",
+      "label": "discovery.sh script",
+      "degree": 1
+    },
+    {
+      "id": "lib_logging_sh__entry",
+      "label": "logging.sh script",
+      "degree": 1
+    },
+    {
+      "id": "apply_readme_template_sh__entry",
+      "label": "apply-readme-template.sh script",
+      "degree": 1
+    },
+    {
+      "id": "cleanup_test_sh__entry",
+      "label": "cleanup-test.sh script",
+      "degree": 1
+    },
+    {
+      "id": "generate_final_template_sh__entry",
+      "label": "generate-final-template.sh script",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

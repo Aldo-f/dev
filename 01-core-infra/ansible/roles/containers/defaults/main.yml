@@ -42,6 +42,8 @@ container_services:
     runtime_dir: "/home/aldo/dev/05-media-qbittorrent"
   - name: 05-media-nextcloud
     runtime_dir: "/home/aldo/dev/05-media-nextcloud"
+  - name: 05-media-seafile
+    runtime_dir: "/home/aldo/dev/05-media-seafile"
   # 06-apps-urbanfix -> sibling dev repo dir
   - name: 06-apps-urbanfix
     runtime_dir: "/home/aldo/dev/01-core-infra/urbanfix"
@@ -128,6 +130,7 @@ traefik_backends:
   freellmapi: { url: "http://freellmapi:3001" }
   nextcloud: { url: "http://nextcloud:80" }
   hermes-webui: { url: "http://nocturna:3000" }
+  seafile: { url: "http://seafile:80" }
   hermes-tq: { url: "http://hermes-tq:8788" }
   homepage: { url: "http://homepage:3000" }
   clocky: { url: "http://clocky:3000" }
@@ -152,6 +155,7 @@ traefik_routes:
   # ── Public services (no allowlist) ──
   - { name: freellm, host: freellm.aldof.duckdns.org, service: freellmapi }
   - { name: nextcloud, host: cloud.aldof.duckdns.org, service: nextcloud }
+  - { name: seafile, host: seafile.aldof.duckdns.org, service: seafile }
   - { name: stantonius, host: stantonius.aldof.duckdns.org, service: stantonius }
   - { name: homepage, host: aldof.duckdns.org, service: homepage }
   - { name: qbittorrent, host: qbittorrent.aldof.duckdns.org, service: qbittorrent }
@@ -175,3 +179,4 @@ traefik_routes:
   - { name: toolbox, host: toolbox.aldof.duckdns.org, service: toolbox }
   - { name: nocturna, host: nocturna.hermes.dev.aldof.duckdns.org, service: nocturna, middlewares: [ipAllowList] }
   - { name: wordpress, host: wp.aldof.duckdns.org, service: wordpress }
+  - { name: stantonius-usful, host: stantonius.usful.duckdns.org, service: wordpress }

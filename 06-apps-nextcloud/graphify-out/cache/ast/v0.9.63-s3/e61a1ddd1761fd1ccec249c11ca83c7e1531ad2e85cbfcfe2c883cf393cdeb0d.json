@@ -1,0 +1,1 @@
+{"nodes": [{"id": "$graphify-root$_nextcloud_apps_lookup_server_connector_composer_autoload_php", "label": "autoload.php", "file_type": "code", "source_file": "nextcloud/apps/lookup_server_connector/composer/autoload.php", "source_location": "L1"}], "edges": [], "raw_calls": []}

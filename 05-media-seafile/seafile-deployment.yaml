@@ -1,0 +1,95 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: seafile
+  labels:
+    app: seafile
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: seafile
+  template:
+    metadata:
+      labels:
+        app: seafile
+    spec:
+      dnsPolicy: "ClusterFirstWithHostNet"
+      hostNetwork: true
+      containers:
+      - name: seafile
+        image: seafileltd/seafile-mc:12.0.7
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 8080
+        env:
+        - name: DB_HOST
+          value: "172.19.0.4"
+        - name: DB_ROOT_PASSWD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: mysql-root-password
+        - name: DB_NAME
+          value: "seafile"
+        - name: DB_USER
+          value: "seafile"
+        - name: DB_PASSWD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: mysql-password
+        - name: MEMCACHED_HOST
+          value: "172.19.0.5"
+        - name: SEAFILE_SERVER_HOSTNAME
+          value: seafile.aldof.duckdns.org
+        - name: SEAFILE_ADMIN_EMAIL
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: admin-email
+        - name: SEAFILE_ADMIN_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: seafile-secrets
+              key: admin-password
+        - name: EMAIL_SERVER
+          value: "10.43.114.216"
+        - name: EMAIL_PORT
+          value: "25"
+        - name: EMAIL_FROM
+          value: aldo.fieuw+seafile@gmail.com
+        - name: EMAIL_USE_TLS
+          value: "false"
+        - name: TIME_ZONE
+          value: Europe/Amsterdam
+        - name: SEAFILE_SERVER_LETSENCRYPT
+          value: "false"
+        - name: SEAFILE_PORT
+          value: "8080"
+        volumeMounts:
+        - name: shared
+          mountPath: /shared
+        - name: seafile-data
+          mountPath: /opt/seafile-data
+      volumes:
+      - name: shared
+        hostPath:
+          path: /mnt/HDD1/nextcloud/data
+          type: Directory
+      - name: seafile-data
+        hostPath:
+          path: /home/aldo/dev/05-media-seafile/seafile-data
+          type: Directory
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: seafile
+spec:
+  selector:
+    app: seafile
+  ports:
+  - port: 80
+    targetPort: 8080
+  type: ClusterIP

@@ -1,0 +1,3548 @@
+{
+  ".oxlintrc.json": {
+    "mtime": 1789667657.3328502,
+    "seen": 1789690405.0313928,
+    "ast_hash": "029f4905006c1fffd96bc863e2d98d3e",
+    "semantic_hash": "029f4905006c1fffd96bc863e2d98d3e"
+  },
+  "@/components/ui/button.tsx": {
+    "mtime": 1789667657.3328502,
+    "seen": 1789690405.0314035,
+    "ast_hash": "e04ce5251d6b0dd04020988126c905e9",
+    "semantic_hash": "e04ce5251d6b0dd04020988126c905e9"
+  },
+  "@/lib/utils.ts": {
+    "mtime": 1789667657.3328502,
+    "seen": 1789690405.0314076,
+    "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
+    "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "components.json": {
+    "mtime": 1789667657.3328502,
+    "seen": 1789690405.031411,
+    "ast_hash": "0bccc9919c1836ad683bf1aa2bca8914",
+    "semantic_hash": "0bccc9919c1836ad683bf1aa2bca8914"
+  },
+  "neobrutalism-components/.eslintrc.json": {
+    "mtime": 1787854386.704015,
+    "seen": 1789640649.1241767,
+    "ast_hash": "92f866578fa5e7853055f4f0c1eebc1d",
+    "semantic_hash": "92f866578fa5e7853055f4f0c1eebc1d"
+  },
+  "neobrutalism-components/.prettierrc.js": {
+    "mtime": 1787854386.704015,
+    "seen": 1789640649.1241782,
+    "ast_hash": "24a53fc1e7d09f6f3b55bfddc3a99aff",
+    "semantic_hash": "24a53fc1e7d09f6f3b55bfddc3a99aff"
+  },
+  "neobrutalism-components/next.config.mjs": {
+    "mtime": 1787854386.704015,
+    "seen": 1789640649.1241806,
+    "ast_hash": "b1f1c305673f64208f1c2fa0075e9cb8",
+    "semantic_hash": "b1f1c305673f64208f1c2fa0075e9cb8"
+  },
+  "neobrutalism-components/package.json": {
+    "mtime": 1787854386.704015,
+    "seen": 1789640649.1241817,
+    "ast_hash": "86229f9e76ad38384c41aef37104c11a",
+    "semantic_hash": "86229f9e76ad38384c41aef37104c11a"
+  },
+  "neobrutalism-components/postcss.config.js": {
+    "mtime": 1787854386.7044156,
+    "seen": 1789640649.1241832,
+    "ast_hash": "0540673a8b3113f0932eca1245c72ffc",
+    "semantic_hash": "0540673a8b3113f0932eca1245c72ffc"
+  },
+  "neobrutalism-components/public/r/accordion.json": {
+    "mtime": 1787854386.71227,
+    "seen": 1789640649.124185,
+    "ast_hash": "00c4d056e58d30f4651e0266cc3a1607",
+    "semantic_hash": "00c4d056e58d30f4651e0266cc3a1607"
+  },
+  "neobrutalism-components/public/r/alert-dialog.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241863,
+    "ast_hash": "4874e6be60bbd655abfa31bb912fb92f",
+    "semantic_hash": "4874e6be60bbd655abfa31bb912fb92f"
+  },
+  "neobrutalism-components/public/r/alert.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241887,
+    "ast_hash": "e7bf84e92b4f44c1ac30ebd6dab96050",
+    "semantic_hash": "e7bf84e92b4f44c1ac30ebd6dab96050"
+  },
+  "neobrutalism-components/public/r/avatar.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.12419,
+    "ast_hash": "0a34ff7bafaddceb760f825a96608622",
+    "semantic_hash": "0a34ff7bafaddceb760f825a96608622"
+  },
+  "neobrutalism-components/public/r/badge.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241913,
+    "ast_hash": "8ad951bd56033d2cf02d00d7e3a62fce",
+    "semantic_hash": "8ad951bd56033d2cf02d00d7e3a62fce"
+  },
+  "neobrutalism-components/public/r/breadcrumb.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241927,
+    "ast_hash": "da39c0c19c9cb0eb9c1bdc471dacadb0",
+    "semantic_hash": "da39c0c19c9cb0eb9c1bdc471dacadb0"
+  },
+  "neobrutalism-components/public/r/button.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241941,
+    "ast_hash": "3df820f7ba67952d2255baac181bad72",
+    "semantic_hash": "3df820f7ba67952d2255baac181bad72"
+  },
+  "neobrutalism-components/public/r/calendar.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241956,
+    "ast_hash": "71d2e4d635ea56ca0b836b1f4e4fdb12",
+    "semantic_hash": "71d2e4d635ea56ca0b836b1f4e4fdb12"
+  },
+  "neobrutalism-components/public/r/card.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124197,
+    "ast_hash": "84357c1ce5bddf3e9104af72ef07df66",
+    "semantic_hash": "84357c1ce5bddf3e9104af72ef07df66"
+  },
+  "neobrutalism-components/public/r/carousel.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1241987,
+    "ast_hash": "5ec8cb030f1f77efb2131c0f6bc9ea23",
+    "semantic_hash": "5ec8cb030f1f77efb2131c0f6bc9ea23"
+  },
+  "neobrutalism-components/public/r/chart.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242,
+    "ast_hash": "ea064a31f776a3326d983a8ddb1c5c37",
+    "semantic_hash": "ea064a31f776a3326d983a8ddb1c5c37"
+  },
+  "neobrutalism-components/public/r/checkbox.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242015,
+    "ast_hash": "90939cb9ce9996cc0ecf715bf67f8893",
+    "semantic_hash": "90939cb9ce9996cc0ecf715bf67f8893"
+  },
+  "neobrutalism-components/public/r/collapsible.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124203,
+    "ast_hash": "f6611d8f2bd3176c473836e3ef79bb3a",
+    "semantic_hash": "f6611d8f2bd3176c473836e3ef79bb3a"
+  },
+  "neobrutalism-components/public/r/command.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242054,
+    "ast_hash": "98631518a94219296302045ed7a621c9",
+    "semantic_hash": "98631518a94219296302045ed7a621c9"
+  },
+  "neobrutalism-components/public/r/context-menu.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242068,
+    "ast_hash": "59fdd425a8f8e16c9867b8f76fb510e8",
+    "semantic_hash": "59fdd425a8f8e16c9867b8f76fb510e8"
+  },
+  "neobrutalism-components/public/r/dialog.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242087,
+    "ast_hash": "3f32b03ca61613b4a794f1d796958ed0",
+    "semantic_hash": "3f32b03ca61613b4a794f1d796958ed0"
+  },
+  "neobrutalism-components/public/r/drawer.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.12421,
+    "ast_hash": "6dea13e4d21c2cc8d43ff0d2ca03412b",
+    "semantic_hash": "6dea13e4d21c2cc8d43ff0d2ca03412b"
+  },
+  "neobrutalism-components/public/r/dropdown-menu.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242118,
+    "ast_hash": "cf7d6acdfdf06d32854ddb692ea31cf5",
+    "semantic_hash": "cf7d6acdfdf06d32854ddb692ea31cf5"
+  },
+  "neobrutalism-components/public/r/form.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124213,
+    "ast_hash": "44dfd9744de37a3c3f39a8c2b4d400ea",
+    "semantic_hash": "44dfd9744de37a3c3f39a8c2b4d400ea"
+  },
+  "neobrutalism-components/public/r/hover-card.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242142,
+    "ast_hash": "a6e6883689e8e57e20aead27405f218a",
+    "semantic_hash": "a6e6883689e8e57e20aead27405f218a"
+  },
+  "neobrutalism-components/public/r/image-card.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242156,
+    "ast_hash": "3c72df39d2d0ecc58bdab67b088817f1",
+    "semantic_hash": "3c72df39d2d0ecc58bdab67b088817f1"
+  },
+  "neobrutalism-components/public/r/input-otp.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242173,
+    "ast_hash": "7e9b028c5269604a93c6b222c0995e82",
+    "semantic_hash": "7e9b028c5269604a93c6b222c0995e82"
+  },
+  "neobrutalism-components/public/r/input.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242187,
+    "ast_hash": "2a83a19c3286dd13866fdaf7db898259",
+    "semantic_hash": "2a83a19c3286dd13866fdaf7db898259"
+  },
+  "neobrutalism-components/public/r/label.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242204,
+    "ast_hash": "1e07318aba11e09df965976d42ca0b7b",
+    "semantic_hash": "1e07318aba11e09df965976d42ca0b7b"
+  },
+  "neobrutalism-components/public/r/marquee.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124222,
+    "ast_hash": "343e402ff714fdfa4230de8104dc28a8",
+    "semantic_hash": "343e402ff714fdfa4230de8104dc28a8"
+  },
+  "neobrutalism-components/public/r/menubar.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242235,
+    "ast_hash": "c78bc0df8a0ec3e9a6e785a2c0f78c49",
+    "semantic_hash": "c78bc0df8a0ec3e9a6e785a2c0f78c49"
+  },
+  "neobrutalism-components/public/r/navigation-menu.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242247,
+    "ast_hash": "c51fd4971c25d273026687327e5d7cbc",
+    "semantic_hash": "c51fd4971c25d273026687327e5d7cbc"
+  },
+  "neobrutalism-components/public/r/nbutton.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242266,
+    "ast_hash": "94a60bdc18ab3274b28fff3ee7cfbda5",
+    "semantic_hash": "94a60bdc18ab3274b28fff3ee7cfbda5"
+  },
+  "neobrutalism-components/public/r/ncard.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124228,
+    "ast_hash": "6e08abbd10df8aa81348e98ea6182790",
+    "semantic_hash": "6e08abbd10df8aa81348e98ea6182790"
+  },
+  "neobrutalism-components/public/r/ndialog.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242297,
+    "ast_hash": "bda936046ae4fa7c3d19fb867578be9a",
+    "semantic_hash": "bda936046ae4fa7c3d19fb867578be9a"
+  },
+  "neobrutalism-components/public/r/ninput.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242309,
+    "ast_hash": "f244c4706355ae51b4efb9fd342ad557",
+    "semantic_hash": "f244c4706355ae51b4efb9fd342ad557"
+  },
+  "neobrutalism-components/public/r/nlabel.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124233,
+    "ast_hash": "eaa768d6afe4fbd3180535761b6c2936",
+    "semantic_hash": "eaa768d6afe4fbd3180535761b6c2936"
+  },
+  "neobrutalism-components/public/r/nsheet.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242344,
+    "ast_hash": "0fdde856846fd15cda314d486ae334b2",
+    "semantic_hash": "0fdde856846fd15cda314d486ae334b2"
+  },
+  "neobrutalism-components/public/r/nskeleton.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124236,
+    "ast_hash": "e16eb2d9bb7d9828974d652f895997cd",
+    "semantic_hash": "e16eb2d9bb7d9828974d652f895997cd"
+  },
+  "neobrutalism-components/public/r/ntooltip.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242392,
+    "ast_hash": "ae47723d9bede03c9bc9c39f5b98dcb6",
+    "semantic_hash": "ae47723d9bede03c9bc9c39f5b98dcb6"
+  },
+  "neobrutalism-components/public/r/pagination.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242406,
+    "ast_hash": "53deeba37e20d71511788f5aa12d591e",
+    "semantic_hash": "53deeba37e20d71511788f5aa12d591e"
+  },
+  "neobrutalism-components/public/r/popover.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242418,
+    "ast_hash": "25c57f33801d6a28f9f4294bb545af8c",
+    "semantic_hash": "25c57f33801d6a28f9f4294bb545af8c"
+  },
+  "neobrutalism-components/public/r/progress.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242435,
+    "ast_hash": "792dcbfa70bfbbae025eed60ae0aac91",
+    "semantic_hash": "792dcbfa70bfbbae025eed60ae0aac91"
+  },
+  "neobrutalism-components/public/r/radio-group.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242447,
+    "ast_hash": "5b7af54aba614a2980c2f056f5ec3826",
+    "semantic_hash": "5b7af54aba614a2980c2f056f5ec3826"
+  },
+  "neobrutalism-components/public/r/resizable.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242464,
+    "ast_hash": "16e34f93ccec96867a874f91317b1d7d",
+    "semantic_hash": "16e34f93ccec96867a874f91317b1d7d"
+  },
+  "neobrutalism-components/public/r/s1.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124248,
+    "ast_hash": "e5c951488c60c4ded2c363c39bf99e36",
+    "semantic_hash": "e5c951488c60c4ded2c363c39bf99e36"
+  },
+  "neobrutalism-components/public/r/s10.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.12425,
+    "ast_hash": "8dce00d0e0e8f0c4b9c52f55e203821d",
+    "semantic_hash": "8dce00d0e0e8f0c4b9c52f55e203821d"
+  },
+  "neobrutalism-components/public/r/s11.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242514,
+    "ast_hash": "27ede1f3c7febb13d6659a1ce56978d7",
+    "semantic_hash": "27ede1f3c7febb13d6659a1ce56978d7"
+  },
+  "neobrutalism-components/public/r/s12.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242526,
+    "ast_hash": "e248dded8f3cacc8e3c9e2caded6dfaa",
+    "semantic_hash": "e248dded8f3cacc8e3c9e2caded6dfaa"
+  },
+  "neobrutalism-components/public/r/s13.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.1242542,
+    "ast_hash": "5216b0a181b74a939f663562e2d13cab",
+    "semantic_hash": "5216b0a181b74a939f663562e2d13cab"
+  },
+  "neobrutalism-components/public/r/s14.json": {
+    "mtime": 1787854386.7155917,
+    "seen": 1789640649.124256,
+    "ast_hash": "16e97c80ae52be426f65fa4c48963e90",
+    "semantic_hash": "16e97c80ae52be426f65fa4c48963e90"
+  },
+  "neobrutalism-components/public/r/s15.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242578,
+    "ast_hash": "1ae70f090ddc62d571263e1c258604d8",
+    "semantic_hash": "1ae70f090ddc62d571263e1c258604d8"
+  },
+  "neobrutalism-components/public/r/s16.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242592,
+    "ast_hash": "5519411879b22931dca5e93e896643a3",
+    "semantic_hash": "5519411879b22931dca5e93e896643a3"
+  },
+  "neobrutalism-components/public/r/s17.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124261,
+    "ast_hash": "3b38011b9a65fdc126bfbf08ece38be3",
+    "semantic_hash": "3b38011b9a65fdc126bfbf08ece38be3"
+  },
+  "neobrutalism-components/public/r/s18.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242626,
+    "ast_hash": "8bc791ae7f6e373b2822b5c40a787ca4",
+    "semantic_hash": "8bc791ae7f6e373b2822b5c40a787ca4"
+  },
+  "neobrutalism-components/public/r/s19.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242642,
+    "ast_hash": "c3878b5ded7cb75d3d40c0edd82b4dd0",
+    "semantic_hash": "c3878b5ded7cb75d3d40c0edd82b4dd0"
+  },
+  "neobrutalism-components/public/r/s2.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242654,
+    "ast_hash": "749fdee3c8eb438ffc8d7c71a05b83c5",
+    "semantic_hash": "749fdee3c8eb438ffc8d7c71a05b83c5"
+  },
+  "neobrutalism-components/public/r/s20.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242673,
+    "ast_hash": "b0f9d8d023ad87183adee738e5508d47",
+    "semantic_hash": "b0f9d8d023ad87183adee738e5508d47"
+  },
+  "neobrutalism-components/public/r/s21.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242685,
+    "ast_hash": "4f21cf876f0fb5d9142f291f3a6025e2",
+    "semantic_hash": "4f21cf876f0fb5d9142f291f3a6025e2"
+  },
+  "neobrutalism-components/public/r/s22.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242697,
+    "ast_hash": "a53ea57932193e2ef88500a3a231ed47",
+    "semantic_hash": "a53ea57932193e2ef88500a3a231ed47"
+  },
+  "neobrutalism-components/public/r/s23.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242714,
+    "ast_hash": "5b070aa6a6a8e5b0f7f2b04a3b61a5ca",
+    "semantic_hash": "5b070aa6a6a8e5b0f7f2b04a3b61a5ca"
+  },
+  "neobrutalism-components/public/r/s24.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242728,
+    "ast_hash": "3af8bfc66968fd824c28d4180919a440",
+    "semantic_hash": "3af8bfc66968fd824c28d4180919a440"
+  },
+  "neobrutalism-components/public/r/s25.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242745,
+    "ast_hash": "14f9c8a811e86bdf4c611a89a92bb7de",
+    "semantic_hash": "14f9c8a811e86bdf4c611a89a92bb7de"
+  },
+  "neobrutalism-components/public/r/s26.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242757,
+    "ast_hash": "372538582e0c4cf75c22c178e8d202ee",
+    "semantic_hash": "372538582e0c4cf75c22c178e8d202ee"
+  },
+  "neobrutalism-components/public/r/s27.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242774,
+    "ast_hash": "73025c6b07107eb4ddcde18dfeda1ff5",
+    "semantic_hash": "73025c6b07107eb4ddcde18dfeda1ff5"
+  },
+  "neobrutalism-components/public/r/s28.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242785,
+    "ast_hash": "ff166d58b0cbe83d002d5d5c9ef6ea1a",
+    "semantic_hash": "ff166d58b0cbe83d002d5d5c9ef6ea1a"
+  },
+  "neobrutalism-components/public/r/s29.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.12428,
+    "ast_hash": "4d4a08449953c127466c082b5f86e6e2",
+    "semantic_hash": "4d4a08449953c127466c082b5f86e6e2"
+  },
+  "neobrutalism-components/public/r/s3.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242814,
+    "ast_hash": "b1b552983f3fde1d39e644aff6e4b40e",
+    "semantic_hash": "b1b552983f3fde1d39e644aff6e4b40e"
+  },
+  "neobrutalism-components/public/r/s30.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242828,
+    "ast_hash": "04e053027add3952c2326eab14591cae",
+    "semantic_hash": "04e053027add3952c2326eab14591cae"
+  },
+  "neobrutalism-components/public/r/s31.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242843,
+    "ast_hash": "b4f86a7816bb8af42e8519b4ef464435",
+    "semantic_hash": "b4f86a7816bb8af42e8519b4ef464435"
+  },
+  "neobrutalism-components/public/r/s32.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242857,
+    "ast_hash": "8fe3d98a13641dcc0d8dad3fb069f728",
+    "semantic_hash": "8fe3d98a13641dcc0d8dad3fb069f728"
+  },
+  "neobrutalism-components/public/r/s33.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242876,
+    "ast_hash": "0081082c0af9ce34b6d3d453d88dc874",
+    "semantic_hash": "0081082c0af9ce34b6d3d453d88dc874"
+  },
+  "neobrutalism-components/public/r/s34.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124289,
+    "ast_hash": "a52850f8fd11059931b1b8970ad3f123",
+    "semantic_hash": "a52850f8fd11059931b1b8970ad3f123"
+  },
+  "neobrutalism-components/public/r/s35.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242902,
+    "ast_hash": "913d681802ed97a1f1980f4bdbe9f324",
+    "semantic_hash": "913d681802ed97a1f1980f4bdbe9f324"
+  },
+  "neobrutalism-components/public/r/s36.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124292,
+    "ast_hash": "847164fcd628803ea8592d40cfe15cda",
+    "semantic_hash": "847164fcd628803ea8592d40cfe15cda"
+  },
+  "neobrutalism-components/public/r/s37.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124293,
+    "ast_hash": "8518556381483e1f36a5f1749d48e156",
+    "semantic_hash": "8518556381483e1f36a5f1749d48e156"
+  },
+  "neobrutalism-components/public/r/s38.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124295,
+    "ast_hash": "751f3bdba11e147918ca5b0a48c134a5",
+    "semantic_hash": "751f3bdba11e147918ca5b0a48c134a5"
+  },
+  "neobrutalism-components/public/r/s39.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242964,
+    "ast_hash": "4f0883168ca01f20d5c8efaab8b03d32",
+    "semantic_hash": "4f0883168ca01f20d5c8efaab8b03d32"
+  },
+  "neobrutalism-components/public/r/s4.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124298,
+    "ast_hash": "073f327f4cf5bed51afb41a8f69c2451",
+    "semantic_hash": "073f327f4cf5bed51afb41a8f69c2451"
+  },
+  "neobrutalism-components/public/r/s40.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1242993,
+    "ast_hash": "5e91d72575cd7db4bd0b3c0279311f38",
+    "semantic_hash": "5e91d72575cd7db4bd0b3c0279311f38"
+  },
+  "neobrutalism-components/public/r/s5.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243005,
+    "ast_hash": "c7b9285104f5998acea07ea7acb995cb",
+    "semantic_hash": "c7b9285104f5998acea07ea7acb995cb"
+  },
+  "neobrutalism-components/public/r/s6.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124302,
+    "ast_hash": "bc883dcea65fef7d0245e01466de8845",
+    "semantic_hash": "bc883dcea65fef7d0245e01466de8845"
+  },
+  "neobrutalism-components/public/r/s7.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243045,
+    "ast_hash": "6905095fcf65a09324ad3e2e27d38486",
+    "semantic_hash": "6905095fcf65a09324ad3e2e27d38486"
+  },
+  "neobrutalism-components/public/r/s8.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243064,
+    "ast_hash": "26de99b1ce1d7ab47ea8c03e45cb710a",
+    "semantic_hash": "26de99b1ce1d7ab47ea8c03e45cb710a"
+  },
+  "neobrutalism-components/public/r/s9.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243079,
+    "ast_hash": "17b7e32e434f2ed64c6d92dc570f80dd",
+    "semantic_hash": "17b7e32e434f2ed64c6d92dc570f80dd"
+  },
+  "neobrutalism-components/public/r/scroll-area.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243095,
+    "ast_hash": "c12cf032ed9b3bfa31adee045bc1f550",
+    "semantic_hash": "c12cf032ed9b3bfa31adee045bc1f550"
+  },
+  "neobrutalism-components/public/r/select.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124311,
+    "ast_hash": "9bac5a8a7a6c5185ecc1449f422ae794",
+    "semantic_hash": "9bac5a8a7a6c5185ecc1449f422ae794"
+  },
+  "neobrutalism-components/public/r/sheet.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243126,
+    "ast_hash": "cfb8ed9aa9087d8dc8f57e80276f8108",
+    "semantic_hash": "cfb8ed9aa9087d8dc8f57e80276f8108"
+  },
+  "neobrutalism-components/public/r/sidebar.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243138,
+    "ast_hash": "73391907ce5a0c621ee0ca241afc54ca",
+    "semantic_hash": "73391907ce5a0c621ee0ca241afc54ca"
+  },
+  "neobrutalism-components/public/r/skeleton.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124315,
+    "ast_hash": "dc14e8b4af38feb24089a25ac7fd61d0",
+    "semantic_hash": "dc14e8b4af38feb24089a25ac7fd61d0"
+  },
+  "neobrutalism-components/public/r/slider.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.1243167,
+    "ast_hash": "c07948b048a97e156727cc36986fda4c",
+    "semantic_hash": "c07948b048a97e156727cc36986fda4c"
+  },
+  "neobrutalism-components/public/r/sonner.json": {
+    "mtime": 1787854386.7185884,
+    "seen": 1789640649.124318,
+    "ast_hash": "314f275de5e5b6610caa033979a19cb9",
+    "semantic_hash": "314f275de5e5b6610caa033979a19cb9"
+  },
+  "neobrutalism-components/public/r/styling/amber.json": {
+    "mtime": 1787854386.7204154,
+    "seen": 1789640649.1243196,
+    "ast_hash": "0bdcaddb16f2146789e860c8e0b99954",
+    "semantic_hash": "0bdcaddb16f2146789e860c8e0b99954"
+  },
+  "neobrutalism-components/public/r/styling/blue.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124321,
+    "ast_hash": "be609ff40c7e9f1eec1d62a93b2ba1f1",
+    "semantic_hash": "be609ff40c7e9f1eec1d62a93b2ba1f1"
+  },
+  "neobrutalism-components/public/r/styling/cyan.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243227,
+    "ast_hash": "22b7e5431b60964f5a8361c774a4abf2",
+    "semantic_hash": "22b7e5431b60964f5a8361c774a4abf2"
+  },
+  "neobrutalism-components/public/r/styling/emerald.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243238,
+    "ast_hash": "60fe575cefcb9e1a5d683516d7f3d445",
+    "semantic_hash": "60fe575cefcb9e1a5d683516d7f3d445"
+  },
+  "neobrutalism-components/public/r/styling/fuchsia.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243253,
+    "ast_hash": "c24efa37f2475f4178bbbadecac71490",
+    "semantic_hash": "c24efa37f2475f4178bbbadecac71490"
+  },
+  "neobrutalism-components/public/r/styling/green.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124327,
+    "ast_hash": "2b6c93b64d65d03ed95db4a8a67a74b4",
+    "semantic_hash": "2b6c93b64d65d03ed95db4a8a67a74b4"
+  },
+  "neobrutalism-components/public/r/styling/indigo.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243281,
+    "ast_hash": "242f82571c41e9df7ef6548832bdb970",
+    "semantic_hash": "242f82571c41e9df7ef6548832bdb970"
+  },
+  "neobrutalism-components/public/r/styling/lime.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243298,
+    "ast_hash": "c07568fb3c8d3de505047b1c63cfe7bf",
+    "semantic_hash": "c07568fb3c8d3de505047b1c63cfe7bf"
+  },
+  "neobrutalism-components/public/r/styling/orange.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124331,
+    "ast_hash": "00b43cc9ddf92b1aced76ee9bdc54e9a",
+    "semantic_hash": "00b43cc9ddf92b1aced76ee9bdc54e9a"
+  },
+  "neobrutalism-components/public/r/styling/pink.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243322,
+    "ast_hash": "32beb880b1681b9ec1f6dda2b16ddfa3",
+    "semantic_hash": "32beb880b1681b9ec1f6dda2b16ddfa3"
+  },
+  "neobrutalism-components/public/r/styling/purple.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124334,
+    "ast_hash": "3cb2a9cab543ff9c502a5ee3ccde84cd",
+    "semantic_hash": "3cb2a9cab543ff9c502a5ee3ccde84cd"
+  },
+  "neobrutalism-components/public/r/styling/red.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243353,
+    "ast_hash": "f4d73dc8e15041896d96d99cd649f54d",
+    "semantic_hash": "f4d73dc8e15041896d96d99cd649f54d"
+  },
+  "neobrutalism-components/public/r/styling/rose.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124337,
+    "ast_hash": "e6b4a40cb69c055e5cc317d055e7df5e",
+    "semantic_hash": "e6b4a40cb69c055e5cc317d055e7df5e"
+  },
+  "neobrutalism-components/public/r/styling/sky.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243382,
+    "ast_hash": "2e14b1482023ad4a76453f38e849bda9",
+    "semantic_hash": "2e14b1482023ad4a76453f38e849bda9"
+  },
+  "neobrutalism-components/public/r/styling/teal.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243393,
+    "ast_hash": "4eaa69c38f16501acb5f13ac9431df5a",
+    "semantic_hash": "4eaa69c38f16501acb5f13ac9431df5a"
+  },
+  "neobrutalism-components/public/r/styling/violet.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.124341,
+    "ast_hash": "2f280190103ca86c3ff2defa81f54bee",
+    "semantic_hash": "2f280190103ca86c3ff2defa81f54bee"
+  },
+  "neobrutalism-components/public/r/styling/yellow.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243427,
+    "ast_hash": "2138411aa71aed16adf2db7bd9c59a6b",
+    "semantic_hash": "2138411aa71aed16adf2db7bd9c59a6b"
+  },
+  "neobrutalism-components/public/r/switch.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243443,
+    "ast_hash": "7d27c53d2c410192fe89393e965b3584",
+    "semantic_hash": "7d27c53d2c410192fe89393e965b3584"
+  },
+  "neobrutalism-components/public/r/table.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243458,
+    "ast_hash": "c32330960404cace101115520fc33a43",
+    "semantic_hash": "c32330960404cace101115520fc33a43"
+  },
+  "neobrutalism-components/public/r/tabs.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243472,
+    "ast_hash": "97dddd14c3d479fefbd03bd2dab6ec3f",
+    "semantic_hash": "97dddd14c3d479fefbd03bd2dab6ec3f"
+  },
+  "neobrutalism-components/public/r/textarea.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243484,
+    "ast_hash": "26ee817870c00b813472d2902f2352ad",
+    "semantic_hash": "26ee817870c00b813472d2902f2352ad"
+  },
+  "neobrutalism-components/public/r/tooltip.json": {
+    "mtime": 1787854386.7239316,
+    "seen": 1789640649.1243503,
+    "ast_hash": "0c808ad4062b1bd6e00ff9aff528171f",
+    "semantic_hash": "0c808ad4062b1bd6e00ff9aff528171f"
+  },
+  "neobrutalism-components/registry.json": {
+    "mtime": 1787854386.7343333,
+    "seen": 1789640649.1243517,
+    "ast_hash": "df5ff772cff6c249b0f1bb4b6ae8f0e3",
+    "semantic_hash": "df5ff772cff6c249b0f1bb4b6ae8f0e3"
+  },
+  "neobrutalism-components/src/app/charts/examples.tsx": {
+    "mtime": 1787854386.7349696,
+    "seen": 1789640649.124353,
+    "ast_hash": "5f3548c15a01f22f47eadcee12a34468",
+    "semantic_hash": "5f3548c15a01f22f47eadcee12a34468"
+  },
+  "neobrutalism-components/src/app/charts/page.tsx": {
+    "mtime": 1787854386.7350962,
+    "seen": 1789640649.1243546,
+    "ast_hash": "7542d18b308a785bced2715fb7a2f55e",
+    "semantic_hash": "7542d18b308a785bced2715fb7a2f55e"
+  },
+  "neobrutalism-components/src/app/docs/[[...slug]]/page.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.1243558,
+    "ast_hash": "577719c46cb0c575a4cb2f2351a678d6",
+    "semantic_hash": "577719c46cb0c575a4cb2f2351a678d6"
+  },
+  "neobrutalism-components/src/app/docs/layout.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.1243575,
+    "ast_hash": "aaff000bb2842714acf1b8592d52774d",
+    "semantic_hash": "aaff000bb2842714acf1b8592d52774d"
+  },
+  "neobrutalism-components/src/app/layout.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.1243587,
+    "ast_hash": "3833cd40bf3d7d9d1d29426f700b3263",
+    "semantic_hash": "3833cd40bf3d7d9d1d29426f700b3263"
+  },
+  "neobrutalism-components/src/app/not-found.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.12436,
+    "ast_hash": "84f0a4563a9c148a579163e0843e52ff",
+    "semantic_hash": "84f0a4563a9c148a579163e0843e52ff"
+  },
+  "neobrutalism-components/src/app/page.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.1243618,
+    "ast_hash": "861ebfbe11a2ef7438a0ca1ccd7a3626",
+    "semantic_hash": "861ebfbe11a2ef7438a0ca1ccd7a3626"
+  },
+  "neobrutalism-components/src/app/showcase/page.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.124363,
+    "ast_hash": "77bac24c9ab5c24fb55d613aa9c32888",
+    "semantic_hash": "77bac24c9ab5c24fb55d613aa9c32888"
+  },
+  "neobrutalism-components/src/app/sitemap.ts": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.1243644,
+    "ast_hash": "db3c354f39053fdaed780550eb31b50c",
+    "semantic_hash": "db3c354f39053fdaed780550eb31b50c"
+  },
+  "neobrutalism-components/src/app/stars/copy-btn.tsx": {
+    "mtime": 1787854386.7351782,
+    "seen": 1789640649.124366,
+    "ast_hash": "286d482be9f3e72b2030f8ef58d4b58f",
+    "semantic_hash": "286d482be9f3e72b2030f8ef58d4b58f"
+  },
+  "neobrutalism-components/src/app/stars/page.tsx": {
+    "mtime": 1787854386.739486,
+    "seen": 1789640649.1243675,
+    "ast_hash": "43287b1c07e5ec9aaffbb1e70ccf792b",
+    "semantic_hash": "43287b1c07e5ec9aaffbb1e70ccf792b"
+  },
+  "neobrutalism-components/src/app/stars/shadcn-btn.tsx": {
+    "mtime": 1787854386.739486,
+    "seen": 1789640649.124369,
+    "ast_hash": "5ecc37895817d762ddd40577655ebd6d",
+    "semantic_hash": "5ecc37895817d762ddd40577655ebd6d"
+  },
+  "neobrutalism-components/src/app/stars/stars-grid.tsx": {
+    "mtime": 1787854386.739486,
+    "seen": 1789640649.12437,
+    "ast_hash": "e1bf7d2bd7c2eea3be76847490b8dd04",
+    "semantic_hash": "e1bf7d2bd7c2eea3be76847490b8dd04"
+  },
+  "neobrutalism-components/src/app/styling/demos/accordion.tsx": {
+    "mtime": 1787854386.7399766,
+    "seen": 1789640649.1243718,
+    "ast_hash": "6879cc26a193493a4d1c267b29ce9aad",
+    "semantic_hash": "6879cc26a193493a4d1c267b29ce9aad"
+  },
+  "neobrutalism-components/src/app/styling/demos/calendar.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.124373,
+    "ast_hash": "eb3b0ba32f98d5cf4c162658aaf46f9f",
+    "semantic_hash": "eb3b0ba32f98d5cf4c162658aaf46f9f"
+  },
+  "neobrutalism-components/src/app/styling/demos/card-2.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243744,
+    "ast_hash": "b61ab2469763042ef760a570aae9a52b",
+    "semantic_hash": "b61ab2469763042ef760a570aae9a52b"
+  },
+  "neobrutalism-components/src/app/styling/demos/card-3.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243756,
+    "ast_hash": "05ffe70d42fbe6036fd4b268956a3daa",
+    "semantic_hash": "05ffe70d42fbe6036fd4b268956a3daa"
+  },
+  "neobrutalism-components/src/app/styling/demos/carousel.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.124377,
+    "ast_hash": "87fbb2f6c137e765a5e63656453d4a20",
+    "semantic_hash": "87fbb2f6c137e765a5e63656453d4a20"
+  },
+  "neobrutalism-components/src/app/styling/demos/collapsible.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243787,
+    "ast_hash": "866938dc463b1d7d228ceb575f7c02da",
+    "semantic_hash": "866938dc463b1d7d228ceb575f7c02da"
+  },
+  "neobrutalism-components/src/app/styling/demos/command.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243799,
+    "ast_hash": "e20e3ceb2463beb70291fb1d67f45914",
+    "semantic_hash": "e20e3ceb2463beb70291fb1d67f45914"
+  },
+  "neobrutalism-components/src/app/styling/demos/image-card.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.124381,
+    "ast_hash": "c08b73339f9dd64c780f5df90c067767",
+    "semantic_hash": "c08b73339f9dd64c780f5df90c067767"
+  },
+  "neobrutalism-components/src/app/styling/demos/resizable.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243825,
+    "ast_hash": "f40c27c54a9fb57ee75991e89f6be4ff",
+    "semantic_hash": "f40c27c54a9fb57ee75991e89f6be4ff"
+  },
+  "neobrutalism-components/src/app/styling/demos/scroll-area.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.124384,
+    "ast_hash": "a639d6fbf0879340fc0fad79d4b71267",
+    "semantic_hash": "a639d6fbf0879340fc0fad79d4b71267"
+  },
+  "neobrutalism-components/src/app/styling/example-components.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243854,
+    "ast_hash": "86fa88ccbe79fdca77c04e78c2c4f614",
+    "semantic_hash": "86fa88ccbe79fdca77c04e78c2c4f614"
+  },
+  "neobrutalism-components/src/app/styling/page.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.1243868,
+    "ast_hash": "61b8d743104740139fd54971926befb4",
+    "semantic_hash": "61b8d743104740139fd54971926befb4"
+  },
+  "neobrutalism-components/src/app/styling/styling.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.124388,
+    "ast_hash": "ec219bc48e7008cedebc5dd4d6ed2625",
+    "semantic_hash": "ec219bc48e7008cedebc5dd4d6ed2625"
+  },
+  "neobrutalism-components/src/app/templates/page.tsx": {
+    "mtime": 1787854386.740339,
+    "seen": 1789640649.12439,
+    "ast_hash": "10c06dbdb84d302679c314e8cad83dea",
+    "semantic_hash": "10c06dbdb84d302679c314e8cad83dea"
+  },
+  "neobrutalism-components/src/components/app/component-preview.tsx": {
+    "mtime": 1787854386.7424455,
+    "seen": 1789640649.124391,
+    "ast_hash": "c1d1ba632e16f1ed97c127bbec2d7a2d",
+    "semantic_hash": "c1d1ba632e16f1ed97c127bbec2d7a2d"
+  },
+  "neobrutalism-components/src/components/app/copy-button.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1243925,
+    "ast_hash": "2e9556ab0af829a8f0bcecc362c69419",
+    "semantic_hash": "2e9556ab0af829a8f0bcecc362c69419"
+  },
+  "neobrutalism-components/src/components/app/hero-components.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1243937,
+    "ast_hash": "d30a0201995a577c4e2018306bf0b525",
+    "semantic_hash": "d30a0201995a577c4e2018306bf0b525"
+  },
+  "neobrutalism-components/src/components/app/mdx-components.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1243954,
+    "ast_hash": "bd0daa57e1b084f5a201df44168b0fdb",
+    "semantic_hash": "bd0daa57e1b084f5a201df44168b0fdb"
+  },
+  "neobrutalism-components/src/components/app/navbar.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1243966,
+    "ast_hash": "f9a8439ff85958b32940df41051ca01a",
+    "semantic_hash": "f9a8439ff85958b32940df41051ca01a"
+  },
+  "neobrutalism-components/src/components/app/page.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.124398,
+    "ast_hash": "4d19867a91dfd575a1cdb1b6dd24212c",
+    "semantic_hash": "4d19867a91dfd575a1cdb1b6dd24212c"
+  },
+  "neobrutalism-components/src/components/app/pagination.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1243997,
+    "ast_hash": "7f6af3f5fab99b5e0363788e495bf2d2",
+    "semantic_hash": "7f6af3f5fab99b5e0363788e495bf2d2"
+  },
+  "neobrutalism-components/src/components/app/pre.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.124401,
+    "ast_hash": "acf7f858aa06e4dc05bf76b8dd9d2009",
+    "semantic_hash": "acf7f858aa06e4dc05bf76b8dd9d2009"
+  },
+  "neobrutalism-components/src/components/app/scroll-to-top.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244025,
+    "ast_hash": "4e5f5c2b5f51eecd8ee3af06ff70d293",
+    "semantic_hash": "4e5f5c2b5f51eecd8ee3af06ff70d293"
+  },
+  "neobrutalism-components/src/components/app/search.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244037,
+    "ast_hash": "827a28d57f57026a2ae00f95d39c5a8c",
+    "semantic_hash": "827a28d57f57026a2ae00f95d39c5a8c"
+  },
+  "neobrutalism-components/src/components/app/set-styling-pref.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244051,
+    "ast_hash": "cade2cde62f62c0878202c3dbf1276ec",
+    "semantic_hash": "cade2cde62f62c0878202c3dbf1276ec"
+  },
+  "neobrutalism-components/src/components/app/shadcn-cli-command.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244066,
+    "ast_hash": "ce99eafed29398baf7af278dadb6559d",
+    "semantic_hash": "ce99eafed29398baf7af278dadb6559d"
+  },
+  "neobrutalism-components/src/components/app/showcase-container.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.124408,
+    "ast_hash": "a542826aa75f3ce796e75368a6b65ef7",
+    "semantic_hash": "a542826aa75f3ce796e75368a6b65ef7"
+  },
+  "neobrutalism-components/src/components/app/sidebar.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244097,
+    "ast_hash": "90fbb547aefbef941ddddeb7e79c4a5a",
+    "semantic_hash": "90fbb547aefbef941ddddeb7e79c4a5a"
+  },
+  "neobrutalism-components/src/components/app/styling-customizer.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244113,
+    "ast_hash": "89fe9dd213fe8d75183bfada6c5456b7",
+    "semantic_hash": "89fe9dd213fe8d75183bfada6c5456b7"
+  },
+  "neobrutalism-components/src/components/app/theme-provider.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244133,
+    "ast_hash": "8c848d84725b26d5b68a1145907deab9",
+    "semantic_hash": "8c848d84725b26d5b68a1145907deab9"
+  },
+  "neobrutalism-components/src/components/app/theme-switcher.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244144,
+    "ast_hash": "029f19fbb67dd7dc9e95d0c325037654",
+    "semantic_hash": "029f19fbb67dd7dc9e95d0c325037654"
+  },
+  "neobrutalism-components/src/components/app/toc.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244156,
+    "ast_hash": "8ff58fde39799eba02ccb56c20812cc5",
+    "semantic_hash": "8ff58fde39799eba02ccb56c20812cc5"
+  },
+  "neobrutalism-components/src/components/stars/s1.tsx": {
+    "mtime": 1787854386.742721,
+    "seen": 1789640649.1244168,
+    "ast_hash": "aad116d0c96dc01c6e53935550ec263b",
+    "semantic_hash": "aad116d0c96dc01c6e53935550ec263b"
+  },
+  "neobrutalism-components/src/components/stars/s10.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244183,
+    "ast_hash": "386fc70f8287af87fd0ca4bce1caf1f7",
+    "semantic_hash": "386fc70f8287af87fd0ca4bce1caf1f7"
+  },
+  "neobrutalism-components/src/components/stars/s11.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244197,
+    "ast_hash": "68a0141dc36d881e13e35a6dd4f3f708",
+    "semantic_hash": "68a0141dc36d881e13e35a6dd4f3f708"
+  },
+  "neobrutalism-components/src/components/stars/s12.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.124421,
+    "ast_hash": "1c66be802102b4372cd49c3d0bd8b03d",
+    "semantic_hash": "1c66be802102b4372cd49c3d0bd8b03d"
+  },
+  "neobrutalism-components/src/components/stars/s13.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244223,
+    "ast_hash": "8a81ca677b3f32f8b29756d02cfb7725",
+    "semantic_hash": "8a81ca677b3f32f8b29756d02cfb7725"
+  },
+  "neobrutalism-components/src/components/stars/s14.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244237,
+    "ast_hash": "197908e79c2f6a1892b6f08487ad4286",
+    "semantic_hash": "197908e79c2f6a1892b6f08487ad4286"
+  },
+  "neobrutalism-components/src/components/stars/s15.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244252,
+    "ast_hash": "7123fc227ea92a6c0c8d54cf24a140a6",
+    "semantic_hash": "7123fc227ea92a6c0c8d54cf24a140a6"
+  },
+  "neobrutalism-components/src/components/stars/s16.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244287,
+    "ast_hash": "568cd56c1f49220cd9786df1a18cdfdc",
+    "semantic_hash": "568cd56c1f49220cd9786df1a18cdfdc"
+  },
+  "neobrutalism-components/src/components/stars/s17.tsx": {
+    "mtime": 1787854386.7474082,
+    "seen": 1789640649.1244302,
+    "ast_hash": "6206458c7b31e8285a65da49a992a007",
+    "semantic_hash": "6206458c7b31e8285a65da49a992a007"
+  },
+  "neobrutalism-components/src/components/stars/s18.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244314,
+    "ast_hash": "5d3233fa966f220a0b75ecbc53206597",
+    "semantic_hash": "5d3233fa966f220a0b75ecbc53206597"
+  },
+  "neobrutalism-components/src/components/stars/s19.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244326,
+    "ast_hash": "fa81c7e3ace8c6dfa603ab3fe89d7cb1",
+    "semantic_hash": "fa81c7e3ace8c6dfa603ab3fe89d7cb1"
+  },
+  "neobrutalism-components/src/components/stars/s2.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244342,
+    "ast_hash": "94d05a2e3450bf1826835d7d65dd1bc4",
+    "semantic_hash": "94d05a2e3450bf1826835d7d65dd1bc4"
+  },
+  "neobrutalism-components/src/components/stars/s20.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.124436,
+    "ast_hash": "646018fd266f8b7f1411792443391b28",
+    "semantic_hash": "646018fd266f8b7f1411792443391b28"
+  },
+  "neobrutalism-components/src/components/stars/s21.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244373,
+    "ast_hash": "d11ac2a810f38379b628d6e44502d0c0",
+    "semantic_hash": "d11ac2a810f38379b628d6e44502d0c0"
+  },
+  "neobrutalism-components/src/components/stars/s22.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244385,
+    "ast_hash": "8714c8e9f8f9cf46d2de0fb9b98135d8",
+    "semantic_hash": "8714c8e9f8f9cf46d2de0fb9b98135d8"
+  },
+  "neobrutalism-components/src/components/stars/s23.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244397,
+    "ast_hash": "d1ab92eb8601cd79ff75e7846ed33ee0",
+    "semantic_hash": "d1ab92eb8601cd79ff75e7846ed33ee0"
+  },
+  "neobrutalism-components/src/components/stars/s24.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244411,
+    "ast_hash": "3ee0e84de796b9a4ae2ea1353f47abc0",
+    "semantic_hash": "3ee0e84de796b9a4ae2ea1353f47abc0"
+  },
+  "neobrutalism-components/src/components/stars/s25.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244428,
+    "ast_hash": "265b2e293b7f9106ff4a6a870619f863",
+    "semantic_hash": "265b2e293b7f9106ff4a6a870619f863"
+  },
+  "neobrutalism-components/src/components/stars/s26.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244447,
+    "ast_hash": "19b499121cfcc5140c551b090e04ae36",
+    "semantic_hash": "19b499121cfcc5140c551b090e04ae36"
+  },
+  "neobrutalism-components/src/components/stars/s27.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.124446,
+    "ast_hash": "73f05b9d272710f15bfb294d27b71570",
+    "semantic_hash": "73f05b9d272710f15bfb294d27b71570"
+  },
+  "neobrutalism-components/src/components/stars/s28.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244476,
+    "ast_hash": "62dab153eedecf03b081703c9583d1fd",
+    "semantic_hash": "62dab153eedecf03b081703c9583d1fd"
+  },
+  "neobrutalism-components/src/components/stars/s29.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244488,
+    "ast_hash": "e503ac25389a8bc6f1ce3de8c03a9b0f",
+    "semantic_hash": "e503ac25389a8bc6f1ce3de8c03a9b0f"
+  },
+  "neobrutalism-components/src/components/stars/s3.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.12445,
+    "ast_hash": "e4d8ef2b752aad11db95c1d75869ed70",
+    "semantic_hash": "e4d8ef2b752aad11db95c1d75869ed70"
+  },
+  "neobrutalism-components/src/components/stars/s30.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244514,
+    "ast_hash": "2d60678dc62d2c718fa6ab5a6f433e18",
+    "semantic_hash": "2d60678dc62d2c718fa6ab5a6f433e18"
+  },
+  "neobrutalism-components/src/components/stars/s31.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.124453,
+    "ast_hash": "25395d32bac4bab74bd8b54feccf9f5c",
+    "semantic_hash": "25395d32bac4bab74bd8b54feccf9f5c"
+  },
+  "neobrutalism-components/src/components/stars/s32.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244545,
+    "ast_hash": "ffd90182666eed8a9100fb3e159150b5",
+    "semantic_hash": "ffd90182666eed8a9100fb3e159150b5"
+  },
+  "neobrutalism-components/src/components/stars/s33.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244562,
+    "ast_hash": "6dc009a07af3e572223a90a114105950",
+    "semantic_hash": "6dc009a07af3e572223a90a114105950"
+  },
+  "neobrutalism-components/src/components/stars/s34.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244574,
+    "ast_hash": "e236d4b19d2d2af3eb29fb43530f4254",
+    "semantic_hash": "e236d4b19d2d2af3eb29fb43530f4254"
+  },
+  "neobrutalism-components/src/components/stars/s35.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244593,
+    "ast_hash": "376c9a65d3195570f0656e296060f9f5",
+    "semantic_hash": "376c9a65d3195570f0656e296060f9f5"
+  },
+  "neobrutalism-components/src/components/stars/s36.tsx": {
+    "mtime": 1787854386.7484155,
+    "seen": 1789640649.1244605,
+    "ast_hash": "933177350bdf1386c2b6b837407cd158",
+    "semantic_hash": "933177350bdf1386c2b6b837407cd158"
+  },
+  "neobrutalism-components/src/components/stars/s37.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.124462,
+    "ast_hash": "6a2472bdaaff7bdf758ad367c2d2e775",
+    "semantic_hash": "6a2472bdaaff7bdf758ad367c2d2e775"
+  },
+  "neobrutalism-components/src/components/stars/s38.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244633,
+    "ast_hash": "8eca514aba4f2085418a01bfc8311d5b",
+    "semantic_hash": "8eca514aba4f2085418a01bfc8311d5b"
+  },
+  "neobrutalism-components/src/components/stars/s39.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.124465,
+    "ast_hash": "f622ece5b8bf9240ad8da41186038b94",
+    "semantic_hash": "f622ece5b8bf9240ad8da41186038b94"
+  },
+  "neobrutalism-components/src/components/stars/s4.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244664,
+    "ast_hash": "39d7e37b7dc2685822d71d2e81d35c3d",
+    "semantic_hash": "39d7e37b7dc2685822d71d2e81d35c3d"
+  },
+  "neobrutalism-components/src/components/stars/s40.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244683,
+    "ast_hash": "6c5556f81834b6b83b3f3efadde7aa57",
+    "semantic_hash": "6c5556f81834b6b83b3f3efadde7aa57"
+  },
+  "neobrutalism-components/src/components/stars/s5.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244698,
+    "ast_hash": "1306c5fcc6b86c4d104e19a0b3ae8f0b",
+    "semantic_hash": "1306c5fcc6b86c4d104e19a0b3ae8f0b"
+  },
+  "neobrutalism-components/src/components/stars/s6.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244712,
+    "ast_hash": "d8237071e4913ef67a55e44e015e8867",
+    "semantic_hash": "d8237071e4913ef67a55e44e015e8867"
+  },
+  "neobrutalism-components/src/components/stars/s7.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244729,
+    "ast_hash": "257068eff8c52638b3e3bf3a76f9a721",
+    "semantic_hash": "257068eff8c52638b3e3bf3a76f9a721"
+  },
+  "neobrutalism-components/src/components/stars/s8.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244743,
+    "ast_hash": "67f5b8cfc9c3938f0c2c8c8dfd7c47a6",
+    "semantic_hash": "67f5b8cfc9c3938f0c2c8c8dfd7c47a6"
+  },
+  "neobrutalism-components/src/components/stars/s9.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244762,
+    "ast_hash": "22eb64a0793e846cfd6acf12b24064e4",
+    "semantic_hash": "22eb64a0793e846cfd6acf12b24064e4"
+  },
+  "neobrutalism-components/src/components/ui/accordion.tsx": {
+    "mtime": 1787854386.756546,
+    "seen": 1789640649.1244776,
+    "ast_hash": "493af941faaba463334ff6c836800ebc",
+    "semantic_hash": "493af941faaba463334ff6c836800ebc"
+  },
+  "neobrutalism-components/src/components/ui/alert-dialog.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244788,
+    "ast_hash": "5a1ddc63b8c4b1311a841fb85e792a6e",
+    "semantic_hash": "5a1ddc63b8c4b1311a841fb85e792a6e"
+  },
+  "neobrutalism-components/src/components/ui/alert.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244802,
+    "ast_hash": "4918c7092b7e0fb2ee150dea90548609",
+    "semantic_hash": "4918c7092b7e0fb2ee150dea90548609"
+  },
+  "neobrutalism-components/src/components/ui/avatar.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244817,
+    "ast_hash": "0885aa896a759ea209282afdec721f07",
+    "semantic_hash": "0885aa896a759ea209282afdec721f07"
+  },
+  "neobrutalism-components/src/components/ui/badge.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244829,
+    "ast_hash": "4125da8c4199423c7ce666c5d8c125d1",
+    "semantic_hash": "4125da8c4199423c7ce666c5d8c125d1"
+  },
+  "neobrutalism-components/src/components/ui/breadcrumb.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244848,
+    "ast_hash": "6643a24b95de0672aba5a13f72aca85b",
+    "semantic_hash": "6643a24b95de0672aba5a13f72aca85b"
+  },
+  "neobrutalism-components/src/components/ui/button.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244862,
+    "ast_hash": "3bfaaf822bcca252eb145a9c382e6606",
+    "semantic_hash": "3bfaaf822bcca252eb145a9c382e6606"
+  },
+  "neobrutalism-components/src/components/ui/calendar.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244874,
+    "ast_hash": "4503c927907b938caf74aba4bc8ba3d8",
+    "semantic_hash": "4503c927907b938caf74aba4bc8ba3d8"
+  },
+  "neobrutalism-components/src/components/ui/card.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124489,
+    "ast_hash": "048d9eeec83c49a46766efd0c8e683bc",
+    "semantic_hash": "048d9eeec83c49a46766efd0c8e683bc"
+  },
+  "neobrutalism-components/src/components/ui/carousel.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244905,
+    "ast_hash": "f1cf80a182fb870fc9d32d7ac9079114",
+    "semantic_hash": "f1cf80a182fb870fc9d32d7ac9079114"
+  },
+  "neobrutalism-components/src/components/ui/chart.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244917,
+    "ast_hash": "de26e80bd2cca9fb6c24605fb8252639",
+    "semantic_hash": "de26e80bd2cca9fb6c24605fb8252639"
+  },
+  "neobrutalism-components/src/components/ui/checkbox.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244936,
+    "ast_hash": "de74258729d893a29edd66012555c854",
+    "semantic_hash": "de74258729d893a29edd66012555c854"
+  },
+  "neobrutalism-components/src/components/ui/collapsible.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124495,
+    "ast_hash": "24187a689cc5762c939d41453f2c7566",
+    "semantic_hash": "24187a689cc5762c939d41453f2c7566"
+  },
+  "neobrutalism-components/src/components/ui/combobox.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244967,
+    "ast_hash": "c210e96673b640bf103b27ad5411b5e2",
+    "semantic_hash": "c210e96673b640bf103b27ad5411b5e2"
+  },
+  "neobrutalism-components/src/components/ui/command.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124498,
+    "ast_hash": "07388e568936cc919633adfb9f44a9e6",
+    "semantic_hash": "07388e568936cc919633adfb9f44a9e6"
+  },
+  "neobrutalism-components/src/components/ui/context-menu.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1244998,
+    "ast_hash": "2beac7abd55c561567826aaaf74cc70a",
+    "semantic_hash": "2beac7abd55c561567826aaaf74cc70a"
+  },
+  "neobrutalism-components/src/components/ui/data-table.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124501,
+    "ast_hash": "bff9df5d7fc3fe6da42f17dde3d269b3",
+    "semantic_hash": "bff9df5d7fc3fe6da42f17dde3d269b3"
+  },
+  "neobrutalism-components/src/components/ui/dialog.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245024,
+    "ast_hash": "4b662556db763043451b182f7c825517",
+    "semantic_hash": "4b662556db763043451b182f7c825517"
+  },
+  "neobrutalism-components/src/components/ui/drawer.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245039,
+    "ast_hash": "5522a0c02b0dd79c19c21fe032242474",
+    "semantic_hash": "5522a0c02b0dd79c19c21fe032242474"
+  },
+  "neobrutalism-components/src/components/ui/dropdown-menu.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245053,
+    "ast_hash": "0fd72c622f1d3797525a0a98ce13c7a9",
+    "semantic_hash": "0fd72c622f1d3797525a0a98ce13c7a9"
+  },
+  "neobrutalism-components/src/components/ui/form.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124507,
+    "ast_hash": "59bce18e1e9d925a4f3be6879879c25e",
+    "semantic_hash": "59bce18e1e9d925a4f3be6879879c25e"
+  },
+  "neobrutalism-components/src/components/ui/hover-card.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245081,
+    "ast_hash": "1cb41df962706b0f44a346c01d85b4fe",
+    "semantic_hash": "1cb41df962706b0f44a346c01d85b4fe"
+  },
+  "neobrutalism-components/src/components/ui/image-card.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245093,
+    "ast_hash": "fd9be891e0afbe6f2f08f41950909c6d",
+    "semantic_hash": "fd9be891e0afbe6f2f08f41950909c6d"
+  },
+  "neobrutalism-components/src/components/ui/input-otp.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245108,
+    "ast_hash": "a75c224eef5c0c869f50abe128ae20b2",
+    "semantic_hash": "a75c224eef5c0c869f50abe128ae20b2"
+  },
+  "neobrutalism-components/src/components/ui/input.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245122,
+    "ast_hash": "65d85019f1c8f080e5258b217db2705a",
+    "semantic_hash": "65d85019f1c8f080e5258b217db2705a"
+  },
+  "neobrutalism-components/src/components/ui/label.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245136,
+    "ast_hash": "521e975a3edb8cffb336b17e4e6f9d58",
+    "semantic_hash": "521e975a3edb8cffb336b17e4e6f9d58"
+  },
+  "neobrutalism-components/src/components/ui/marquee.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245153,
+    "ast_hash": "7959e82c22fab3a6ae61fb71fc32294c",
+    "semantic_hash": "7959e82c22fab3a6ae61fb71fc32294c"
+  },
+  "neobrutalism-components/src/components/ui/menubar.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124517,
+    "ast_hash": "501a3bfed95f01214033e4d590895d5a",
+    "semantic_hash": "501a3bfed95f01214033e4d590895d5a"
+  },
+  "neobrutalism-components/src/components/ui/navigation-menu.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245184,
+    "ast_hash": "0edf18175fa2622bf4a11ddb7a1bab23",
+    "semantic_hash": "0edf18175fa2622bf4a11ddb7a1bab23"
+  },
+  "neobrutalism-components/src/components/ui/pagination.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245203,
+    "ast_hash": "2e590436018e56d1e4dc5075e0de7580",
+    "semantic_hash": "2e590436018e56d1e4dc5075e0de7580"
+  },
+  "neobrutalism-components/src/components/ui/popover.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245215,
+    "ast_hash": "f065dfb45f5c4cbd8ff2b9a503bd1ee5",
+    "semantic_hash": "f065dfb45f5c4cbd8ff2b9a503bd1ee5"
+  },
+  "neobrutalism-components/src/components/ui/progress.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124523,
+    "ast_hash": "654c04f33b77f3ad7b7402c8ac56aa50",
+    "semantic_hash": "654c04f33b77f3ad7b7402c8ac56aa50"
+  },
+  "neobrutalism-components/src/components/ui/radio-group.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245248,
+    "ast_hash": "815089aa67f1a1f55ffa84c9c2da4ad8",
+    "semantic_hash": "815089aa67f1a1f55ffa84c9c2da4ad8"
+  },
+  "neobrutalism-components/src/components/ui/resizable.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124526,
+    "ast_hash": "e595229d3f169996b63a69c031bb6792",
+    "semantic_hash": "e595229d3f169996b63a69c031bb6792"
+  },
+  "neobrutalism-components/src/components/ui/scroll-area.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245277,
+    "ast_hash": "0a4fa2f19f54691ababac21ecf23f7f1",
+    "semantic_hash": "0a4fa2f19f54691ababac21ecf23f7f1"
+  },
+  "neobrutalism-components/src/components/ui/select.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245291,
+    "ast_hash": "4efe947c4cab824932dd229670c95624",
+    "semantic_hash": "4efe947c4cab824932dd229670c95624"
+  },
+  "neobrutalism-components/src/components/ui/sheet.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124531,
+    "ast_hash": "8c28c195d77f5b6c23b243e62aa98b9d",
+    "semantic_hash": "8c28c195d77f5b6c23b243e62aa98b9d"
+  },
+  "neobrutalism-components/src/components/ui/sidebar.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245325,
+    "ast_hash": "96cd9dcb71002461705275621975d4c5",
+    "semantic_hash": "96cd9dcb71002461705275621975d4c5"
+  },
+  "neobrutalism-components/src/components/ui/skeleton.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245341,
+    "ast_hash": "ca726dab4e53d9b6b5efed8ca2ee3a9b",
+    "semantic_hash": "ca726dab4e53d9b6b5efed8ca2ee3a9b"
+  },
+  "neobrutalism-components/src/components/ui/slider.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245353,
+    "ast_hash": "ac8163b9a47068f733f02782cd84170d",
+    "semantic_hash": "ac8163b9a47068f733f02782cd84170d"
+  },
+  "neobrutalism-components/src/components/ui/sonner.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245365,
+    "ast_hash": "544fe76e89f7513f32fd86e2e6626670",
+    "semantic_hash": "544fe76e89f7513f32fd86e2e6626670"
+  },
+  "neobrutalism-components/src/components/ui/switch.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245382,
+    "ast_hash": "4dbb76d0c81f8a4f8629ef8830981b5b",
+    "semantic_hash": "4dbb76d0c81f8a4f8629ef8830981b5b"
+  },
+  "neobrutalism-components/src/components/ui/table.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245396,
+    "ast_hash": "4b3326a126dbf2cfd2d6ae7b58092c56",
+    "semantic_hash": "4b3326a126dbf2cfd2d6ae7b58092c56"
+  },
+  "neobrutalism-components/src/components/ui/tabs.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124541,
+    "ast_hash": "548ba3de3f755c567cd48186ada7125c",
+    "semantic_hash": "548ba3de3f755c567cd48186ada7125c"
+  },
+  "neobrutalism-components/src/components/ui/textarea.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245425,
+    "ast_hash": "4680d9651c6774b959cd0315a29f33f3",
+    "semantic_hash": "4680d9651c6774b959cd0315a29f33f3"
+  },
+  "neobrutalism-components/src/components/ui/tooltip.tsx": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.1245437,
+    "ast_hash": "ab0f74a27f03350021ef30a31d16ea66",
+    "semantic_hash": "ab0f74a27f03350021ef30a31d16ea66"
+  },
+  "neobrutalism-components/src/data/charts.ts": {
+    "mtime": 1787854386.761415,
+    "seen": 1789640649.124545,
+    "ast_hash": "3e999aa41daa5f2f0d49745beb2e1da6",
+    "semantic_hash": "3e999aa41daa5f2f0d49745beb2e1da6"
+  },
+  "neobrutalism-components/src/data/colors.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245463,
+    "ast_hash": "46ad457fa671ac932571733a85f56637",
+    "semantic_hash": "46ad457fa671ac932571733a85f56637"
+  },
+  "neobrutalism-components/src/data/components.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245475,
+    "ast_hash": "b99c93f56ff6d4b22b5640319d5d26b4",
+    "semantic_hash": "b99c93f56ff6d4b22b5640319d5d26b4"
+  },
+  "neobrutalism-components/src/data/registry.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245494,
+    "ast_hash": "7ded5ceecbd693e355187f72654e239b",
+    "semantic_hash": "7ded5ceecbd693e355187f72654e239b"
+  },
+  "neobrutalism-components/src/data/reviews.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245508,
+    "ast_hash": "3d186482930ca7bd9d3f8ee1c385c7dc",
+    "semantic_hash": "3d186482930ca7bd9d3f8ee1c385c7dc"
+  },
+  "neobrutalism-components/src/data/showcase.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245522,
+    "ast_hash": "cb7ffa56bd10d6b916bf10f3ad4c8de8",
+    "semantic_hash": "cb7ffa56bd10d6b916bf10f3ad4c8de8"
+  },
+  "neobrutalism-components/src/data/sidebar-links.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.124554,
+    "ast_hash": "8525f879b04f9c6e2039e6c6f7c6761d",
+    "semantic_hash": "8525f879b04f9c6e2039e6c6f7c6761d"
+  },
+  "neobrutalism-components/src/data/stars.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245553,
+    "ast_hash": "70c8800db9185761ae3afaafd0af76bb",
+    "semantic_hash": "70c8800db9185761ae3afaafd0af76bb"
+  },
+  "neobrutalism-components/src/data/templates.ts": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245568,
+    "ast_hash": "1512efdd6569783d8b1d6e6bdda8c57d",
+    "semantic_hash": "1512efdd6569783d8b1d6e6bdda8c57d"
+  },
+  "neobrutalism-components/src/data/theme.json": {
+    "mtime": 1787854386.7676256,
+    "seen": 1789640649.1245584,
+    "ast_hash": "29edf5f681dd53acb472e017f0e3b6af",
+    "semantic_hash": "29edf5f681dd53acb472e017f0e3b6af"
+  },
+  "neobrutalism-components/src/examples/stars/docs/custom-width-height.tsx": {
+    "mtime": 1787854386.7699442,
+    "seen": 1789640649.1245596,
+    "ast_hash": "ef6f0b995b2f95ada91de21b8b8210d2",
+    "semantic_hash": "ef6f0b995b2f95ada91de21b8b8210d2"
+  },
+  "neobrutalism-components/src/examples/stars/docs/dark-mode-stroke.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245608,
+    "ast_hash": "f6340aceccd7d2cb9bc43491c87180ea",
+    "semantic_hash": "f6340aceccd7d2cb9bc43491c87180ea"
+  },
+  "neobrutalism-components/src/examples/stars/docs/dark-mode.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245623,
+    "ast_hash": "756857941258e4bd6b02330ad09e52db",
+    "semantic_hash": "756857941258e4bd6b02330ad09e52db"
+  },
+  "neobrutalism-components/src/examples/stars/docs/default.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245635,
+    "ast_hash": "8cbb909182cb266d219792a8ce03731d",
+    "semantic_hash": "8cbb909182cb266d219792a8ce03731d"
+  },
+  "neobrutalism-components/src/examples/stars/docs/with-stroke.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.124565,
+    "ast_hash": "62b291c09e0f2d7876d2dc7b4a975e33",
+    "semantic_hash": "62b291c09e0f2d7876d2dc7b4a975e33"
+  },
+  "neobrutalism-components/src/examples/stars/s1.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245663,
+    "ast_hash": "aea248ea6338be5c7a957d55bf910346",
+    "semantic_hash": "aea248ea6338be5c7a957d55bf910346"
+  },
+  "neobrutalism-components/src/examples/stars/s10.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245677,
+    "ast_hash": "c765494a2d388162ffc08b1f4fac7652",
+    "semantic_hash": "c765494a2d388162ffc08b1f4fac7652"
+  },
+  "neobrutalism-components/src/examples/stars/s11.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245694,
+    "ast_hash": "a812a507ad19459da1676b4dd7d439ba",
+    "semantic_hash": "a812a507ad19459da1676b4dd7d439ba"
+  },
+  "neobrutalism-components/src/examples/stars/s12.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245706,
+    "ast_hash": "56e055bffc6949abaaf2e8d8d384eab3",
+    "semantic_hash": "56e055bffc6949abaaf2e8d8d384eab3"
+  },
+  "neobrutalism-components/src/examples/stars/s13.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245718,
+    "ast_hash": "f71ecbde69de21ddff9e3d27d170cb54",
+    "semantic_hash": "f71ecbde69de21ddff9e3d27d170cb54"
+  },
+  "neobrutalism-components/src/examples/stars/s14.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245735,
+    "ast_hash": "6b7f0f4c0ac22590fb19de9730080292",
+    "semantic_hash": "6b7f0f4c0ac22590fb19de9730080292"
+  },
+  "neobrutalism-components/src/examples/stars/s15.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245747,
+    "ast_hash": "ae2a426fbc0a33def18c51a6d07aeeb9",
+    "semantic_hash": "ae2a426fbc0a33def18c51a6d07aeeb9"
+  },
+  "neobrutalism-components/src/examples/stars/s16.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245763,
+    "ast_hash": "a2d387066552117ef9574617be271512",
+    "semantic_hash": "a2d387066552117ef9574617be271512"
+  },
+  "neobrutalism-components/src/examples/stars/s17.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245775,
+    "ast_hash": "023b9bfbea02613322d72c97b0b06b13",
+    "semantic_hash": "023b9bfbea02613322d72c97b0b06b13"
+  },
+  "neobrutalism-components/src/examples/stars/s18.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245792,
+    "ast_hash": "926e95c1d94d811992676cf5c5f94a29",
+    "semantic_hash": "926e95c1d94d811992676cf5c5f94a29"
+  },
+  "neobrutalism-components/src/examples/stars/s19.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245804,
+    "ast_hash": "071c3399883050ec460e6f2d20139203",
+    "semantic_hash": "071c3399883050ec460e6f2d20139203"
+  },
+  "neobrutalism-components/src/examples/stars/s2.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245816,
+    "ast_hash": "322b2d7d718d8d322440ce69a65da3a9",
+    "semantic_hash": "322b2d7d718d8d322440ce69a65da3a9"
+  },
+  "neobrutalism-components/src/examples/stars/s20.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245832,
+    "ast_hash": "579a8803efc963a7e49ec1353c1a6e2a",
+    "semantic_hash": "579a8803efc963a7e49ec1353c1a6e2a"
+  },
+  "neobrutalism-components/src/examples/stars/s21.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245844,
+    "ast_hash": "cda18bfb15ff0585853344df3793e063",
+    "semantic_hash": "cda18bfb15ff0585853344df3793e063"
+  },
+  "neobrutalism-components/src/examples/stars/s22.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245856,
+    "ast_hash": "d204f97fa8472eac50890f57310f10b3",
+    "semantic_hash": "d204f97fa8472eac50890f57310f10b3"
+  },
+  "neobrutalism-components/src/examples/stars/s23.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.124587,
+    "ast_hash": "8ac63272234cb08756b4da48e099c202",
+    "semantic_hash": "8ac63272234cb08756b4da48e099c202"
+  },
+  "neobrutalism-components/src/examples/stars/s24.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245885,
+    "ast_hash": "aaed8e33ff835d4b05e936eead035977",
+    "semantic_hash": "aaed8e33ff835d4b05e936eead035977"
+  },
+  "neobrutalism-components/src/examples/stars/s25.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.12459,
+    "ast_hash": "35898723c9041041c167ec95c09b18c5",
+    "semantic_hash": "35898723c9041041c167ec95c09b18c5"
+  },
+  "neobrutalism-components/src/examples/stars/s26.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245914,
+    "ast_hash": "23802c84cc4b4d7029a03a4597b0ed8a",
+    "semantic_hash": "23802c84cc4b4d7029a03a4597b0ed8a"
+  },
+  "neobrutalism-components/src/examples/stars/s27.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245925,
+    "ast_hash": "05b2e9abe17953cd18f9a6da44f30c31",
+    "semantic_hash": "05b2e9abe17953cd18f9a6da44f30c31"
+  },
+  "neobrutalism-components/src/examples/stars/s28.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.124594,
+    "ast_hash": "fba17f058eef57e508484f06344defdd",
+    "semantic_hash": "fba17f058eef57e508484f06344defdd"
+  },
+  "neobrutalism-components/src/examples/stars/s29.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245952,
+    "ast_hash": "a1a36ccae2d32a6d62ad307272a3c6dc",
+    "semantic_hash": "a1a36ccae2d32a6d62ad307272a3c6dc"
+  },
+  "neobrutalism-components/src/examples/stars/s3.tsx": {
+    "mtime": 1787854386.7700262,
+    "seen": 1789640649.1245966,
+    "ast_hash": "b28e912b3aeba3f27e5a939a6142aa96",
+    "semantic_hash": "b28e912b3aeba3f27e5a939a6142aa96"
+  },
+  "neobrutalism-components/src/examples/stars/s30.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.124598,
+    "ast_hash": "4ef0a9518eea72e72a099fa4fab2322a",
+    "semantic_hash": "4ef0a9518eea72e72a099fa4fab2322a"
+  },
+  "neobrutalism-components/src/examples/stars/s31.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1245992,
+    "ast_hash": "ea845eabbd69976aae41220d06da38c0",
+    "semantic_hash": "ea845eabbd69976aae41220d06da38c0"
+  },
+  "neobrutalism-components/src/examples/stars/s32.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.124601,
+    "ast_hash": "e590d092bff2460c74f05bfd31407bc2",
+    "semantic_hash": "e590d092bff2460c74f05bfd31407bc2"
+  },
+  "neobrutalism-components/src/examples/stars/s33.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246023,
+    "ast_hash": "d4db52d3fa6816d41b97c9229997b317",
+    "semantic_hash": "d4db52d3fa6816d41b97c9229997b317"
+  },
+  "neobrutalism-components/src/examples/stars/s34.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.124604,
+    "ast_hash": "8aa9912d1ca6274ce0bac84e19e24bce",
+    "semantic_hash": "8aa9912d1ca6274ce0bac84e19e24bce"
+  },
+  "neobrutalism-components/src/examples/stars/s35.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246052,
+    "ast_hash": "ae44fe408cda132e38a9de988830618e",
+    "semantic_hash": "ae44fe408cda132e38a9de988830618e"
+  },
+  "neobrutalism-components/src/examples/stars/s36.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246066,
+    "ast_hash": "c37ba39bf9499adfb76bd9f30f2ddf34",
+    "semantic_hash": "c37ba39bf9499adfb76bd9f30f2ddf34"
+  },
+  "neobrutalism-components/src/examples/stars/s37.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.124608,
+    "ast_hash": "232ab5a4fb1f4a6da23f249a45dcecd3",
+    "semantic_hash": "232ab5a4fb1f4a6da23f249a45dcecd3"
+  },
+  "neobrutalism-components/src/examples/stars/s38.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246095,
+    "ast_hash": "49488bde84ce78b93c7f99ab2a44e43b",
+    "semantic_hash": "49488bde84ce78b93c7f99ab2a44e43b"
+  },
+  "neobrutalism-components/src/examples/stars/s39.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246111,
+    "ast_hash": "186a98e017ca3e3f6167313d8931907b",
+    "semantic_hash": "186a98e017ca3e3f6167313d8931907b"
+  },
+  "neobrutalism-components/src/examples/stars/s4.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246126,
+    "ast_hash": "9feded6d5defe191931c5b7f1c4ab750",
+    "semantic_hash": "9feded6d5defe191931c5b7f1c4ab750"
+  },
+  "neobrutalism-components/src/examples/stars/s40.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246142,
+    "ast_hash": "4b9b17fa8db7c4ab6156219813f63e55",
+    "semantic_hash": "4b9b17fa8db7c4ab6156219813f63e55"
+  },
+  "neobrutalism-components/src/examples/stars/s5.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246154,
+    "ast_hash": "2d154e2815b872df7da59c0dc8ac501a",
+    "semantic_hash": "2d154e2815b872df7da59c0dc8ac501a"
+  },
+  "neobrutalism-components/src/examples/stars/s6.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246166,
+    "ast_hash": "2d98b154b5720e38cde7ba19a341613e",
+    "semantic_hash": "2d98b154b5720e38cde7ba19a341613e"
+  },
+  "neobrutalism-components/src/examples/stars/s7.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246183,
+    "ast_hash": "e87f1e555b8a2552a23fc300cb287b72",
+    "semantic_hash": "e87f1e555b8a2552a23fc300cb287b72"
+  },
+  "neobrutalism-components/src/examples/stars/s8.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246195,
+    "ast_hash": "70323af30fe768abf2cc0e1f8be9a54e",
+    "semantic_hash": "70323af30fe768abf2cc0e1f8be9a54e"
+  },
+  "neobrutalism-components/src/examples/stars/s9.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246212,
+    "ast_hash": "4c39684baa2d804add3f829306a72fcb",
+    "semantic_hash": "4c39684baa2d804add3f829306a72fcb"
+  },
+  "neobrutalism-components/src/examples/ui/accordion.tsx": {
+    "mtime": 1787854386.7727065,
+    "seen": 1789640649.1246226,
+    "ast_hash": "4e873a672aae959a36ca4e3dc242d43d",
+    "semantic_hash": "4e873a672aae959a36ca4e3dc242d43d"
+  },
+  "neobrutalism-components/src/examples/ui/alert-dialog.tsx": {
+    "mtime": 1787854386.776035,
+    "seen": 1789640649.1246238,
+    "ast_hash": "2fbd4665a14dfc2f44526b91892af894",
+    "semantic_hash": "2fbd4665a14dfc2f44526b91892af894"
+  },
+  "neobrutalism-components/src/examples/ui/alert/description-only.tsx": {
+    "mtime": 1787854386.776035,
+    "seen": 1789640649.1246252,
+    "ast_hash": "a7bd2f8bf9edc273c42fd2115f41bb44",
+    "semantic_hash": "a7bd2f8bf9edc273c42fd2115f41bb44"
+  },
+  "neobrutalism-components/src/examples/ui/alert/destructive.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246264,
+    "ast_hash": "c7cd065ad3bc99ca3c5a9ed981b2e50d",
+    "semantic_hash": "c7cd065ad3bc99ca3c5a9ed981b2e50d"
+  },
+  "neobrutalism-components/src/examples/ui/alert/icon-description.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246278,
+    "ast_hash": "11817a95b39917da72c3e6b8eb570ffd",
+    "semantic_hash": "11817a95b39917da72c3e6b8eb570ffd"
+  },
+  "neobrutalism-components/src/examples/ui/alert/icon-title.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.124629,
+    "ast_hash": "6c1678e94bb61e63c6098825467e35d1",
+    "semantic_hash": "6c1678e94bb61e63c6098825467e35d1"
+  },
+  "neobrutalism-components/src/examples/ui/alert/index.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246305,
+    "ast_hash": "f0ade43d065a6a520b9d622050048f22",
+    "semantic_hash": "f0ade43d065a6a520b9d622050048f22"
+  },
+  "neobrutalism-components/src/examples/ui/alert/long-description.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246321,
+    "ast_hash": "6a1061bf5dd60f66d9b227237a4667af",
+    "semantic_hash": "6a1061bf5dd60f66d9b227237a4667af"
+  },
+  "neobrutalism-components/src/examples/ui/alert/long-title-and-description.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246333,
+    "ast_hash": "b627b438ba101725d77efc3f4a7bf70f",
+    "semantic_hash": "b627b438ba101725d77efc3f4a7bf70f"
+  },
+  "neobrutalism-components/src/examples/ui/alert/long-title.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246347,
+    "ast_hash": "3559f00053c56e1b4decdcee3e4b33ab",
+    "semantic_hash": "3559f00053c56e1b4decdcee3e4b33ab"
+  },
+  "neobrutalism-components/src/examples/ui/alert/with-button.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246362,
+    "ast_hash": "a749e2523632ad54e789904be2adda25",
+    "semantic_hash": "a749e2523632ad54e789904be2adda25"
+  },
+  "neobrutalism-components/src/examples/ui/avatar/fallback.tsx": {
+    "mtime": 1787854386.7761507,
+    "seen": 1789640649.1246374,
+    "ast_hash": "656196866a0dea57572c9ec666d358da",
+    "semantic_hash": "656196866a0dea57572c9ec666d358da"
+  },
+  "neobrutalism-components/src/examples/ui/avatar/index.tsx": {
+    "mtime": 1787854386.7765265,
+    "seen": 1789640649.124639,
+    "ast_hash": "9136efd0a814ed7fcc5a3b202dc3b2bf",
+    "semantic_hash": "9136efd0a814ed7fcc5a3b202dc3b2bf"
+  },
+  "neobrutalism-components/src/examples/ui/badge/index.tsx": {
+    "mtime": 1787854386.7765265,
+    "seen": 1789640649.1246402,
+    "ast_hash": "c40f2d10d79e33f0d9817285c93dfccd",
+    "semantic_hash": "c40f2d10d79e33f0d9817285c93dfccd"
+  },
+  "neobrutalism-components/src/examples/ui/badge/neutral.tsx": {
+    "mtime": 1787854386.776618,
+    "seen": 1789640649.1246414,
+    "ast_hash": "9f8b361d83c8dfd9b9c543602442afd8",
+    "semantic_hash": "9f8b361d83c8dfd9b9c543602442afd8"
+  },
+  "neobrutalism-components/src/examples/ui/badge/with-icon.tsx": {
+    "mtime": 1787854386.776618,
+    "seen": 1789640649.1246428,
+    "ast_hash": "91dd88c9e205e2eb9858cffb4351b2f9",
+    "semantic_hash": "91dd88c9e205e2eb9858cffb4351b2f9"
+  },
+  "neobrutalism-components/src/examples/ui/breadcrumb.tsx": {
+    "mtime": 1787854386.776618,
+    "seen": 1789640649.124644,
+    "ast_hash": "0abc94200a73be94ee07ded7678539ea",
+    "semantic_hash": "0abc94200a73be94ee07ded7678539ea"
+  },
+  "neobrutalism-components/src/examples/ui/button/icon.tsx": {
+    "mtime": 1787854386.776618,
+    "seen": 1789640649.1246457,
+    "ast_hash": "3cf76a791d35eaf7a24d7cd53bd574a4",
+    "semantic_hash": "3cf76a791d35eaf7a24d7cd53bd574a4"
+  },
+  "neobrutalism-components/src/examples/ui/button/index.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.1246471,
+    "ast_hash": "bf4eb4c2cd15a87c94fc412a2bde38d6",
+    "semantic_hash": "bf4eb4c2cd15a87c94fc412a2bde38d6"
+  },
+  "neobrutalism-components/src/examples/ui/button/neutral.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.124648,
+    "ast_hash": "b124f0d9a5a4a5de5d7270f380956445",
+    "semantic_hash": "b124f0d9a5a4a5de5d7270f380956445"
+  },
+  "neobrutalism-components/src/examples/ui/button/no-shadow.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.1246495,
+    "ast_hash": "4a73fa3062cc920ffa468be7233789a0",
+    "semantic_hash": "4a73fa3062cc920ffa468be7233789a0"
+  },
+  "neobrutalism-components/src/examples/ui/button/reverse.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.124651,
+    "ast_hash": "e01726abeb5bb16b30b6c10a497ca763",
+    "semantic_hash": "e01726abeb5bb16b30b6c10a497ca763"
+  },
+  "neobrutalism-components/src/examples/ui/button/with-icon.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.1246524,
+    "ast_hash": "071f3640d9691bd59bd32eb327d36ab1",
+    "semantic_hash": "071f3640d9691bd59bd32eb327d36ab1"
+  },
+  "neobrutalism-components/src/examples/ui/calendar/index.tsx": {
+    "mtime": 1787854386.7767708,
+    "seen": 1789640649.1246536,
+    "ast_hash": "08b023962a6a9dc3de0048ce220b8f14",
+    "semantic_hash": "08b023962a6a9dc3de0048ce220b8f14"
+  },
+  "neobrutalism-components/src/examples/ui/calendar/range.tsx": {
+    "mtime": 1787854386.778466,
+    "seen": 1789640649.124655,
+    "ast_hash": "d714cc29afdbfb893723befee5105c0f",
+    "semantic_hash": "d714cc29afdbfb893723befee5105c0f"
+  },
+  "neobrutalism-components/src/examples/ui/card.tsx": {
+    "mtime": 1787854386.778466,
+    "seen": 1789640649.124657,
+    "ast_hash": "86a4812dfd6bddee145ef5ba36c9373d",
+    "semantic_hash": "86a4812dfd6bddee145ef5ba36c9373d"
+  },
+  "neobrutalism-components/src/examples/ui/carousel.tsx": {
+    "mtime": 1787854386.778466,
+    "seen": 1789640649.124658,
+    "ast_hash": "87fbb2f6c137e765a5e63656453d4a20",
+    "semantic_hash": "87fbb2f6c137e765a5e63656453d4a20"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-axes.tsx": {
+    "mtime": 1787854386.778466,
+    "seen": 1789640649.1246598,
+    "ast_hash": "1de5bf606ba72cb43a545a0b26b9537b",
+    "semantic_hash": "1de5bf606ba72cb43a545a0b26b9537b"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-default.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124661,
+    "ast_hash": "34fb4217f1dca1b083c0519330f22b93",
+    "semantic_hash": "34fb4217f1dca1b083c0519330f22b93"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-icons.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246622,
+    "ast_hash": "0b6ea42dfb354f3a33af677678be8325",
+    "semantic_hash": "0b6ea42dfb354f3a33af677678be8325"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-interactive.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124664,
+    "ast_hash": "15d40cef9d8b017ed870505403827c32",
+    "semantic_hash": "15d40cef9d8b017ed870505403827c32"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-legend.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246655,
+    "ast_hash": "6176a161e0a39bd94cb5ff89c94a380c",
+    "semantic_hash": "6176a161e0a39bd94cb5ff89c94a380c"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-linear.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124667,
+    "ast_hash": "70b44d57137ae52fa5b3a5bb57604b22",
+    "semantic_hash": "70b44d57137ae52fa5b3a5bb57604b22"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-stacked-expand.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246681,
+    "ast_hash": "e3bfe288e345a58ad3903e46e98c132b",
+    "semantic_hash": "e3bfe288e345a58ad3903e46e98c132b"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-stacked.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246696,
+    "ast_hash": "727f06a98bea24b45e0d0255ba0720d2",
+    "semantic_hash": "727f06a98bea24b45e0d0255ba0720d2"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-area-step.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246707,
+    "ast_hash": "742997deb1b68826812c19e6963923c1",
+    "semantic_hash": "742997deb1b68826812c19e6963923c1"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-active.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246724,
+    "ast_hash": "9f57afa41c6488cea5ef9850240d178d",
+    "semantic_hash": "9f57afa41c6488cea5ef9850240d178d"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-default.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246784,
+    "ast_hash": "086d7520ddac0efa4e3b80e2101af925",
+    "semantic_hash": "086d7520ddac0efa4e3b80e2101af925"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-horizontal.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.12468,
+    "ast_hash": "888c4ac354dcc93cf4a10f54f3945039",
+    "semantic_hash": "888c4ac354dcc93cf4a10f54f3945039"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-interactive.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246812,
+    "ast_hash": "69289e498df1199b614cb1bbeabea274",
+    "semantic_hash": "69289e498df1199b614cb1bbeabea274"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-label-custom.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246827,
+    "ast_hash": "8778b033be26f9ef92e870f8ebee3e78",
+    "semantic_hash": "8778b033be26f9ef92e870f8ebee3e78"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-label.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124684,
+    "ast_hash": "9f9fd6b02d2daca5331f09827a7ca715",
+    "semantic_hash": "9f9fd6b02d2daca5331f09827a7ca715"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-mixed.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246853,
+    "ast_hash": "7cce59609f45e4a0c9919a6289a75e23",
+    "semantic_hash": "7cce59609f45e4a0c9919a6289a75e23"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-multiple.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246865,
+    "ast_hash": "9a298d8f51f9bf28d392d3725b54a2ee",
+    "semantic_hash": "9a298d8f51f9bf28d392d3725b54a2ee"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-negative.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246881,
+    "ast_hash": "bb01839219fe96413dc2c8b3d3fcac4f",
+    "semantic_hash": "bb01839219fe96413dc2c8b3d3fcac4f"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-bar-stacked.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246893,
+    "ast_hash": "24b7d0d92c50dcbab7c24e9b91389889",
+    "semantic_hash": "24b7d0d92c50dcbab7c24e9b91389889"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-default.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124691,
+    "ast_hash": "fa46e10e3fe72da06e59ab212cfef253",
+    "semantic_hash": "fa46e10e3fe72da06e59ab212cfef253"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-dots-colors.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246922,
+    "ast_hash": "84a7914dff3a84a0f7b9b386f98b1ffa",
+    "semantic_hash": "84a7914dff3a84a0f7b9b386f98b1ffa"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-dots-custom.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246939,
+    "ast_hash": "8b1438b9363106efa44a8d04f3bbb627",
+    "semantic_hash": "8b1438b9363106efa44a8d04f3bbb627"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-dots.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124695,
+    "ast_hash": "4214f86b9a3e5ebffcf0a62e3ca46e68",
+    "semantic_hash": "4214f86b9a3e5ebffcf0a62e3ca46e68"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-interactive.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246963,
+    "ast_hash": "7e4bc77e59d3ef09b8f2f706e702371d",
+    "semantic_hash": "7e4bc77e59d3ef09b8f2f706e702371d"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-label-custom.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1246977,
+    "ast_hash": "7e7818a435df98b5f0a4c3649582de52",
+    "semantic_hash": "7e7818a435df98b5f0a4c3649582de52"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-label.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124699,
+    "ast_hash": "6680d375fef0fc7ab57a379e020d8315",
+    "semantic_hash": "6680d375fef0fc7ab57a379e020d8315"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-linear.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247003,
+    "ast_hash": "e648464449211dd73e89d50449a47861",
+    "semantic_hash": "e648464449211dd73e89d50449a47861"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-multiple.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124702,
+    "ast_hash": "c515108b21aaf2cbb09efb42f05e8afb",
+    "semantic_hash": "c515108b21aaf2cbb09efb42f05e8afb"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-line-step.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247032,
+    "ast_hash": "43e8bcf151e49e5fa7516ad39f4c9afc",
+    "semantic_hash": "43e8bcf151e49e5fa7516ad39f4c9afc"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-donut-active.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247046,
+    "ast_hash": "b3bc37b82174b596089ba445d6e40af9",
+    "semantic_hash": "b3bc37b82174b596089ba445d6e40af9"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-donut-text.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124706,
+    "ast_hash": "7aedfb777f29f8bddb3876f745504e83",
+    "semantic_hash": "7aedfb777f29f8bddb3876f745504e83"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-donut.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247072,
+    "ast_hash": "4daffa95e3a4434671acc8c3dec9bd2d",
+    "semantic_hash": "4daffa95e3a4434671acc8c3dec9bd2d"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-label-custom.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247087,
+    "ast_hash": "9fee5b82e1bdfd1a2995764aaaf2a4a2",
+    "semantic_hash": "9fee5b82e1bdfd1a2995764aaaf2a4a2"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-label-list.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247096,
+    "ast_hash": "1efe841a32c7afa10d5bfbe9ea87018b",
+    "semantic_hash": "1efe841a32c7afa10d5bfbe9ea87018b"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-label.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247113,
+    "ast_hash": "51097866eef6e904bcb0b1aa6e19e973",
+    "semantic_hash": "51097866eef6e904bcb0b1aa6e19e973"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-legend.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247125,
+    "ast_hash": "109c19e50b8b193fc7c3d2f5a0d4c229",
+    "semantic_hash": "109c19e50b8b193fc7c3d2f5a0d4c229"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-simple.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124714,
+    "ast_hash": "eee193f495fd4b0435f9a78271440ccb",
+    "semantic_hash": "eee193f495fd4b0435f9a78271440ccb"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-pie-stacked.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247153,
+    "ast_hash": "56df2c5cbe20cbaf41cf8efc403c0178",
+    "semantic_hash": "56df2c5cbe20cbaf41cf8efc403c0178"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-advanced.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247165,
+    "ast_hash": "5cff1b96a6eee546d13c491d4580dabb",
+    "semantic_hash": "5cff1b96a6eee546d13c491d4580dabb"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-default.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247182,
+    "ast_hash": "2beda79619f6c2ca63abd8c10781b088",
+    "semantic_hash": "2beda79619f6c2ca63abd8c10781b088"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-formatter.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247196,
+    "ast_hash": "44efcb0885a648a6b351bdf97dcea187",
+    "semantic_hash": "44efcb0885a648a6b351bdf97dcea187"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-icons.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124721,
+    "ast_hash": "8511cd40343255d3e2044a215a519b90",
+    "semantic_hash": "8511cd40343255d3e2044a215a519b90"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-indicator-line.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247225,
+    "ast_hash": "43bd890cdd5a8f074733104fdfa098dd",
+    "semantic_hash": "43bd890cdd5a8f074733104fdfa098dd"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-indicator-none.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247237,
+    "ast_hash": "0f6ee4c77a106ea4d74fe23d7fb64d28",
+    "semantic_hash": "0f6ee4c77a106ea4d74fe23d7fb64d28"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-label-custom.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124725,
+    "ast_hash": "342733d9a61e6c1be2d176c16c8c69ba",
+    "semantic_hash": "342733d9a61e6c1be2d176c16c8c69ba"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-label-formatter.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247263,
+    "ast_hash": "d17464582da9ed525668978ca99743e5",
+    "semantic_hash": "d17464582da9ed525668978ca99743e5"
+  },
+  "neobrutalism-components/src/examples/ui/chart/chart-tooltip-label-none.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247277,
+    "ast_hash": "633d719d98687c3ed44fc0b4c8a4280e",
+    "semantic_hash": "633d719d98687c3ed44fc0b4c8a4280e"
+  },
+  "neobrutalism-components/src/examples/ui/checkbox.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247292,
+    "ast_hash": "6aae6bf9b91b27c503bd33be65111123",
+    "semantic_hash": "6aae6bf9b91b27c503bd33be65111123"
+  },
+  "neobrutalism-components/src/examples/ui/collapsible.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.1247306,
+    "ast_hash": "ac968565dfbbb59f8b16e6b104a0b675",
+    "semantic_hash": "ac968565dfbbb59f8b16e6b104a0b675"
+  },
+  "neobrutalism-components/src/examples/ui/combobox/index.tsx": {
+    "mtime": 1787854386.7789433,
+    "seen": 1789640649.124732,
+    "ast_hash": "d3b054c998b3b75d94dceb07637dfb3c",
+    "semantic_hash": "d3b054c998b3b75d94dceb07637dfb3c"
+  },
+  "neobrutalism-components/src/examples/ui/combobox/multiselect.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247332,
+    "ast_hash": "3a2d8fab717dc4dab2405bad209821b2",
+    "semantic_hash": "3a2d8fab717dc4dab2405bad209821b2"
+  },
+  "neobrutalism-components/src/examples/ui/combobox/timezones.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247349,
+    "ast_hash": "08db172ac116cef4372d88bad5e368e9",
+    "semantic_hash": "08db172ac116cef4372d88bad5e368e9"
+  },
+  "neobrutalism-components/src/examples/ui/combobox/users.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247365,
+    "ast_hash": "50f287992cade38440100a6fd625b375",
+    "semantic_hash": "50f287992cade38440100a6fd625b375"
+  },
+  "neobrutalism-components/src/examples/ui/command.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247375,
+    "ast_hash": "8f39d2ef25ee7b5ebaa3657e379694e8",
+    "semantic_hash": "8f39d2ef25ee7b5ebaa3657e379694e8"
+  },
+  "neobrutalism-components/src/examples/ui/context-menu.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.124739,
+    "ast_hash": "b13318a428663ed6bc02503f7eecfb45",
+    "semantic_hash": "b13318a428663ed6bc02503f7eecfb45"
+  },
+  "neobrutalism-components/src/examples/ui/data-table.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247401,
+    "ast_hash": "be232d784515c56f87b8473bc28ab227",
+    "semantic_hash": "be232d784515c56f87b8473bc28ab227"
+  },
+  "neobrutalism-components/src/examples/ui/date-picker.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.1247413,
+    "ast_hash": "fed211be2dbca321375d9c3318c67ab7",
+    "semantic_hash": "fed211be2dbca321375d9c3318c67ab7"
+  },
+  "neobrutalism-components/src/examples/ui/dialog/index.tsx": {
+    "mtime": 1787854386.7804153,
+    "seen": 1789640649.124743,
+    "ast_hash": "d7f560477a4284590bcb2d075e35407d",
+    "semantic_hash": "d7f560477a4284590bcb2d075e35407d"
+  },
+  "neobrutalism-components/src/examples/ui/dialog/scrollable-content.tsx": {
+    "mtime": 1787854386.7854035,
+    "seen": 1789640649.1247442,
+    "ast_hash": "89e95bac002021428397d44baf39b51d",
+    "semantic_hash": "89e95bac002021428397d44baf39b51d"
+  },
+  "neobrutalism-components/src/examples/ui/dialog/sticky-footer.tsx": {
+    "mtime": 1787854386.7854035,
+    "seen": 1789640649.1247458,
+    "ast_hash": "1d44c1f63719a1672150f798c3997a22",
+    "semantic_hash": "1d44c1f63719a1672150f798c3997a22"
+  },
+  "neobrutalism-components/src/examples/ui/drawer/index.tsx": {
+    "mtime": 1787854386.7854035,
+    "seen": 1789640649.1247473,
+    "ast_hash": "db10ae2c3abdb9105912e09f817d6dc5",
+    "semantic_hash": "db10ae2c3abdb9105912e09f817d6dc5"
+  },
+  "neobrutalism-components/src/examples/ui/drawer/scrollable-content.tsx": {
+    "mtime": 1787854386.7856407,
+    "seen": 1789640649.1247485,
+    "ast_hash": "bee325aaf4030d372e03f807c8b88d83",
+    "semantic_hash": "bee325aaf4030d372e03f807c8b88d83"
+  },
+  "neobrutalism-components/src/examples/ui/dropdown-menu/checkboxes.tsx": {
+    "mtime": 1787854386.7856407,
+    "seen": 1789640649.12475,
+    "ast_hash": "5e6a9ae0385b05576807d9ea546e14dc",
+    "semantic_hash": "5e6a9ae0385b05576807d9ea546e14dc"
+  },
+  "neobrutalism-components/src/examples/ui/dropdown-menu/index.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.1247513,
+    "ast_hash": "308cd7a5d980c2c0a2c95ddb993eb901",
+    "semantic_hash": "308cd7a5d980c2c0a2c95ddb993eb901"
+  },
+  "neobrutalism-components/src/examples/ui/dropdown-menu/radio.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.1247525,
+    "ast_hash": "dda7ebeef122db268193189b12ce0027",
+    "semantic_hash": "dda7ebeef122db268193189b12ce0027"
+  },
+  "neobrutalism-components/src/examples/ui/form.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.124754,
+    "ast_hash": "56ee5bdfc49883910c94326ce427bec1",
+    "semantic_hash": "56ee5bdfc49883910c94326ce427bec1"
+  },
+  "neobrutalism-components/src/examples/ui/hover-card.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.1247551,
+    "ast_hash": "2276bc2e96868e33a4da0d3aca7c2982",
+    "semantic_hash": "2276bc2e96868e33a4da0d3aca7c2982"
+  },
+  "neobrutalism-components/src/examples/ui/image-card.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.1247566,
+    "ast_hash": "4e0443482bd4e0281e7faa5b1016994f",
+    "semantic_hash": "4e0443482bd4e0281e7faa5b1016994f"
+  },
+  "neobrutalism-components/src/examples/ui/input-otp.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.1247578,
+    "ast_hash": "d0abf372b7e3d45a794cb9a611a5b8b2",
+    "semantic_hash": "d0abf372b7e3d45a794cb9a611a5b8b2"
+  },
+  "neobrutalism-components/src/examples/ui/input/disabled.tsx": {
+    "mtime": 1787854386.7858806,
+    "seen": 1789640649.124759,
+    "ast_hash": "cb8ac36cc02188273cbf834d71d0c855",
+    "semantic_hash": "cb8ac36cc02188273cbf834d71d0c855"
+  },
+  "neobrutalism-components/src/examples/ui/input/file.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247606,
+    "ast_hash": "f890fa88f3a494039284aca7039b95a1",
+    "semantic_hash": "f890fa88f3a494039284aca7039b95a1"
+  },
+  "neobrutalism-components/src/examples/ui/input/index.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247618,
+    "ast_hash": "0df624e978bb28f2ae2b7928425757dd",
+    "semantic_hash": "0df624e978bb28f2ae2b7928425757dd"
+  },
+  "neobrutalism-components/src/examples/ui/input/with-button.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247633,
+    "ast_hash": "765ac0b3b457a3922ee816c8e88b9e2b",
+    "semantic_hash": "765ac0b3b457a3922ee816c8e88b9e2b"
+  },
+  "neobrutalism-components/src/examples/ui/input/with-label.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247647,
+    "ast_hash": "30e666547ee314165fc459735e106f18",
+    "semantic_hash": "30e666547ee314165fc459735e106f18"
+  },
+  "neobrutalism-components/src/examples/ui/label.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247659,
+    "ast_hash": "3abc8a3f376ef864347441be1e91d9c2",
+    "semantic_hash": "3abc8a3f376ef864347441be1e91d9c2"
+  },
+  "neobrutalism-components/src/examples/ui/marquee.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247673,
+    "ast_hash": "6b6d0ba626570963854b3983d78cfe3e",
+    "semantic_hash": "6b6d0ba626570963854b3983d78cfe3e"
+  },
+  "neobrutalism-components/src/examples/ui/menubar.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247685,
+    "ast_hash": "8a0cda9489442319ca5d5cdcd4591a59",
+    "semantic_hash": "8a0cda9489442319ca5d5cdcd4591a59"
+  },
+  "neobrutalism-components/src/examples/ui/navigation-menu.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247697,
+    "ast_hash": "f0162af58c1b3fe11025c31f9d9b10fd",
+    "semantic_hash": "f0162af58c1b3fe11025c31f9d9b10fd"
+  },
+  "neobrutalism-components/src/examples/ui/pagination.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247714,
+    "ast_hash": "7bca2e87ba2e7673ffbad1ae79aa0108",
+    "semantic_hash": "7bca2e87ba2e7673ffbad1ae79aa0108"
+  },
+  "neobrutalism-components/src/examples/ui/popover.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247725,
+    "ast_hash": "f67eccd79a102811f949aabbac448f95",
+    "semantic_hash": "f67eccd79a102811f949aabbac448f95"
+  },
+  "neobrutalism-components/src/examples/ui/progress.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.124774,
+    "ast_hash": "34757eaccb2f321525c9d06bf5c4ee1a",
+    "semantic_hash": "34757eaccb2f321525c9d06bf5c4ee1a"
+  },
+  "neobrutalism-components/src/examples/ui/radio-group.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247752,
+    "ast_hash": "e99b746e225bffc13a6c9370e55e8f62",
+    "semantic_hash": "e99b746e225bffc13a6c9370e55e8f62"
+  },
+  "neobrutalism-components/src/examples/ui/resizable.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247766,
+    "ast_hash": "119e300fe45390fc22105e1de90aebfb",
+    "semantic_hash": "119e300fe45390fc22105e1de90aebfb"
+  },
+  "neobrutalism-components/src/examples/ui/scroll-area.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247783,
+    "ast_hash": "ae1cd5ca0f08e4de165f40956264db85",
+    "semantic_hash": "ae1cd5ca0f08e4de165f40956264db85"
+  },
+  "neobrutalism-components/src/examples/ui/select/disabled.tsx": {
+    "mtime": 1787854386.7885163,
+    "seen": 1789640649.1247797,
+    "ast_hash": "6d58ce3b720235009ebfd10440019aba",
+    "semantic_hash": "6d58ce3b720235009ebfd10440019aba"
+  },
+  "neobrutalism-components/src/examples/ui/select/index.tsx": {
+    "mtime": 1787854386.7893221,
+    "seen": 1789640649.1247811,
+    "ast_hash": "bc279008546e0e8688b729071fcf8273",
+    "semantic_hash": "bc279008546e0e8688b729071fcf8273"
+  },
+  "neobrutalism-components/src/examples/ui/select/large-list.tsx": {
+    "mtime": 1787854386.7893221,
+    "seen": 1789640649.1247823,
+    "ast_hash": "96c08aa514172db134fee902b67cc0fd",
+    "semantic_hash": "96c08aa514172db134fee902b67cc0fd"
+  },
+  "neobrutalism-components/src/examples/ui/select/with-icon.tsx": {
+    "mtime": 1787854386.7893221,
+    "seen": 1789640649.1247838,
+    "ast_hash": "2398bee1b685de6af0634b6c66240d0a",
+    "semantic_hash": "2398bee1b685de6af0634b6c66240d0a"
+  },
+  "neobrutalism-components/src/examples/ui/sheet/index.tsx": {
+    "mtime": 1787854386.7893221,
+    "seen": 1789640649.1247852,
+    "ast_hash": "88dd648cc170da0b36acd41282ab0380",
+    "semantic_hash": "88dd648cc170da0b36acd41282ab0380"
+  },
+  "neobrutalism-components/src/examples/ui/sheet/side.tsx": {
+    "mtime": 1787854386.790994,
+    "seen": 1789640649.1247866,
+    "ast_hash": "9e59cd50d5f79b85f9473204569894bc",
+    "semantic_hash": "9e59cd50d5f79b85f9473204569894bc"
+  },
+  "neobrutalism-components/src/examples/ui/sidebar/page.tsx": {
+    "mtime": 1787854386.790994,
+    "seen": 1789640649.124788,
+    "ast_hash": "d250793cabf2f26a5919c8ec4d35a686",
+    "semantic_hash": "d250793cabf2f26a5919c8ec4d35a686"
+  },
+  "neobrutalism-components/src/examples/ui/sidebar/sidebar.tsx": {
+    "mtime": 1787854386.7920234,
+    "seen": 1789640649.1247895,
+    "ast_hash": "fe2d903dc517d3721b7c57d5d3b4ede3",
+    "semantic_hash": "fe2d903dc517d3721b7c57d5d3b4ede3"
+  },
+  "neobrutalism-components/src/examples/ui/skeleton.tsx": {
+    "mtime": 1787854386.7920234,
+    "seen": 1789640649.1247907,
+    "ast_hash": "fa8a5c6be66a4a44b80bdb0696309059",
+    "semantic_hash": "fa8a5c6be66a4a44b80bdb0696309059"
+  },
+  "neobrutalism-components/src/examples/ui/slider/controlled.tsx": {
+    "mtime": 1787854386.7920234,
+    "seen": 1789640649.124792,
+    "ast_hash": "397a04a860fed15873fbfec813287d0d",
+    "semantic_hash": "397a04a860fed15873fbfec813287d0d"
+  },
+  "neobrutalism-components/src/examples/ui/slider/index.tsx": {
+    "mtime": 1787854386.792359,
+    "seen": 1789640649.1247933,
+    "ast_hash": "4f5dc7ba71aa4aad1a9c90ee45956485",
+    "semantic_hash": "4f5dc7ba71aa4aad1a9c90ee45956485"
+  },
+  "neobrutalism-components/src/examples/ui/slider/two-thumbs.tsx": {
+    "mtime": 1787854386.792359,
+    "seen": 1789640649.1247945,
+    "ast_hash": "b7aa8073790af71e8200e4d6a8576b64",
+    "semantic_hash": "b7aa8073790af71e8200e4d6a8576b64"
+  },
+  "neobrutalism-components/src/examples/ui/slider/vertical.tsx": {
+    "mtime": 1787854386.792359,
+    "seen": 1789640649.124796,
+    "ast_hash": "fb8885ac83a27277582234545a024fbd",
+    "semantic_hash": "fb8885ac83a27277582234545a024fbd"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/action.tsx": {
+    "mtime": 1787854386.792359,
+    "seen": 1789640649.124797,
+    "ast_hash": "192aec1c8d341ae518b3f1628bbd489f",
+    "semantic_hash": "192aec1c8d341ae518b3f1628bbd489f"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/cancel.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1247985,
+    "ast_hash": "aa0c74b177fc015870aaa21a77ab404a",
+    "semantic_hash": "aa0c74b177fc015870aaa21a77ab404a"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/error.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1247995,
+    "ast_hash": "372553527b85f01f04fb5a082ec18602",
+    "semantic_hash": "372553527b85f01f04fb5a082ec18602"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/index.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.124801,
+    "ast_hash": "f5270f2f1a691cb1b9f4e03a19f4b5a3",
+    "semantic_hash": "f5270f2f1a691cb1b9f4e03a19f4b5a3"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/info.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248026,
+    "ast_hash": "62946d3aac7f3d28d9852fa65ce17f01",
+    "semantic_hash": "62946d3aac7f3d28d9852fa65ce17f01"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/promise.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248038,
+    "ast_hash": "19938eb3db976ef675cabdc9a18f7cd2",
+    "semantic_hash": "19938eb3db976ef675cabdc9a18f7cd2"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/success.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248052,
+    "ast_hash": "378f86e05d8be00f818cced02b45467e",
+    "semantic_hash": "378f86e05d8be00f818cced02b45467e"
+  },
+  "neobrutalism-components/src/examples/ui/sonner/warning.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248064,
+    "ast_hash": "7c05979449a69c64ca81e7f30d717022",
+    "semantic_hash": "7c05979449a69c64ca81e7f30d717022"
+  },
+  "neobrutalism-components/src/examples/ui/switch.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248076,
+    "ast_hash": "6562244f40f6fd854994747c3a7e0914",
+    "semantic_hash": "6562244f40f6fd854994747c3a7e0914"
+  },
+  "neobrutalism-components/src/examples/ui/table.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248088,
+    "ast_hash": "6f74bda20914016fa7eadeebfeacd842",
+    "semantic_hash": "6f74bda20914016fa7eadeebfeacd842"
+  },
+  "neobrutalism-components/src/examples/ui/tabs.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248102,
+    "ast_hash": "9f053582c8e85e550dc5bedf990ce4c7",
+    "semantic_hash": "9f053582c8e85e550dc5bedf990ce4c7"
+  },
+  "neobrutalism-components/src/examples/ui/textarea.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.124812,
+    "ast_hash": "f16321ba9a1dd850dd8035f418a60c30",
+    "semantic_hash": "f16321ba9a1dd850dd8035f418a60c30"
+  },
+  "neobrutalism-components/src/examples/ui/tooltip.tsx": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.124813,
+    "ast_hash": "651fc81197095765022f7f6872efd835",
+    "semantic_hash": "651fc81197095765022f7f6872efd835"
+  },
+  "neobrutalism-components/src/hooks/use-mobile.ts": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.1248143,
+    "ast_hash": "209b5193af16624cdd89d3591480dd48",
+    "semantic_hash": "209b5193af16624cdd89d3591480dd48"
+  },
+  "neobrutalism-components/src/lib/utils.ts": {
+    "mtime": 1787854386.7925174,
+    "seen": 1789640649.124816,
+    "ast_hash": "d450a6d07dbddedf3f55b7bdcd6e8615",
+    "semantic_hash": "d450a6d07dbddedf3f55b7bdcd6e8615"
+  },
+  "neobrutalism-components/src/scripts/add-registry-styles.ts": {
+    "mtime": 1787854386.7969732,
+    "seen": 1789640649.1248171,
+    "ast_hash": "420f8690ce0b348186ffa27af670706e",
+    "semantic_hash": "420f8690ce0b348186ffa27af670706e"
+  },
+  "neobrutalism-components/src/scripts/generate-charts-ts.ts": {
+    "mtime": 1787854386.7972987,
+    "seen": 1789640649.1248183,
+    "ast_hash": "1d626b7fa1c8821c091965530244b5cf",
+    "semantic_hash": "1d626b7fa1c8821c091965530244b5cf"
+  },
+  "neobrutalism-components/src/scripts/generate-registry-json.ts": {
+    "mtime": 1787854386.7972987,
+    "seen": 1789640649.1248198,
+    "ast_hash": "d06d3f83c4411201d2a8477ec6da2e64",
+    "semantic_hash": "d06d3f83c4411201d2a8477ec6da2e64"
+  },
+  "neobrutalism-components/src/scripts/generate-stars-ts.ts": {
+    "mtime": 1787854386.7972987,
+    "seen": 1789640649.1248212,
+    "ast_hash": "416f05872de3d5cd00e04c7a13258a4c",
+    "semantic_hash": "416f05872de3d5cd00e04c7a13258a4c"
+  },
+  "neobrutalism-components/tsconfig.json": {
+    "mtime": 1787854386.7975624,
+    "seen": 1789640649.1248226,
+    "ast_hash": "3009cb4dfb7f512a8a523e97e57adbae",
+    "semantic_hash": "3009cb4dfb7f512a8a523e97e57adbae"
+  },
+  "neobrutalism-components/velite.config.ts": {
+    "mtime": 1787854386.7975624,
+    "seen": 1789640649.1248238,
+    "ast_hash": "4b0e749c3a764275820f4942103f670b",
+    "semantic_hash": "4b0e749c3a764275820f4942103f670b"
+  },
+  "package.json": {
+    "mtime": 1789667658.2368543,
+    "seen": 1789690405.0510488,
+    "ast_hash": "c2315ecbac1f85ff566ffa105d2a69ed",
+    "semantic_hash": "c2315ecbac1f85ff566ffa105d2a69ed"
+  },
+  "postcss.config.js": {
+    "mtime": 1789667658.2368543,
+    "seen": 1789690405.0510523,
+    "ast_hash": "3c28f25fec4d7eceba24345e12e9e429",
+    "semantic_hash": "3c28f25fec4d7eceba24345e12e9e429"
+  },
+  "src/App.tsx": {
+    "mtime": 1789667658.6648564,
+    "seen": 1789690405.0510552,
+    "ast_hash": "179b4cb5c28213e7bd77bd79f9b7f551",
+    "semantic_hash": "179b4cb5c28213e7bd77bd79f9b7f551"
+  },
+  "src/app/charts/examples.tsx": {
+    "mtime": 1789667659.3088593,
+    "seen": 1789690405.0510578,
+    "ast_hash": "5f3548c15a01f22f47eadcee12a34468",
+    "semantic_hash": "5f3548c15a01f22f47eadcee12a34468"
+  },
+  "src/app/charts/page.tsx": {
+    "mtime": 1789667659.3088593,
+    "seen": 1789690405.0510604,
+    "ast_hash": "7542d18b308a785bced2715fb7a2f55e",
+    "semantic_hash": "7542d18b308a785bced2715fb7a2f55e"
+  },
+  "src/app/docs/[[...slug]]/page.tsx": {
+    "mtime": 1789667659.5128603,
+    "seen": 1789690405.0510628,
+    "ast_hash": "577719c46cb0c575a4cb2f2351a678d6",
+    "semantic_hash": "577719c46cb0c575a4cb2f2351a678d6"
+  },
+  "src/app/docs/layout.tsx": {
+    "mtime": 1789667659.5128603,
+    "seen": 1789690405.0510647,
+    "ast_hash": "aaff000bb2842714acf1b8592d52774d",
+    "semantic_hash": "aaff000bb2842714acf1b8592d52774d"
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1789667659.5128603,
+    "seen": 1789690405.051067,
+    "ast_hash": "3833cd40bf3d7d9d1d29426f700b3263",
+    "semantic_hash": "3833cd40bf3d7d9d1d29426f700b3263"
+  },
+  "src/app/not-found.tsx": {
+    "mtime": 1789667659.5128603,
+    "seen": 1789690405.0510695,
+    "ast_hash": "84f0a4563a9c148a579163e0843e52ff",
+    "semantic_hash": "84f0a4563a9c148a579163e0843e52ff"
+  },
+  "src/app/page.tsx": {
+    "mtime": 1789667659.5128603,
+    "seen": 1789690405.0510714,
+    "ast_hash": "861ebfbe11a2ef7438a0ca1ccd7a3626",
+    "semantic_hash": "861ebfbe11a2ef7438a0ca1ccd7a3626"
+  },
+  "src/app/showcase/page.tsx": {
+    "mtime": 1789667659.5568604,
+    "seen": 1789690405.0510736,
+    "ast_hash": "77bac24c9ab5c24fb55d613aa9c32888",
+    "semantic_hash": "77bac24c9ab5c24fb55d613aa9c32888"
+  },
+  "src/app/sitemap.ts": {
+    "mtime": 1789667659.5568604,
+    "seen": 1789690405.0510762,
+    "ast_hash": "db3c354f39053fdaed780550eb31b50c",
+    "semantic_hash": "db3c354f39053fdaed780550eb31b50c"
+  },
+  "src/app/stars/copy-btn.tsx": {
+    "mtime": 1789667659.6088607,
+    "seen": 1789690405.0510783,
+    "ast_hash": "286d482be9f3e72b2030f8ef58d4b58f",
+    "semantic_hash": "286d482be9f3e72b2030f8ef58d4b58f"
+  },
+  "src/app/stars/page.tsx": {
+    "mtime": 1789667659.6088607,
+    "seen": 1789690405.051081,
+    "ast_hash": "43287b1c07e5ec9aaffbb1e70ccf792b",
+    "semantic_hash": "43287b1c07e5ec9aaffbb1e70ccf792b"
+  },
+  "src/app/stars/shadcn-btn.tsx": {
+    "mtime": 1789667659.6088607,
+    "seen": 1789690405.0510836,
+    "ast_hash": "5ecc37895817d762ddd40577655ebd6d",
+    "semantic_hash": "5ecc37895817d762ddd40577655ebd6d"
+  },
+  "src/app/stars/stars-grid.tsx": {
+    "mtime": 1789667659.6088607,
+    "seen": 1789690405.0510864,
+    "ast_hash": "e1bf7d2bd7c2eea3be76847490b8dd04",
+    "semantic_hash": "e1bf7d2bd7c2eea3be76847490b8dd04"
+  },
+  "src/app/styling/demos/accordion.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0510888,
+    "ast_hash": "6879cc26a193493a4d1c267b29ce9aad",
+    "semantic_hash": "6879cc26a193493a4d1c267b29ce9aad"
+  },
+  "src/app/styling/demos/calendar.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0510914,
+    "ast_hash": "eb3b0ba32f98d5cf4c162658aaf46f9f",
+    "semantic_hash": "eb3b0ba32f98d5cf4c162658aaf46f9f"
+  },
+  "src/app/styling/demos/card-2.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0510943,
+    "ast_hash": "b61ab2469763042ef760a570aae9a52b",
+    "semantic_hash": "b61ab2469763042ef760a570aae9a52b"
+  },
+  "src/app/styling/demos/card-3.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0510967,
+    "ast_hash": "05ffe70d42fbe6036fd4b268956a3daa",
+    "semantic_hash": "05ffe70d42fbe6036fd4b268956a3daa"
+  },
+  "src/app/styling/demos/carousel.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0510988,
+    "ast_hash": "87fbb2f6c137e765a5e63656453d4a20",
+    "semantic_hash": "87fbb2f6c137e765a5e63656453d4a20"
+  },
+  "src/app/styling/demos/collapsible.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0511014,
+    "ast_hash": "866938dc463b1d7d228ceb575f7c02da",
+    "semantic_hash": "866938dc463b1d7d228ceb575f7c02da"
+  },
+  "src/app/styling/demos/command.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.051104,
+    "ast_hash": "e20e3ceb2463beb70291fb1d67f45914",
+    "semantic_hash": "e20e3ceb2463beb70291fb1d67f45914"
+  },
+  "src/app/styling/demos/image-card.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.051106,
+    "ast_hash": "c08b73339f9dd64c780f5df90c067767",
+    "semantic_hash": "c08b73339f9dd64c780f5df90c067767"
+  },
+  "src/app/styling/demos/resizable.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0511086,
+    "ast_hash": "f40c27c54a9fb57ee75991e89f6be4ff",
+    "semantic_hash": "f40c27c54a9fb57ee75991e89f6be4ff"
+  },
+  "src/app/styling/demos/scroll-area.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0511112,
+    "ast_hash": "a639d6fbf0879340fc0fad79d4b71267",
+    "semantic_hash": "a639d6fbf0879340fc0fad79d4b71267"
+  },
+  "src/app/styling/example-components.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.051113,
+    "ast_hash": "86fa88ccbe79fdca77c04e78c2c4f614",
+    "semantic_hash": "86fa88ccbe79fdca77c04e78c2c4f614"
+  },
+  "src/app/styling/page.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.0511155,
+    "ast_hash": "61b8d743104740139fd54971926befb4",
+    "semantic_hash": "61b8d743104740139fd54971926befb4"
+  },
+  "src/app/styling/styling.tsx": {
+    "mtime": 1789667659.7888615,
+    "seen": 1789690405.051118,
+    "ast_hash": "ec219bc48e7008cedebc5dd4d6ed2625",
+    "semantic_hash": "ec219bc48e7008cedebc5dd4d6ed2625"
+  },
+  "src/app/templates/page.tsx": {
+    "mtime": 1789667659.8568618,
+    "seen": 1789690405.05112,
+    "ast_hash": "10c06dbdb84d302679c314e8cad83dea",
+    "semantic_hash": "10c06dbdb84d302679c314e8cad83dea"
+  },
+  "src/components/app/component-preview.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.051122,
+    "ast_hash": "c1d1ba632e16f1ed97c127bbec2d7a2d",
+    "semantic_hash": "c1d1ba632e16f1ed97c127bbec2d7a2d"
+  },
+  "src/components/app/copy-button.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511243,
+    "ast_hash": "2e9556ab0af829a8f0bcecc362c69419",
+    "semantic_hash": "2e9556ab0af829a8f0bcecc362c69419"
+  },
+  "src/components/app/hero-components.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511262,
+    "ast_hash": "d30a0201995a577c4e2018306bf0b525",
+    "semantic_hash": "d30a0201995a577c4e2018306bf0b525"
+  },
+  "src/components/app/mdx-components.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511286,
+    "ast_hash": "bd0daa57e1b084f5a201df44168b0fdb",
+    "semantic_hash": "bd0daa57e1b084f5a201df44168b0fdb"
+  },
+  "src/components/app/navbar.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511308,
+    "ast_hash": "f9a8439ff85958b32940df41051ca01a",
+    "semantic_hash": "f9a8439ff85958b32940df41051ca01a"
+  },
+  "src/components/app/page.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511332,
+    "ast_hash": "4d19867a91dfd575a1cdb1b6dd24212c",
+    "semantic_hash": "4d19867a91dfd575a1cdb1b6dd24212c"
+  },
+  "src/components/app/pagination.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511353,
+    "ast_hash": "7f6af3f5fab99b5e0363788e495bf2d2",
+    "semantic_hash": "7f6af3f5fab99b5e0363788e495bf2d2"
+  },
+  "src/components/app/pre.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511382,
+    "ast_hash": "acf7f858aa06e4dc05bf76b8dd9d2009",
+    "semantic_hash": "acf7f858aa06e4dc05bf76b8dd9d2009"
+  },
+  "src/components/app/scroll-to-top.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511403,
+    "ast_hash": "4e5f5c2b5f51eecd8ee3af06ff70d293",
+    "semantic_hash": "4e5f5c2b5f51eecd8ee3af06ff70d293"
+  },
+  "src/components/app/search.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511425,
+    "ast_hash": "827a28d57f57026a2ae00f95d39c5a8c",
+    "semantic_hash": "827a28d57f57026a2ae00f95d39c5a8c"
+  },
+  "src/components/app/set-styling-pref.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511444,
+    "ast_hash": "cade2cde62f62c0878202c3dbf1276ec",
+    "semantic_hash": "cade2cde62f62c0878202c3dbf1276ec"
+  },
+  "src/components/app/shadcn-cli-command.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511467,
+    "ast_hash": "ce99eafed29398baf7af278dadb6559d",
+    "semantic_hash": "ce99eafed29398baf7af278dadb6559d"
+  },
+  "src/components/app/showcase-container.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511487,
+    "ast_hash": "a542826aa75f3ce796e75368a6b65ef7",
+    "semantic_hash": "a542826aa75f3ce796e75368a6b65ef7"
+  },
+  "src/components/app/sidebar.tsx": {
+    "mtime": 1789667660.2128634,
+    "seen": 1789690405.0511506,
+    "ast_hash": "90fbb547aefbef941ddddeb7e79c4a5a",
+    "semantic_hash": "90fbb547aefbef941ddddeb7e79c4a5a"
+  },
+  "src/components/app/styling-customizer.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.051153,
+    "ast_hash": "89fe9dd213fe8d75183bfada6c5456b7",
+    "semantic_hash": "89fe9dd213fe8d75183bfada6c5456b7"
+  },
+  "src/components/app/theme-provider.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511556,
+    "ast_hash": "8c848d84725b26d5b68a1145907deab9",
+    "semantic_hash": "8c848d84725b26d5b68a1145907deab9"
+  },
+  "src/components/app/theme-switcher.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511575,
+    "ast_hash": "029f19fbb67dd7dc9e95d0c325037654",
+    "semantic_hash": "029f19fbb67dd7dc9e95d0c325037654"
+  },
+  "src/components/app/toc.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511596,
+    "ast_hash": "8ff58fde39799eba02ccb56c20812cc5",
+    "semantic_hash": "8ff58fde39799eba02ccb56c20812cc5"
+  },
+  "src/components/stars/s1.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511618,
+    "ast_hash": "aad116d0c96dc01c6e53935550ec263b",
+    "semantic_hash": "aad116d0c96dc01c6e53935550ec263b"
+  },
+  "src/components/stars/s10.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511642,
+    "ast_hash": "386fc70f8287af87fd0ca4bce1caf1f7",
+    "semantic_hash": "386fc70f8287af87fd0ca4bce1caf1f7"
+  },
+  "src/components/stars/s11.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511663,
+    "ast_hash": "68a0141dc36d881e13e35a6dd4f3f708",
+    "semantic_hash": "68a0141dc36d881e13e35a6dd4f3f708"
+  },
+  "src/components/stars/s12.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511682,
+    "ast_hash": "1c66be802102b4372cd49c3d0bd8b03d",
+    "semantic_hash": "1c66be802102b4372cd49c3d0bd8b03d"
+  },
+  "src/components/stars/s13.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511708,
+    "ast_hash": "8a81ca677b3f32f8b29756d02cfb7725",
+    "semantic_hash": "8a81ca677b3f32f8b29756d02cfb7725"
+  },
+  "src/components/stars/s14.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511732,
+    "ast_hash": "197908e79c2f6a1892b6f08487ad4286",
+    "semantic_hash": "197908e79c2f6a1892b6f08487ad4286"
+  },
+  "src/components/stars/s15.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511754,
+    "ast_hash": "7123fc227ea92a6c0c8d54cf24a140a6",
+    "semantic_hash": "7123fc227ea92a6c0c8d54cf24a140a6"
+  },
+  "src/components/stars/s16.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511777,
+    "ast_hash": "568cd56c1f49220cd9786df1a18cdfdc",
+    "semantic_hash": "568cd56c1f49220cd9786df1a18cdfdc"
+  },
+  "src/components/stars/s17.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511804,
+    "ast_hash": "6206458c7b31e8285a65da49a992a007",
+    "semantic_hash": "6206458c7b31e8285a65da49a992a007"
+  },
+  "src/components/stars/s18.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511823,
+    "ast_hash": "5d3233fa966f220a0b75ecbc53206597",
+    "semantic_hash": "5d3233fa966f220a0b75ecbc53206597"
+  },
+  "src/components/stars/s19.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511844,
+    "ast_hash": "fa81c7e3ace8c6dfa603ab3fe89d7cb1",
+    "semantic_hash": "fa81c7e3ace8c6dfa603ab3fe89d7cb1"
+  },
+  "src/components/stars/s2.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511868,
+    "ast_hash": "94d05a2e3450bf1826835d7d65dd1bc4",
+    "semantic_hash": "94d05a2e3450bf1826835d7d65dd1bc4"
+  },
+  "src/components/stars/s20.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.051189,
+    "ast_hash": "646018fd266f8b7f1411792443391b28",
+    "semantic_hash": "646018fd266f8b7f1411792443391b28"
+  },
+  "src/components/stars/s21.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511913,
+    "ast_hash": "d11ac2a810f38379b628d6e44502d0c0",
+    "semantic_hash": "d11ac2a810f38379b628d6e44502d0c0"
+  },
+  "src/components/stars/s22.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511937,
+    "ast_hash": "8714c8e9f8f9cf46d2de0fb9b98135d8",
+    "semantic_hash": "8714c8e9f8f9cf46d2de0fb9b98135d8"
+  },
+  "src/components/stars/s23.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511959,
+    "ast_hash": "d1ab92eb8601cd79ff75e7846ed33ee0",
+    "semantic_hash": "d1ab92eb8601cd79ff75e7846ed33ee0"
+  },
+  "src/components/stars/s24.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0511982,
+    "ast_hash": "3ee0e84de796b9a4ae2ea1353f47abc0",
+    "semantic_hash": "3ee0e84de796b9a4ae2ea1353f47abc0"
+  },
+  "src/components/stars/s25.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512006,
+    "ast_hash": "265b2e293b7f9106ff4a6a870619f863",
+    "semantic_hash": "265b2e293b7f9106ff4a6a870619f863"
+  },
+  "src/components/stars/s26.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512025,
+    "ast_hash": "19b499121cfcc5140c551b090e04ae36",
+    "semantic_hash": "19b499121cfcc5140c551b090e04ae36"
+  },
+  "src/components/stars/s27.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512047,
+    "ast_hash": "73f05b9d272710f15bfb294d27b71570",
+    "semantic_hash": "73f05b9d272710f15bfb294d27b71570"
+  },
+  "src/components/stars/s28.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512068,
+    "ast_hash": "62dab153eedecf03b081703c9583d1fd",
+    "semantic_hash": "62dab153eedecf03b081703c9583d1fd"
+  },
+  "src/components/stars/s29.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512092,
+    "ast_hash": "e503ac25389a8bc6f1ce3de8c03a9b0f",
+    "semantic_hash": "e503ac25389a8bc6f1ce3de8c03a9b0f"
+  },
+  "src/components/stars/s3.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512114,
+    "ast_hash": "e4d8ef2b752aad11db95c1d75869ed70",
+    "semantic_hash": "e4d8ef2b752aad11db95c1d75869ed70"
+  },
+  "src/components/stars/s30.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512133,
+    "ast_hash": "2d60678dc62d2c718fa6ab5a6f433e18",
+    "semantic_hash": "2d60678dc62d2c718fa6ab5a6f433e18"
+  },
+  "src/components/stars/s31.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.051216,
+    "ast_hash": "25395d32bac4bab74bd8b54feccf9f5c",
+    "semantic_hash": "25395d32bac4bab74bd8b54feccf9f5c"
+  },
+  "src/components/stars/s32.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512183,
+    "ast_hash": "ffd90182666eed8a9100fb3e159150b5",
+    "semantic_hash": "ffd90182666eed8a9100fb3e159150b5"
+  },
+  "src/components/stars/s33.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512204,
+    "ast_hash": "6dc009a07af3e572223a90a114105950",
+    "semantic_hash": "6dc009a07af3e572223a90a114105950"
+  },
+  "src/components/stars/s34.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512223,
+    "ast_hash": "e236d4b19d2d2af3eb29fb43530f4254",
+    "semantic_hash": "e236d4b19d2d2af3eb29fb43530f4254"
+  },
+  "src/components/stars/s35.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512252,
+    "ast_hash": "376c9a65d3195570f0656e296060f9f5",
+    "semantic_hash": "376c9a65d3195570f0656e296060f9f5"
+  },
+  "src/components/stars/s36.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.051227,
+    "ast_hash": "933177350bdf1386c2b6b837407cd158",
+    "semantic_hash": "933177350bdf1386c2b6b837407cd158"
+  },
+  "src/components/stars/s37.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512292,
+    "ast_hash": "6a2472bdaaff7bdf758ad367c2d2e775",
+    "semantic_hash": "6a2472bdaaff7bdf758ad367c2d2e775"
+  },
+  "src/components/stars/s38.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512311,
+    "ast_hash": "8eca514aba4f2085418a01bfc8311d5b",
+    "semantic_hash": "8eca514aba4f2085418a01bfc8311d5b"
+  },
+  "src/components/stars/s39.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512333,
+    "ast_hash": "f622ece5b8bf9240ad8da41186038b94",
+    "semantic_hash": "f622ece5b8bf9240ad8da41186038b94"
+  },
+  "src/components/stars/s4.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512354,
+    "ast_hash": "39d7e37b7dc2685822d71d2e81d35c3d",
+    "semantic_hash": "39d7e37b7dc2685822d71d2e81d35c3d"
+  },
+  "src/components/stars/s40.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512373,
+    "ast_hash": "6c5556f81834b6b83b3f3efadde7aa57",
+    "semantic_hash": "6c5556f81834b6b83b3f3efadde7aa57"
+  },
+  "src/components/stars/s5.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512397,
+    "ast_hash": "1306c5fcc6b86c4d104e19a0b3ae8f0b",
+    "semantic_hash": "1306c5fcc6b86c4d104e19a0b3ae8f0b"
+  },
+  "src/components/stars/s6.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512424,
+    "ast_hash": "d8237071e4913ef67a55e44e015e8867",
+    "semantic_hash": "d8237071e4913ef67a55e44e015e8867"
+  },
+  "src/components/stars/s7.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512445,
+    "ast_hash": "257068eff8c52638b3e3bf3a76f9a721",
+    "semantic_hash": "257068eff8c52638b3e3bf3a76f9a721"
+  },
+  "src/components/stars/s8.tsx": {
+    "mtime": 1789667660.2168634,
+    "seen": 1789690405.0512466,
+    "ast_hash": "67f5b8cfc9c3938f0c2c8c8dfd7c47a6",
+    "semantic_hash": "67f5b8cfc9c3938f0c2c8c8dfd7c47a6"
+  },
+  "src/components/stars/s9.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512493,
+    "ast_hash": "22eb64a0793e846cfd6acf12b24064e4",
+    "semantic_hash": "22eb64a0793e846cfd6acf12b24064e4"
+  },
+  "src/components/ui/accordion.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512512,
+    "ast_hash": "493af941faaba463334ff6c836800ebc",
+    "semantic_hash": "493af941faaba463334ff6c836800ebc"
+  },
+  "src/components/ui/alert-dialog.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512533,
+    "ast_hash": "5a1ddc63b8c4b1311a841fb85e792a6e",
+    "semantic_hash": "5a1ddc63b8c4b1311a841fb85e792a6e"
+  },
+  "src/components/ui/alert.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512552,
+    "ast_hash": "4918c7092b7e0fb2ee150dea90548609",
+    "semantic_hash": "4918c7092b7e0fb2ee150dea90548609"
+  },
+  "src/components/ui/avatar.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512576,
+    "ast_hash": "0885aa896a759ea209282afdec721f07",
+    "semantic_hash": "0885aa896a759ea209282afdec721f07"
+  },
+  "src/components/ui/badge.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512598,
+    "ast_hash": "4125da8c4199423c7ce666c5d8c125d1",
+    "semantic_hash": "4125da8c4199423c7ce666c5d8c125d1"
+  },
+  "src/components/ui/breadcrumb.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512617,
+    "ast_hash": "6643a24b95de0672aba5a13f72aca85b",
+    "semantic_hash": "6643a24b95de0672aba5a13f72aca85b"
+  },
+  "src/components/ui/button.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051264,
+    "ast_hash": "3bfaaf822bcca252eb145a9c382e6606",
+    "semantic_hash": "3bfaaf822bcca252eb145a9c382e6606"
+  },
+  "src/components/ui/calendar.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512667,
+    "ast_hash": "4503c927907b938caf74aba4bc8ba3d8",
+    "semantic_hash": "4503c927907b938caf74aba4bc8ba3d8"
+  },
+  "src/components/ui/card.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512688,
+    "ast_hash": "048d9eeec83c49a46766efd0c8e683bc",
+    "semantic_hash": "048d9eeec83c49a46766efd0c8e683bc"
+  },
+  "src/components/ui/carousel.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512712,
+    "ast_hash": "f1cf80a182fb870fc9d32d7ac9079114",
+    "semantic_hash": "f1cf80a182fb870fc9d32d7ac9079114"
+  },
+  "src/components/ui/chart.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512736,
+    "ast_hash": "de26e80bd2cca9fb6c24605fb8252639",
+    "semantic_hash": "de26e80bd2cca9fb6c24605fb8252639"
+  },
+  "src/components/ui/checkbox.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512762,
+    "ast_hash": "de74258729d893a29edd66012555c854",
+    "semantic_hash": "de74258729d893a29edd66012555c854"
+  },
+  "src/components/ui/collapsible.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512788,
+    "ast_hash": "24187a689cc5762c939d41453f2c7566",
+    "semantic_hash": "24187a689cc5762c939d41453f2c7566"
+  },
+  "src/components/ui/combobox.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512817,
+    "ast_hash": "c210e96673b640bf103b27ad5411b5e2",
+    "semantic_hash": "c210e96673b640bf103b27ad5411b5e2"
+  },
+  "src/components/ui/command.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512836,
+    "ast_hash": "07388e568936cc919633adfb9f44a9e6",
+    "semantic_hash": "07388e568936cc919633adfb9f44a9e6"
+  },
+  "src/components/ui/context-menu.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051286,
+    "ast_hash": "2beac7abd55c561567826aaaf74cc70a",
+    "semantic_hash": "2beac7abd55c561567826aaaf74cc70a"
+  },
+  "src/components/ui/data-table.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512886,
+    "ast_hash": "bff9df5d7fc3fe6da42f17dde3d269b3",
+    "semantic_hash": "bff9df5d7fc3fe6da42f17dde3d269b3"
+  },
+  "src/components/ui/dialog.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512912,
+    "ast_hash": "4b662556db763043451b182f7c825517",
+    "semantic_hash": "4b662556db763043451b182f7c825517"
+  },
+  "src/components/ui/drawer.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512938,
+    "ast_hash": "5522a0c02b0dd79c19c21fe032242474",
+    "semantic_hash": "5522a0c02b0dd79c19c21fe032242474"
+  },
+  "src/components/ui/dropdown-menu.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512962,
+    "ast_hash": "0fd72c622f1d3797525a0a98ce13c7a9",
+    "semantic_hash": "0fd72c622f1d3797525a0a98ce13c7a9"
+  },
+  "src/components/ui/form.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0512989,
+    "ast_hash": "59bce18e1e9d925a4f3be6879879c25e",
+    "semantic_hash": "59bce18e1e9d925a4f3be6879879c25e"
+  },
+  "src/components/ui/hover-card.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513015,
+    "ast_hash": "1cb41df962706b0f44a346c01d85b4fe",
+    "semantic_hash": "1cb41df962706b0f44a346c01d85b4fe"
+  },
+  "src/components/ui/image-card.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051304,
+    "ast_hash": "fd9be891e0afbe6f2f08f41950909c6d",
+    "semantic_hash": "fd9be891e0afbe6f2f08f41950909c6d"
+  },
+  "src/components/ui/input-otp.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513067,
+    "ast_hash": "a75c224eef5c0c869f50abe128ae20b2",
+    "semantic_hash": "a75c224eef5c0c869f50abe128ae20b2"
+  },
+  "src/components/ui/input.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513098,
+    "ast_hash": "65d85019f1c8f080e5258b217db2705a",
+    "semantic_hash": "65d85019f1c8f080e5258b217db2705a"
+  },
+  "src/components/ui/label.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513132,
+    "ast_hash": "521e975a3edb8cffb336b17e4e6f9d58",
+    "semantic_hash": "521e975a3edb8cffb336b17e4e6f9d58"
+  },
+  "src/components/ui/marquee.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513158,
+    "ast_hash": "7959e82c22fab3a6ae61fb71fc32294c",
+    "semantic_hash": "7959e82c22fab3a6ae61fb71fc32294c"
+  },
+  "src/components/ui/menubar.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513182,
+    "ast_hash": "501a3bfed95f01214033e4d590895d5a",
+    "semantic_hash": "501a3bfed95f01214033e4d590895d5a"
+  },
+  "src/components/ui/navigation-menu.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051321,
+    "ast_hash": "0edf18175fa2622bf4a11ddb7a1bab23",
+    "semantic_hash": "0edf18175fa2622bf4a11ddb7a1bab23"
+  },
+  "src/components/ui/pagination.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513234,
+    "ast_hash": "2e590436018e56d1e4dc5075e0de7580",
+    "semantic_hash": "2e590436018e56d1e4dc5075e0de7580"
+  },
+  "src/components/ui/popover.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051325,
+    "ast_hash": "f065dfb45f5c4cbd8ff2b9a503bd1ee5",
+    "semantic_hash": "f065dfb45f5c4cbd8ff2b9a503bd1ee5"
+  },
+  "src/components/ui/progress.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513277,
+    "ast_hash": "654c04f33b77f3ad7b7402c8ac56aa50",
+    "semantic_hash": "654c04f33b77f3ad7b7402c8ac56aa50"
+  },
+  "src/components/ui/radio-group.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513303,
+    "ast_hash": "815089aa67f1a1f55ffa84c9c2da4ad8",
+    "semantic_hash": "815089aa67f1a1f55ffa84c9c2da4ad8"
+  },
+  "src/components/ui/resizable.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051333,
+    "ast_hash": "e595229d3f169996b63a69c031bb6792",
+    "semantic_hash": "e595229d3f169996b63a69c031bb6792"
+  },
+  "src/components/ui/scroll-area.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513353,
+    "ast_hash": "0a4fa2f19f54691ababac21ecf23f7f1",
+    "semantic_hash": "0a4fa2f19f54691ababac21ecf23f7f1"
+  },
+  "src/components/ui/select.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051338,
+    "ast_hash": "4efe947c4cab824932dd229670c95624",
+    "semantic_hash": "4efe947c4cab824932dd229670c95624"
+  },
+  "src/components/ui/sheet.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.05134,
+    "ast_hash": "8c28c195d77f5b6c23b243e62aa98b9d",
+    "semantic_hash": "8c28c195d77f5b6c23b243e62aa98b9d"
+  },
+  "src/components/ui/sidebar.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051342,
+    "ast_hash": "96cd9dcb71002461705275621975d4c5",
+    "semantic_hash": "96cd9dcb71002461705275621975d4c5"
+  },
+  "src/components/ui/skeleton.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513446,
+    "ast_hash": "ca726dab4e53d9b6b5efed8ca2ee3a9b",
+    "semantic_hash": "ca726dab4e53d9b6b5efed8ca2ee3a9b"
+  },
+  "src/components/ui/slider.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513468,
+    "ast_hash": "ac8163b9a47068f733f02782cd84170d",
+    "semantic_hash": "ac8163b9a47068f733f02782cd84170d"
+  },
+  "src/components/ui/sonner.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513492,
+    "ast_hash": "544fe76e89f7513f32fd86e2e6626670",
+    "semantic_hash": "544fe76e89f7513f32fd86e2e6626670"
+  },
+  "src/components/ui/switch.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513515,
+    "ast_hash": "4dbb76d0c81f8a4f8629ef8830981b5b",
+    "semantic_hash": "4dbb76d0c81f8a4f8629ef8830981b5b"
+  },
+  "src/components/ui/table.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051355,
+    "ast_hash": "4b3326a126dbf2cfd2d6ae7b58092c56",
+    "semantic_hash": "4b3326a126dbf2cfd2d6ae7b58092c56"
+  },
+  "src/components/ui/tabs.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051357,
+    "ast_hash": "548ba3de3f755c567cd48186ada7125c",
+    "semantic_hash": "548ba3de3f755c567cd48186ada7125c"
+  },
+  "src/components/ui/textarea.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513597,
+    "ast_hash": "4680d9651c6774b959cd0315a29f33f3",
+    "semantic_hash": "4680d9651c6774b959cd0315a29f33f3"
+  },
+  "src/components/ui/tooltip.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513616,
+    "ast_hash": "ab0f74a27f03350021ef30a31d16ea66",
+    "semantic_hash": "ab0f74a27f03350021ef30a31d16ea66"
+  },
+  "src/lib/utils.ts": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.051364,
+    "ast_hash": "d450a6d07dbddedf3f55b7bdcd6e8615",
+    "semantic_hash": "d450a6d07dbddedf3f55b7bdcd6e8615"
+  },
+  "src/main.tsx": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513663,
+    "ast_hash": "787e5a07efeb2bf6209d5937195f2f68",
+    "semantic_hash": "787e5a07efeb2bf6209d5937195f2f68"
+  },
+  "tailwind.config.js": {
+    "mtime": 1789667660.2208636,
+    "seen": 1789690405.0513685,
+    "ast_hash": "dc356c1d50811abb73d46b58157fc735",
+    "semantic_hash": "dc356c1d50811abb73d46b58157fc735"
+  },
+  "tsconfig.app.json": {
+    "mtime": 1789667660.2248635,
+    "seen": 1789690405.0513704,
+    "ast_hash": "4d916ff2f617b3fea9461682002b87de",
+    "semantic_hash": "4d916ff2f617b3fea9461682002b87de"
+  },
+  "tsconfig.json": {
+    "mtime": 1789667660.2248635,
+    "seen": 1789690405.0513725,
+    "ast_hash": "a3d39fa780ebff65444de257f291ce6c",
+    "semantic_hash": "a3d39fa780ebff65444de257f291ce6c"
+  },
+  "tsconfig.node.json": {
+    "mtime": 1789667660.2248635,
+    "seen": 1789690405.0513752,
+    "ast_hash": "f9cb81ddcea69ffdab672fc8c48dca66",
+    "semantic_hash": "f9cb81ddcea69ffdab672fc8c48dca66"
+  },
+  "vite.config.ts": {
+    "mtime": 1789667660.2248635,
+    "seen": 1789690405.0513778,
+    "ast_hash": "8bdeb917b77f85a1962cf81e353f5a7a",
+    "semantic_hash": "8bdeb917b77f85a1962cf81e353f5a7a"
+  }
+}

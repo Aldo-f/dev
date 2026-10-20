@@ -1,0 +1,536 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "id": "lib_repo_ops",
+      "label": "repo_ops.sh",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "repo_ops.sh",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_repo_ops_clone_repo",
+      "label": "clone_repo()",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "clone_repo()",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L9"
+    },
+    {
+      "id": "lib_repo_ops_detect_stack",
+      "label": "detect_stack()",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "detect_stack()",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L43"
+    },
+    {
+      "id": "lib_repo_ops_run_cleanup",
+      "label": "run_cleanup()",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "run_cleanup()",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L51"
+    },
+    {
+      "id": "lib_repo_ops_sh__entry",
+      "label": "repo_ops.sh script",
+      "_origin": "ast",
+      "community": 0,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "repo_ops.sh script",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "cleanup_master",
+      "label": "cleanup-master.sh",
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "cleanup-master.sh",
+      "source_file": "cleanup-master.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "cleanup_master_hermes_ask",
+      "label": "hermes_ask()",
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "hermes_ask()",
+      "source_file": "cleanup-master.sh",
+      "source_location": "L72"
+    },
+    {
+      "id": "cleanup_master_sh__entry",
+      "label": "cleanup-master.sh script",
+      "_origin": "ast",
+      "community": 1,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "cleanup-master.sh script",
+      "source_file": "cleanup-master.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_discovery",
+      "label": "discovery.sh",
+      "_origin": "ast",
+      "community": 2,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "discovery.sh",
+      "source_file": "lib/discovery.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_discovery_discover_repos",
+      "label": "discover_repos()",
+      "_origin": "ast",
+      "community": 2,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "discover_repos()",
+      "source_file": "lib/discovery.sh",
+      "source_location": "L10"
+    },
+    {
+      "id": "lib_discovery_sh__entry",
+      "label": "discovery.sh script",
+      "_origin": "ast",
+      "community": 2,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "discovery.sh script",
+      "source_file": "lib/discovery.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_logging",
+      "label": "logging.sh",
+      "_origin": "ast",
+      "community": 3,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "logging.sh",
+      "source_file": "lib/logging.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_logging_sh__entry",
+      "label": "logging.sh script",
+      "_origin": "ast",
+      "community": 3,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "logging.sh script",
+      "source_file": "lib/logging.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_logging_write_log",
+      "label": "write_log()",
+      "_origin": "ast",
+      "community": 3,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_function"
+      },
+      "norm_label": "write_log()",
+      "source_file": "lib/logging.sh",
+      "source_location": "L11"
+    },
+    {
+      "id": "apply_readme_template",
+      "label": "apply-readme-template.sh",
+      "_origin": "ast",
+      "community": 4,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "apply-readme-template.sh",
+      "source_file": "apply-readme-template.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "apply_readme_template_sh__entry",
+      "label": "apply-readme-template.sh script",
+      "_origin": "ast",
+      "community": 4,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "apply-readme-template.sh script",
+      "source_file": "apply-readme-template.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "cleanup_test",
+      "label": "cleanup-test.sh",
+      "_origin": "ast",
+      "community": 5,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "cleanup-test.sh",
+      "source_file": "cleanup-test.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "cleanup_test_sh__entry",
+      "label": "cleanup-test.sh script",
+      "_origin": "ast",
+      "community": 5,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "cleanup-test.sh script",
+      "source_file": "cleanup-test.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "generate_final_template",
+      "label": "generate-final-template.sh",
+      "_origin": "ast",
+      "community": 6,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "generate-final-template.sh",
+      "source_file": "generate-final-template.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "generate_final_template_sh__entry",
+      "label": "generate-final-template.sh script",
+      "_origin": "ast",
+      "community": 6,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "generate-final-template.sh script",
+      "source_file": "generate-final-template.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_env",
+      "label": "env.sh",
+      "_origin": "ast",
+      "community": 7,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "env.sh",
+      "source_file": "lib/env.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "lib_env_sh__entry",
+      "label": "env.sh script",
+      "_origin": "ast",
+      "community": 7,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "env.sh script",
+      "source_file": "lib/env.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "verify_setup",
+      "label": "verify-setup.sh",
+      "_origin": "ast",
+      "community": 8,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "norm_label": "verify-setup.sh",
+      "source_file": "verify-setup.sh",
+      "source_location": "L1"
+    },
+    {
+      "id": "verify_setup_sh__entry",
+      "label": "verify-setup.sh script",
+      "_origin": "ast",
+      "community": 8,
+      "file_type": "code",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "norm_label": "verify-setup.sh script",
+      "source_file": "verify-setup.sh",
+      "source_location": "L1"
+    }
+  ],
+  "links": [
+    {
+      "source": "cleanup_master_sh__entry",
+      "target": "cleanup_master_hermes_ask",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "cleanup-master.sh",
+      "source_location": "L292",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_repo_ops_run_cleanup",
+      "target": "lib_repo_ops_detect_stack",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "apply_readme_template",
+      "target": "apply_readme_template_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apply-readme-template.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "cleanup_master",
+      "target": "cleanup_master_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cleanup-master.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "cleanup_test",
+      "target": "cleanup_test_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cleanup-test.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "generate_final_template",
+      "target": "generate_final_template_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "generate-final-template.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_discovery",
+      "target": "lib_discovery_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/discovery.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_env",
+      "target": "lib_env_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/env.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_logging",
+      "target": "lib_logging_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/logging.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_repo_ops",
+      "target": "lib_repo_ops_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "verify_setup",
+      "target": "verify_setup_sh__entry",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "verify-setup.sh",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "cleanup_master",
+      "target": "cleanup_master_hermes_ask",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "cleanup-master.sh",
+      "source_location": "L72",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_discovery",
+      "target": "lib_discovery_discover_repos",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/discovery.sh",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_logging",
+      "target": "lib_logging_write_log",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/logging.sh",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_repo_ops",
+      "target": "lib_repo_ops_detect_stack",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L43",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_repo_ops",
+      "target": "lib_repo_ops_run_cleanup",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L51",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_repo_ops",
+      "target": "lib_repo_ops_clone_repo",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/repo_ops.sh",
+      "source_location": "L9",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "2f7696a5b6991046fbc1699a94cc47ec17434e72"
+}
