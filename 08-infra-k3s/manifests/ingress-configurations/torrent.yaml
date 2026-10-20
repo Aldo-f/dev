@@ -10,7 +10,7 @@ spec:
   - match: Host(`torrent.aldof.duckdns.org`)
     kind: Rule
     services:
-    - name: torrent
-      port: 8091
+    - name: qbittorrent
+      port: 8080
   tls:
-    secretName: torrent-tls-secret
+    secretName: aldof-domains-tls

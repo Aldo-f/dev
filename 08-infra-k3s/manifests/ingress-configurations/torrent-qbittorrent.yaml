@@ -7,10 +7,10 @@ spec:
   entryPoints:
   - websecure
   routes:
-  - match: Host(`torrent.aldof.duckdns.org`) || Host(`qbittorrent.aldof.duckdns.org`)
+  - match: Host(`qbittorrent.aldof.duckdns.org`)
     kind: Rule
     services:
     - name: qbittorrent
       port: 8080
   tls:
-    certResolver: duckdns-resolver
+    secretName: aldof-domains-tls
