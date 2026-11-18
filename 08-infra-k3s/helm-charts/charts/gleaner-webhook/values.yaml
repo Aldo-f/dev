@@ -1,0 +1,109 @@
+replicaCount: 1
+
+image:
+  repository: gleaner-webhook
+  pullPolicy: IfNotPresent
+  tag: "v9"
+
+imagePullSecrets: []
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  fsGroup: 1000
+
+securityContext:
+  allowPrivilegeEscalation: false
+  capabilities:
+    drop:
+      - ALL
+  readOnlyRootFilesystem: true
+
+service:
+  type: ClusterIP
+  port: 8000
+
+ingress:
+  enabled: true
+  className: "traefik"
+  annotations:
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+    traefik.ingress.kubernetes.io/router.entrypoints: "websecure"
+  hosts:
+    - host: gleaner.aldof.duckdns.org
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: gleaner-webhook-tls
+      hosts:
+        - gleaner.aldof.duckdns.org
+
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+autoscaling:
+  enabled: false
+
+nodeSelector:
+  kubernetes.io/arch: arm64
+  node-role.kubernetes.io/control-plane: ""
+
+tolerations:
+  - key: "node-role.kubernetes.io/control-plane"
+    operator: "Exists"
+    effect: "NoSchedule"
+
+affinity: {}
+
+# Application configuration
+# All secret values are injected from the k8s Secret `gleaner-webhook-secrets`
+# via envFrom secretRef (see templates/deployment.yaml). Do NOT put real
+# secrets in this file — the Secret object is created out-of-band with kubectl.
+env:
+  STORAGE_ROOT: "/data/gmail-attachments"
+  PUBLIC_BASE_URL: "https://gleaner.aldof.duckdns.org"
+  SMTP_HOST: "mailrelay"
+  SMTP_PORT: "25"
+  SMTP_FROM: "aldo.fieuw@gmail.com"
+  SMTP_FROM_NAME: "Gleaner"
+  RETENTION_DAYS: "0"
+
+# Persistent volume for attachments
+persistence:
+  enabled: true
+  storageClass: "local-path"
+  accessMode: ReadWriteOnce
+  size: 10Gi
+  existingClaim: ""
+
+# Liveness/readiness probes
+livenessProbe:
+  httpGet:
+    path: /health
+    port: http
+  initialDelaySeconds: 10
+  periodSeconds: 30
+
+readinessProbe:
+  httpGet:
+    path: /health
+    port: http
+  initialDelaySeconds: 5
+  periodSeconds: 10

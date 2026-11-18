@@ -1,0 +1,16 @@
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: gleaner-webhook
+  namespace: default
+spec:
+  entryPoints:
+    - websecure
+  routes:
+    - match: Host(`gleaner.aldof.duckdns.org`)
+      kind: Rule
+      services:
+        - name: gleaner-webhook
+          port: 8000
+  tls:
+    secretName: gleaner-webhook-tls
