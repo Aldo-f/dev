@@ -76,6 +76,11 @@ spec:
             - name: http
               containerPort: 8000
               protocol: TCP
+          env:
+            {{- range $key, $value := .Values.env }}
+            - name: {{ $key }}
+              value: {{ $value | quote }}
+            {{- end }}
           envFrom:
             - secretRef:
                 name: gleaner-webhook-secrets

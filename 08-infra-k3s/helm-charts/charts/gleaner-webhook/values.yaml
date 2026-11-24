@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: gleaner-webhook
   pullPolicy: IfNotPresent
-  tag: "v9"
+  tag: "v11"
 
 imagePullSecrets: []
 
@@ -73,17 +73,19 @@ tolerations:
 affinity: {}
 
 # Application configuration
-# All secret values are injected from the k8s Secret `gleaner-webhook-secrets`
-# via envFrom secretRef (see templates/deployment.yaml). Do NOT put real
-# secrets in this file — the Secret object is created out-of-band with kubectl.
+# Non-secret values are injected via envFrom/ConfigMap or rendered in deployment.yaml.
+# Secrets (including GOOGLE_CLIENT_SECRET) come from Secret `gleaner-webhook-secrets`.
 env:
   STORAGE_ROOT: "/data/gmail-attachments"
   PUBLIC_BASE_URL: "https://gleaner.aldof.duckdns.org"
+  GOOGLE_CLIENT_ID: "1097131489283-kgt76q4ce8onkuhmo1fjh5ur06hkehfq.apps.googleusercontent.com"
+  GOOGLE_REDIRECT_URI: "https://gleaner.aldof.duckdns.org/auth/google/callback"
   SMTP_HOST: "mailrelay"
   SMTP_PORT: "25"
   SMTP_FROM: "aldo.fieuw@gmail.com"
   SMTP_FROM_NAME: "Gleaner"
   RETENTION_DAYS: "0"
+  SYNC_MAX_MESSAGES: "50"
 
 # Persistent volume for attachments
 persistence:
