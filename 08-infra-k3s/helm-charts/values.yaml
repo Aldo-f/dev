@@ -1,0 +1,819 @@
+global:
+  imagePullPolicy: IfNotPresent
+  labels:
+    app.kubernetes.io/managed-by: helm
+  namespace: default
+  nodeSelector:
+    kubernetes.io/hostname: pi5
+  tolerations:
+  - effect: NoSchedule
+    key: node.kubernetes.io/disk-pressure
+    operator: Exists
+global:
+  securityContext:
+    runAsUser: 999
+    runAsGroup: 999
+    fsGroup: 999
+serviceEndpoints:
+- address: 10.43.221.7
+  name: freellmmapi-endpoint
+  port: 3001
+  serviceName: freellmapi
+- address: 10.43.221.8
+  name: homepage-endpoint
+  port: 3000
+  serviceName: homepage
+- address: 10.43.221.9
+  name: jellyfin-endpoint
+  port: 8096
+  serviceName: jellyfin
+- address: 10.43.221.10
+  name: openai-endpoint
+  port: 11434
+  serviceName: ollama
+- address: 10.43.221.11
+  name: opencode-endpoint
+  port: 3000
+  serviceName: opencode
+- address: 10.43.221.12
+  name: rag-endpoint
+  port: 8000
+  serviceName: rag
+- address: 10.43.221.13
+  name: stantonius-endpoint
+  port: 8080
+  serviceName: stantonius
+- address: 10.43.221.14
+  name: toolbox-endpoint
+  port: 3000
+  serviceName: toolbox
+- address: 10.43.221.15
+  name: urbanfix-endpoint
+  port: 3000
+  serviceName: urbanfix
+- address: 10.43.221.16
+  name: wordpress-endpoint
+  port: 80
+  serviceName: wordpress
+clocky:
+  enabled: true
+  image: ghcr.io/aldo-f/clock:latest
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 0
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app/data
+    name: data
+  volumes:
+  - emptyDir: {}
+    name: data
+freellmapi:
+  enabled: false
+  env:
+  - name: OPENAI_API_KEY
+    valueFrom:
+      secretKeyRef:
+        key: openai_api_key
+        name: freellmapi-secrets
+  - name: DATABASE_URL
+    value: /config/data.sqlite
+  - name: ENCRYPTION_KEY
+    value: "da4e3dbdde7f9bb50e718992c65f31aa8cec784b6161f2e2d48f36a7fb2f4597"
+  image: ghcr.io/tashfeenahmed/freellmapi:v0.16.11
+  ingressRoute:
+    enabled: true
+    host: freellm.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3001
+    name: http
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: freellmapi-config
+    size: 1Gi
+    storageClass: local-path
+  replicas: 1
+  service:
+    port: 3001
+    targetPort: 3001
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /config
+    name: config
+  - mountPath: /files
+    name: media
+  volumes:
+  - name: config
+    persistentVolumeClaim:
+      claimName: freellmapi-config
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/data/aldo/files
+      type: Directory
+    name: media
+homepage:
+  enabled: true
+  env:
+  - name: PUID
+    value: '0'
+  - name: PGID
+    value: '0'
+  - name: TZ
+    value: Europe/Amsterdam
+  image: ghcr.io/gethomepage/homepage:v2.6.0
+  ingressRoute:
+    enabled: true
+    host: aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /config
+    name: config
+  - mountPath: /mnt/media
+    name: media
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-homepage/config
+      type: Directory
+    name: config
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/data/aldo/files
+      type: Directory
+    name: media
+interest-calculator:
+  enabled: true
+  env:
+  - name: NODE_ENV
+    value: production
+  image: oven/bun:latest
+  ingressRoute:
+    enabled: true
+    host: interest.aldof.duckdns.org
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: app
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-interest-calculator/dist
+      type: Directory
+    name: app
+  command:
+  - sh
+  - -c
+  - "cd /app && node server.cjs"
+jellyfin:
+  enabled: true
+  env:
+  - name: JELLYFIN_DATA_DIR
+    value: /tmp/data
+  - name: TZ
+    value: Europe/Amsterdam
+  image: jellyfin/jellyfin:10.9.11
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 8096
+    hostPort: 8096
+    name: http
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: jellyfin-config
+    size: 5Gi
+    storageClass: local-path
+  replicas: 1
+  service:
+    port: 8096
+    targetPort: 8096
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /tmp/data
+    name: config
+  - mountPath: /media
+    name: media
+  volumes:
+  - name: config
+    persistentVolumeClaim:
+      claimName: jellyfin-config
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/data/aldo/files/Media
+      type: Directory
+    name: media
+mailrelay:
+  enabled: false
+  env:
+  - name: SMTP_RELAY_HOST
+    value: smtp.gmail.com
+  - name: SMTP_RELAY_PORT
+    value: '587'
+  image: aldo-f/mailrelay:latest
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 2525
+    name: smtp
+    protocol: TCP
+  replicas: 1
+  service:
+    name: smtp
+    port: 2525
+    targetPort: 2525
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: data
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-mailrelay
+      type: Directory
+    name: data
+nextcloud:
+  enabled: true
+  env:
+  - name: MYSQL_HOST
+    value: nextcloud-db
+  - name: REDIS_HOST
+    value: nextcloud-redis
+  - name: NEXTCLOUD_TRUSTED_DOMAINS
+    value: aldof.duckdns.org
+  image: nextcloud:30-fpm
+  ingressRoute:
+    enabled: true
+    host: nextcloud.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 80
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 80
+    targetPort: 80
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /var/www/html/data
+    name: data
+  - mountPath: /var/www/html
+    name: src
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/data
+      type: DirectoryOrCreate
+    name: data
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/www
+      type: DirectoryOrCreate
+    name: src
+nextcloud-db:
+  enabled: true
+  env:
+  - name: MYSQL_ROOT_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_root_password
+        name: nextcloud-db-secrets
+  - name: MYSQL_DATABASE
+    value: nextcloud
+  - name: MYSQL_USER
+    value: nextcloud
+  - name: MYSQL_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_password
+        name: nextcloud-db-secrets
+  image: mariadb:11.4
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 3306
+    name: mysql
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3306
+    targetPort: 3306
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /var/lib/mysql
+    name: data
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/db
+      type: DirectoryOrCreate
+    name: data
+bookstack-db:
+  enabled: true
+  env:
+  - name: MYSQL_ROOT_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_root_password
+        name: bookstack-db-secrets
+  - name: MYSQL_DATABASE
+    value: bookstack
+  - name: MYSQL_USER
+    value: bookstack
+  - name: MYSQL_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_password
+        name: bookstack-db-secrets
+  image: mariadb:11.4
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 3306
+    name: mysql
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3306
+    targetPort: 3306
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /var/lib/mysql
+    name: data
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/bookstack-db
+      type: DirectoryOrCreate
+    name: data
+nextcloud-redis:
+  enabled: true
+  image: redis:7-alpine
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 6379
+    name: redis
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 6379
+    targetPort: 6379
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /data
+    name: data
+  volumes:
+  - emptyDir: {}
+    name: data
+nocturna:
+  enabled: false
+  env:
+  - name: NODE_ENV
+    value: production
+  image: ghcr.io/aldo-f/nocturna:latest
+  ingressRoute:
+    enabled: true
+    host: nocturna.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: config
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-nocturna
+      type: Directory
+    name: config
+openviking:
+  enabled: false
+  env:
+  - name: MODEL_DIR
+    value: /config/models
+  image: ghcr.io/steveseguin/openviking:latest
+  ingressRoute:
+    enabled: true
+    host: oviking.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 8000
+    name: http
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: openviking-config
+    size: 2Gi
+    storageClass: local-path
+  replicas: 1
+  service:
+    port: 8000
+    targetPort: 8000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /config
+    name: config
+  - mountPath: /models
+    name: models
+  volumes:
+  - name: config
+    persistentVolumeClaim:
+      claimName: openviking-config
+  - hostPath:
+      path: /mnt/HDD1/dev/02-ai-okf-home-lab/models
+      type: Directory
+    name: models
+qbittorrent:
+  enabled: true
+  env:
+  - name: PUID
+    value: '0'
+  - name: PGID
+    value: '0'
+  - name: TZ
+    value: Europe/Amsterdam
+  - name: WEBUI_PORT
+    value: '8080'
+  image: lscr.io/linuxserver/qbittorrent:5.2.3
+  ingressRoute:
+    enabled: true
+    host: torrent.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 8080
+    name: http
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: qbittorrent-config
+    size: 2Gi
+    storageClass: local-path
+  replicas: 1
+  service:
+    port: 8080
+    targetPort: 8080
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /config
+    name: config
+  - mountPath: /downloads
+    name: downloads
+  volumes:
+  - name: config
+    persistentVolumeClaim:
+      claimName: qbittorrent-config
+  - hostPath:
+      path: /mnt/HDD1/services/nextcloud/data/aldo/files
+      type: DirectoryOrCreate
+    name: downloads
+seafile:
+  enabled: true
+  env:
+  - name: DB_HOST
+    value: seafile-db
+  - name: DB_ROOT_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_root_password
+        name: seafile-db-secrets
+  - name: SEAFILE_ADMIN_EMAIL
+    value: admin@aldof.duckdns.org
+  - name: SEAFILE_ADMIN_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: seafile_admin_password
+        name: seafile-db-secrets
+  image: seafileltd/seafile-mc:latest
+  ingressRoute:
+    enabled: true
+    host: seafile.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 80
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 80
+    targetPort: 80
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /shared
+    name: data
+  - mountPath: /mnt/shared
+    name: config
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/seafile-data
+      type: DirectoryOrCreate
+    name: data
+  - hostPath:
+      path: /mnt/HDD1/dev/05-media-seafile
+      type: DirectoryOrCreate
+    name: config
+seafile-db:
+  enabled: true
+  env:
+  - name: MYSQL_ROOT_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_root_password
+        name: seafile-db-secrets
+  - name: MYSQL_USER
+    value: seafile
+  - name: MYSQL_PASSWORD
+    valueFrom:
+      secretKeyRef:
+        key: mysql_password
+        name: seafile-db-secrets
+  image: mariadb:10.11
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 3306
+    name: mysql
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3306
+    targetPort: 3306
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /var/lib/mysql
+    name: data
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/seafile-db
+      type: DirectoryOrCreate
+    name: data
+seafile-memcached:
+  enabled: true
+  image: memcached:1.6-alpine
+  ingressRoute:
+    enabled: false
+  ports:
+  - containerPort: 11211
+    name: memcached
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 11211
+    targetPort: 11211
+    type: ClusterIP
+serverkit:
+  enabled: false
+  env:
+  - name: NODE_ENV
+    value: production
+  image: ghcr.io/aldo-f/serverkit:latest
+  ingressRoute:
+    enabled: true
+    host: serverkit.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: serverkit-config
+    size: 1Gi
+    storageClass: local-path
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: config
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-serverkit
+      type: Directory
+    name: config
+toolbox:
+  enabled: true
+  env:
+  - name: NODE_ENV
+    value: production
+  image: ghcr.io/aldo-f/a-toolbox:latest
+  ingressRoute:
+    enabled: true
+    host: toolbox.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: config
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-toolbox
+      type: Directory
+    name: config
+urbanfix:
+  enabled: true
+  env:
+  - name: NODE_ENV
+    value: production
+  - name: DB_BACKEND
+    value: postgres
+  - name: PG_HOST
+    value: postgres
+  - name: PG_PORT
+    value: "5432"
+  - name: PG_USER
+    value: urbanfix
+  - name: PG_PASSWORD
+    value: "urbanfix123"
+  - name: PG_DATABASE
+    value: urbanfix
+  image: localhost:5001/urbanfix:prod
+  ingressRoute:
+    enabled: true
+    host: urbanfix.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 3000
+    name: http
+    protocol: TCP
+  replicas: 1
+  service:
+    port: 3000
+    targetPort: 3000
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /app
+    name: config
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/dev/06-apps-urbanfix
+      type: Directory
+    name: config
+vaultwarden:
+  enabled: true
+  env:
+  - name: DOMAIN
+    value: 'https://vault.aldof.duckdns.org'
+  - name: ROCKET_PORT
+    value: '80'
+  - name: SIGNUPS_ALLOWED
+    value: 'false'
+  - name: SMTP_FROM
+    value: 'aldo.fieuw@gmail.com'
+  - name: SMTP_FROM_NAME
+    value: 'Vaultwarden'
+  - name: SMTP_HOST
+    value: 'smtp.gmail.com'
+  - name: SMTP_PASSWORD
+    value: '[REDACTED]'
+  - name: SMTP_PORT
+    value: '587'
+  - name: SMTP_SECURITY
+    value: 'starttls'
+  - name: SMTP_USERNAME
+    value: 'aldo.fieuw@gmail.com'
+  - name: TRUSTED_PROXIES
+    value: '0.0.0.0/0,127.0.0.1/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16,::/0'
+  - name: WEBSOCKET_ENABLED
+    value: 'true'
+  - name: TZ
+    value: Europe/Amsterdam
+  image: vaultwarden/server:1.37.4
+  ingressRoute:
+    enabled: true
+    host: vault.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  replicas: 1
+  service:
+    port: 80
+    targetPort: 80
+    type: ClusterIP
+  ports:
+  - containerPort: 80
+    name: http
+    protocol: TCP
+  - containerPort: 3012
+    name: websocket
+    protocol: TCP
+  resources:
+    limits:
+      cpu: 500m
+      memory: 512Mi
+    requests:
+      cpu: 100m
+      memory: 256Mi
+  probes:
+    livenessProbe:
+      httpGet:
+        path: /alive
+        port: 80
+      initialDelaySeconds: 5
+      periodSeconds: 30
+    readinessProbe:
+      httpGet:
+        path: /alive
+        port: 80
+      initialDelaySeconds: 5
+      periodSeconds: 10
+  volumeMounts:
+  - mountPath: /data
+    name: data
+  volumes:
+  - hostPath:
+      path: /mnt/HDD1/services/vaultwarden/data
+      type: DirectoryOrCreate
+    name: data
+adguard-home:
+  enabled: true
+  env:
+  - name: TZ
+    value: Europe/Amsterdam
+  image: adguard/adguardhome:v0.107.51
+  ingressRoute:
+    enabled: true
+    host: adguard.aldof.duckdns.org
+    tlsSecret: aldof-domains-tls
+  ports:
+  - containerPort: 53
+    hostPort: 53
+    name: dns-tcp
+    protocol: TCP
+  - containerPort: 53
+    hostPort: 53
+    name: dns-udp
+    protocol: UDP
+  - containerPort: 3000
+    name: admin
+    protocol: TCP
+  - containerPort: 80
+    name: http
+    protocol: TCP
+  - containerPort: 443
+    name: https
+    protocol: TCP
+  - containerPort: 853
+    name: dot
+    protocol: TCP
+  pvc:
+    enabled: true
+    name: adguard-home-data
+    size: 2Gi
+    storageClass: local-path
+  replicas: 1
+  resources:
+    limits:
+      cpu: 500m
+      memory: 256Mi
+    requests:
+      cpu: 100m
+      memory: 128Mi
+  service:
+    port: 80
+    targetPort: 80
+    type: ClusterIP
+  volumeMounts:
+  - mountPath: /opt/adguardhome/work
+    name: data
+  - mountPath: /opt/adguardhome/conf
+    name: config
+  volumes:
+  - name: data
+    persistentVolumeClaim:
+      claimName: adguard-home-data
+  - name: config
+    persistentVolumeClaim:
+      claimName: adguard-home-data
+
+gleaner-web:
+  enabled: false

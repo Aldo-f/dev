@@ -3,7 +3,7 @@ replicaCount: 1
 image:
   repository: gleaner-webhook
   pullPolicy: IfNotPresent
-  tag: "v11"
+  tag: "v12"
 
 imagePullSecrets: []
 
