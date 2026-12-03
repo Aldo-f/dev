@@ -1,0 +1,110 @@
+replicaCount: 1
+
+image:
+  repository: ghcr.io/aldo-f/gleaner-web
+  pullPolicy: IfNotPresent
+  tag: "v1"
+
+imagePullSecrets:
+  - name: docker-registry
+
+nameOverride: ""
+fullnameOverride: ""
+
+serviceAccount:
+  create: true
+  annotations: {}
+  name: ""
+
+podAnnotations: {}
+podLabels: {}
+
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  fsGroup: 1000
+
+securityContext:
+  allowPrivilegeEscalation: false
+  capabilities:
+    drop:
+      - ALL
+  readOnlyRootFilesystem: true
+
+service:
+  type: ClusterIP
+  port: 8000
+
+ingress:
+  enabled: true
+  className: "traefik"
+  annotations:
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+    traefik.ingress.kubernetes.io/router.entrypoints: "websecure"
+  hosts:
+    - host: gleaner.aldof.duckdns.org
+      paths:
+        - path: /
+          pathType: Prefix
+  tls:
+    - secretName: gleaner-web-tls
+      hosts:
+        - gleaner.aldof.duckdns.org
+
+resources:
+  limits:
+    cpu: 500m
+    memory: 512Mi
+  requests:
+    cpu: 100m
+    memory: 128Mi
+
+autoscaling:
+  enabled: false
+
+nodeSelector:
+  kubernetes.io/arch: arm64
+  node-role.kubernetes.io/control-plane: ""
+
+tolerations:
+  - key: "node-role.kubernetes.io/control-plane"
+    operator: "Exists"
+    effect: "NoSchedule"
+
+affinity: {}
+
+# Non-secret application configuration (injected as env vars).
+env:
+  DATABASE_URL: "sqlite+aiosqlite:////data/gleaner.db"
+  GOOGLE_CLIENT_ID: "1097131489283-kgt76q4ce8onkuhmo1fjh5ur06hkehfq.apps.googleusercontent.com"
+  GOOGLE_REDIRECT_URI: "https://gleaner.aldof.duckdns.org/auth/callback"
+  APP_URL: "https://gleaner.aldof.duckdns.org"
+  SCHEDULER_TIMEZONE: "UTC"
+
+# Secret values (GOOGLE_CLIENT_SECRET, SECRET_KEY, ENCRYPTION_KEY) are read
+# from an existing Secret named below (created out-of-band, not by this chart).
+secrets:
+  existingSecret: "gleaner-web-secrets"
+
+# Persistent volume for the SQLite database (/data/gleaner.db)
+persistence:
+  enabled: true
+  storageClass: "local-path"
+  accessMode: ReadWriteOnce
+  size: 1Gi
+  existingClaim: ""
+
+# Liveness/readiness probes
+livenessProbe:
+  httpGet:
+    path: /health
+    port: http
+  initialDelaySeconds: 10
+  periodSeconds: 30
+
+readinessProbe:
+  httpGet:
+    path: /health
+    port: http
+  initialDelaySeconds: 5
+  periodSeconds: 10

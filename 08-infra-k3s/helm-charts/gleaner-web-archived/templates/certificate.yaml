@@ -1,0 +1,2 @@
+# cert-manager Certificate is created out-of-band (gleaner-web-tls) matching the
+# existing letsencrypt-prod ClusterIssuer used across the cluster.
