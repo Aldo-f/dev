@@ -1,0 +1,17 @@
+{{- if .Values.postgres.enabled }}
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: {{ include "urbanfix.fullname" . }}-postgres
+  namespace: {{ .Values.global.namespace | default "default" }}
+  labels:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+spec:
+  accessModes:
+    - ReadWriteOnce
+  storageClassName: {{ .Values.postgres.storageClass | default "local-path" }}
+  resources:
+    requests:
+      storage: {{ .Values.postgres.storage | default "10Gi" }}
+{{- end }}

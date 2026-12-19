@@ -1,0 +1,19 @@
+{{- if .Values.enabled }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "urbanfix.fullname" . }}
+  namespace: {{ .Values.global.namespace | default "default" }}
+  labels:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  selector:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+    app.kubernetes.io/component: api
+  ports:
+  - port: 3000
+    targetPort: 3000
+    protocol: TCP
+    name: http
+{{- end }}

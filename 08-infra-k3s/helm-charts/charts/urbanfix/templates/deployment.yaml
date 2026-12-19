@@ -1,0 +1,72 @@
+{{- if .Values.enabled }}
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "urbanfix.fullname" . }}
+  namespace: {{ .Values.global.namespace | default "default" }}
+  labels:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+spec:
+  revisionHistoryLimit: 3
+  replicas: {{ if (hasKey .Values "replicas") }}{{ .Values.replicas }}{{ else }}1{{ end }}
+  selector:
+    matchLabels:
+      {{- include "urbanfix.labels" . | nindent 6 }}
+  template:
+    metadata:
+      labels:
+        {{- include "urbanfix.labels" . | nindent 8 }}
+        app.kubernetes.io/component: api
+    spec:
+      nodeSelector:
+        kubernetes.io/hostname: pi5
+      tolerations:
+      - effect: NoSchedule
+        key: node.kubernetes.io/disk-pressure
+        operator: Exists
+      containers:
+      - name: {{ .Chart.Name }}
+        {{- if kindIs "map" .Values.image }}
+        image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+        imagePullPolicy: {{ .Values.image.pullPolicy }}
+        {{- else }}
+        image: {{ .Values.image }}
+        imagePullPolicy: {{ .Values.global.imagePullPolicy | default "IfNotPresent" }}
+        {{- end }}
+
+        ports:
+        - containerPort: 3000
+          name: http
+          protocol: TCP
+
+        livenessProbe:
+          exec:
+            command: ["/bin/sh", "-c", "curl -fsS http://localhost:3000/ || exit 1"]
+          initialDelaySeconds: 10
+          periodSeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
+        readinessProbe:
+          exec:
+            command: ["/bin/sh", "-c", "curl -fsS http://localhost:3000/ || exit 1"]
+          initialDelaySeconds: 15
+          periodSeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
+
+        env:
+        {{- range .Values.env }}
+        - name: {{ .name }}
+          value: {{ .value | quote }}
+        {{- end }}
+
+        volumeMounts:
+        - mountPath: /app
+          name: config
+
+      volumes:
+      - hostPath:
+          path: /mnt/HDD1/dev/06-apps-urbanfix
+          type: Directory
+        name: config
+{{- end }}

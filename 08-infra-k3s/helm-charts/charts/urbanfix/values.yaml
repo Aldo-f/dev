@@ -1,0 +1,71 @@
+global:
+  imagePullPolicy: IfNotPresent
+  labels:
+    app.kubernetes.io/managed-by: helm
+  namespace: default
+  nodeSelector:
+    kubernetes.io/hostname: pi5
+  tolerations:
+  - effect: NoSchedule
+    key: node.kubernetes.io/disk-pressure
+    operator: Exists
+enabled: true
+env:
+- name: NODE_ENV
+  value: production
+- name: DB_BACKEND
+  value: postgres
+- name: PG_HOST
+  value: urbanfix-postgres
+- name: PG_PORT
+  value: "5432"
+- name: PG_USER
+  value: urbanfix
+- name: PG_PASSWORD
+  value: "urbanfix123"
+- name: PG_DATABASE
+  value: urbanfix
+image:
+  repository: localhost:5001/urbanfix
+  tag: prod
+  pullPolicy: IfNotPresent
+ingressRoute:
+  enabled: true
+  host: urbanfix.aldof.duckdns.org
+  tlsSecret: aldof-domains-tls
+ports:
+- containerPort: 3000
+  name: http
+  protocol: TCP
+replicas: 1
+service:
+  port: 3000
+  targetPort: 3000
+  type: ClusterIP
+volumeMounts:
+- mountPath: /app
+  name: config
+volumes:
+- hostPath:
+    path: /mnt/HDD1/dev/06-apps-urbanfix
+    type: Directory
+  name: config
+
+postgres:
+  enabled: true
+  user: urbanfix
+  password: "urbanfix123"
+  database: urbanfix
+  storage: 10Gi
+  storageClass: local-path
+  image:
+    repository: postgres
+    tag: "16-alpine"
+    pullPolicy: IfNotPresent
+  resources:
+    limits:
+      cpu: 500m
+      memory: 1Gi
+    requests:
+      cpu: 250m
+      memory: 512Mi

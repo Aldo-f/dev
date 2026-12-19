@@ -1,0 +1,20 @@
+{{- if .Values.postgres.enabled }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "urbanfix.fullname" . }}-postgres
+  namespace: {{ .Values.global.namespace | default "default" }}
+  labels:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+spec:
+  type: ClusterIP
+  ports:
+    - port: 5432
+      targetPort: 5432
+      protocol: TCP
+      name: postgres
+  selector:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+    app.kubernetes.io/component: postgres
+{{- end }}

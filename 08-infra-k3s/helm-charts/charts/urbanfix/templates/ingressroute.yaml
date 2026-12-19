@@ -1,0 +1,20 @@
+{{- if .Values.ingressRoute.enabled }}
+apiVersion: traefik.io/v1alpha1
+kind: IngressRoute
+metadata:
+  name: {{ include "urbanfix.fullname" . }}
+  namespace: {{ .Values.global.namespace | default "default" }}
+  labels:
+    {{- include "urbanfix.labels" . | nindent 4 }}
+spec:
+  entryPoints:
+  - websecure
+  routes:
+  - match: Host(`urbanfix.aldof.duckdns.org`) || Host(`urbanfix.dev.aldof.duckdns.org`)
+    kind: Rule
+    services:
+    - name: {{ include "urbanfix.fullname" . }}
+      port: 3000
+  tls:
+    secretName: aldof-domains-tls
+{{- end }}
